@@ -1,10 +1,81 @@
 # Rotation State - Snapshot
 
-Date: Thursday 2026-11-19
+Date: Thursday 2026-11-26
 Scope: Unit 01-64 plus Tactics Units 01-24
-Last valid quiz: DQ-2026-11-19, Thursday Daily Quick, 12/12 (100.0%); no uncertainty markers
+Last valid quiz: DQ-2026-11-26, Thursday Daily Quick, 10/12 (83.3%); no uncertainty markers
 Current pending quiz: none
-Next expected quiz: WQ-2026-11-20, Friday Weekly Quick, 30 questions; not issued
+Next expected quiz: MQ-2026-11-27, last-Friday Monthly Quick, 50 questions; not issued
+
+## 2026-11-26 Daily grading - current priorities
+
+- Score 10/12 (83.3%), wrong unmarked Q2 portable for portability and Q8
+  supportive for supporter; ten correct unmarked, no uncertainty/unresolved item
+  or supplied reasoning. Exact question reviews and history saved.
+- Repeated inverse noun/adjective error raises portable/portability P2 -> P1
+  despite Q1 adjective success. Supporter/supportive enter Recovery P2.
+- Bike/illogical/logically second corrections -> cooldown/P3; multinational
+  remains P3. No other cooldown clearance.
+- Unit 64 historical direct-correct count 5/12, seven distinct targeted terms;
+  current role confusions remain Recovery, not mastery. Five lack direct targets:
+  exportation/importation/important/support/porter. Unit 63 photosynthesis first
+  success completes initial correct coverage 8/8, not mastery. Unit 64 remains current.
+- Skiing/swim first eligible successes -> new_unit/P2, normal review from
+  December 3; no independent shared T18 source credit. Bank 1,471 rows,
+  772 nonqueued, 699 queued. Latest Recovery RECOVERY_PRIORITIES_2026-11-26.md.
+- Candidate continent/continents from learner raw gloss and Q12 captured only;
+  no active bank addition. Addendum note and old candidate records preserved.
+- Tomorrow November 27 last-Friday Monthly 50. Carried verified queued
+  windsurfing U08-012/battery U09-001 assigned; cursor U09-002 unchanged.
+  Additional queued choices require explicit verified scheduling at generation;
+  no fixed extra Monthly quota inferred, no new quiz issued by this grading.
+
+## 2026-11-26 Daily issuance - historical pre-grading snapshot
+
+- Exact source QUIZ_2026-11-26_DAILY.md. 5 Recovery portable/portability/
+  bike/illogical/logically; 3 first Unit 64 export/import/supporter; 2 carried
+  scheduled skiing U08-010/swim U08-011; recent photosynthesis; cooldown multinational.
+- No November 24/25 quiz/result exists. Assign prior reserved pair to today's
+  Daily, hold windsurfing/battery, exclude held pair from options. Cursor U09-002
+  unchanged, no skipped target. No independent swim T18 credit.
+- Unit 64 successful coverage stays 2/12, Unit 63 7/8 pending grading.
+  Bank 1,471 rows, 770 nonqueued, 701 queued. Bank/map, dates, priorities,
+  Recovery/Cooldown and candidates unchanged. Last completed November 23 11/12.
+- Tomorrow November 27 last-Friday Monthly 50, replacing Weekly.
+
+## 2026-11-23 Daily grading - current allocation
+
+- Score 11/12 (91.7%). Wrong Q8 A portability for B portable. Eleven correct
+  unmarked; no uncertain/unresolved answer, supplied reasoning or incidental word.
+- Portable/portability new_unit -> Recovery P2; first adjective/noun role miss.
+  Particular first direct correction stays P2. Compartment/expedition/logical/
+  chess second varied corrections enter cooldown/P3. Nonprofit stays P3.
+- Unit 64 importer/supportive pass first checks, portable fails: coverage 2/12,
+  three targeted. Unit 63 photograph (canonical WF55) passes, coverage 7/8;
+  photosynthesis next recent/due priority. Unit 62 4/4 and Unit 61 5/5 retained.
+- Run/ski first eligible checks -> new_unit/P2, earliest normal review November 30.
+  Next carried Daily pair November 24 skiing U08-010/swim U08-011, verified
+  queued/P2. Hold windsurfing/battery for later, excluded from next options.
+  Cursor U09-002 unchanged; no independent swim T18 result or skipped target.
+- Bank 1,471 rows, 770 nonqueued, 701 queued. New Recovery exactly portable/
+  portability; new cooldown exactly compartment/expedition/logical/chess.
+  Latest Recovery snapshot RECOVERY_PRIORITIES_2026-11-23.md. No candidate change.
+- Continue 5 Recovery + 3 current Unit 64 + 2 Tactics + 1 recent/due + 1 cooldown;
+  prioritize portable/portability Recovery and photosynthesis recent/due.
+- No quiz pending. November 24 Daily 12; last Friday November 27 Monthly 50.
+
+## 2026-11-23 Daily issuance - historical pre-grading snapshot
+
+- Saved exact source: QUIZ_2026-11-23_DAILY.md; new week history created.
+- 5 Recovery particular/compartment/expedition/logical/chess; 3 current
+  importer/supportive/portable; 2 scheduled run U08-008/ski U08-009;
+  recent first check photograph WF63 (canonical WF55); cooldown nonprofit WF25.
+- No November 20 quiz/result in project files. Carry first two old reservations
+  to today's Daily; hold skiing/swim/windsurfing/battery for later, excluded
+  from all current options. Keep cursor U09-002; do not skip held IDs.
+- No score or successful retrieval inferred. Coverage stays Unit 64 0/12,
+  Unit 63 6/8; bank 1,471 rows, 768 nonqueued, 703 queued. Bank/map,
+  dates, priorities, Recovery/Cooldown and candidates unchanged at issuance.
+- Next Friday 2026-11-27 is last-Friday Monthly Quick 50, not Weekly.
 
 ## 2026-11-19 Unit 64 port import - current allocation
 

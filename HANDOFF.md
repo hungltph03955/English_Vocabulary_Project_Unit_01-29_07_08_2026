@@ -1,6 +1,6 @@
 # English Vocabulary Project - HANDOFF
 
-Date: Thursday 2026-11-19
+Date: Thursday 2026-11-26
 Package: `English_Vocabulary_Project_Unit_01-29_07_08_2026.zip`
 Current scope: Unit 01-64 plus Tactics Units 01-24
 
@@ -16,10 +16,10 @@ Read `AGENTS.md` first. Then read the current state files in this order:
 3. `HANDOFF.md`
 4. `ROTATION_STATE.md`
 5. `TACTICS_ROTATION_STATE.md`
-6. latest `RECOVERY_PRIORITIES_*.md` (`RECOVERY_PRIORITIES_2026-11-19.md`)
+6. latest `RECOVERY_PRIORITIES_*.md` (`RECOVERY_PRIORITIES_2026-11-26.md`)
 7. `WORD_FORMATION_ADDENDUM_Units_22-34.md`
 8. `VOCABULARY_STATE.csv`
-9. latest `QUIZ_HISTORY_*.md` (`QUIZ_HISTORY_WEEK_2026-11-16_to_2026-11-20.md`)
+9. latest `QUIZ_HISTORY_*.md` (`QUIZ_HISTORY_WEEK_2026-11-23_to_2026-11-27.md`)
 10. monthly reports if the task touches cumulative performance
 
 When Tactics targets are scheduled, read their exact rows from
@@ -28,6 +28,50 @@ When Tactics targets are scheduled, read their exact rows from
 Do not generate any quiz until this startup sequence is complete.
 
 ## Current operating state
+
+DQ-2026-11-26 completed 10/12 (83.3%). Wrong Q2 portable for portability
+and Q8 supportive for supporter. Ten correct unmarked; no uncertain/unresolved
+answer or supplied reasoning. Full original-sentence reviews saved in
+QUIZ_2026-11-26_DAILY.md and current weekly history. Latest Recovery November 26.
+Portable Q1 correct but wrong selected noun role in Q2; repeated inverse
+confusion raises portable/portability P1. Supporter/supportive new Recovery P2.
+Bike/illogical/logically pass second corrections -> cooldown/P3; multinational stays P3.
+Unit 64 historical direct-correct count 5/12, seven distinct targeted terms:
+importer/supportive/portable/export/import have direct successes, but role
+Recovery overrides any mastery inference. Five lack direct targets:
+exportation/importation/important/support/porter. Export/import first verbs P2.
+Photosynthesis first check passes; Unit 63 initial correct coverage complete
+8/8, not whole-unit mastery. Unit 64 remains current and unfinished.
+Skiing/swim first eligible successes -> new_unit/P2, normal review from
+December 3; no independent T18 source credit. Bank 1,471 rows, 772 nonqueued,
+699 queued. No quiz pending. Candidate continent/continents recorded from
+learner-provided addendum gloss, not activated. No missed-date result inferred.
+Next November 27 is last-Friday Monthly Quick 50, replacing Weekly. Carried
+verified queued windsurfing U08-012/battery U09-001 assigned to Monthly;
+cursor U09-002 unchanged. Additional queued items need explicit source-verified
+scheduling at generation; no default extra Monthly quota inferred.
+Earlier issuance/grading snapshots below historical.
+
+DQ-2026-11-23 completed 11/12 (91.7%). Wrong Q8: A portability instead of
+B portable; eleven other answers correct unmarked. No uncertain/unresolved
+answer, supplied reasoning or unknown word. Exact source/review saved in
+QUIZ_2026-11-23_DAILY.md and current weekly history. Recovery snapshot November 23.
+Portable/portability enter Recovery P2 for adjective/noun role confusion.
+Particular first direct correction stays P2. Compartment/expedition/logical/
+chess pass second varied corrections and enter cooldown/P3; nonprofit stays P3.
+Unit 64 importer/supportive pass first checks: initial correct coverage 2/12,
+three direct targets; portable failed. Unit 63 photograph (canonical WF55)
+passes picture-noun check: coverage 7/8, only photosynthesis needs first target.
+Unit 62 remains initial 4/4; Unit 61 initial 5/5. No group mastery inferred.
+Run/ski first eligible checks -> new_unit/P2, normal review from November 30.
+Bank 1,471 rows, 770 nonqueued, 701 queued. No quiz pending.
+Next Daily November 24: verified queued/P2 skiing U08-010/swim U08-011;
+hold windsurfing U08-012/battery U09-001, excluded from next Daily options.
+Next unscheduled cursor U09-002 unchanged; no skipped target. No independent
+swim T18 result. Daily 5 Recovery + 3 Unit 64 + 2 Tactics + 1 recent/due +
+1 cooldown; portable/portability Recovery soon, photosynthesis next recent/due.
+No candidate added/promoted. No November 20 result exists. Friday November 27
+is last-Friday Monthly 50. Prior issuance/import/grading snapshots below historical.
 
 Same-day 2026-11-19 import adds Unit 64 port: export, exportation, import,
 importation, importer, important, support, supporter, supportive, portable,
@@ -344,10 +388,10 @@ Unit 64 first practice is current. Transition Daily: 5 Recovery, 3 Unit 64,
 1 cooldown. Arrive/barbecue passed first practice;
 book/acting, architect/bookstore, boss/businessperson, athlete/band, and
 celebrity/drama and event/bike passed first checks. Jog/pool U08-006/007
-now pass first checks, normal review from 2026-11-26. The next quiz is Weekly
-2026-11-20: run/ski/skiing/swim/windsurfing U08-008 to U08-012 and battery
-U09-001, all verified queued/P2; next unscheduled cursor U09-002.
-Chess/bike retain Recovery P2 after first corrections; favorite/fries now
+now pass first checks, normal review from 2026-11-26. Run/ski pass November 23,
+normal review from November 30. Next Daily November 24 selects skiing/swim
+U08-010/011; windsurfing/battery held, next unscheduled cursor U09-002.
+Chess and bike now cooldown/P3 after their second corrections. Favorite/fries
 new_unit/P2 after 2026-11-18 first successes, normal review from 2026-11-25.
 The next last-Friday
 Monthly Quick date is 2026-11-27, 50 questions across the active bank. This
@@ -381,30 +425,37 @@ not be counted as a valid completed quiz.
 The project has advanced through Unit 64 and now includes a queued Tactics
 Vocabulary Index track covering Tactics Units 01-24.
 
-Current bank: 1,471 rows, 768 nonqueued and 703 queued after the Unit 64 import.
-Unit 64 port: twelve supplied targets, all new_unit/P2, initial coverage 0/12.
+Current bank: 1,471 rows, 772 nonqueued and 699 queued after DQ-2026-11-26 grading.
+Unit 64 port: historical direct-correct count 5/12 from seven distinct targets.
+Importer/supportive/portable/export/import have direct successes, but role
+Recovery overrides mastery: portable/portability P1 and supporter/supportive P2.
+Eight other terms remain new_unit/P2. Five without direct targets:
+exportation, importation, important, support, porter.
 Daily 5 Recovery + 3 Unit 64 + 2 Tactics + 1 recent/due + 1 cooldown.
 Next Weekly 8 Recovery + 6 Unit 64 current/new + 6 Tactics + 6 due/recent +
-4 tour/family; include a supplied family form as a correct answer. Two
-due/recent slots retain Unit 63 photograph/photosynthesis first checks.
+4 tour/family when Weekly applies; November 27 instead Monthly 50. Supplied
+family-role checks importer/supportive pass. Unit 63 photosynthesis passes
+November 26, completing initial 8/8; earlier unfinished support terms can
+now use recent/due slots. Current Unit 64 remains unfinished.
 Recent Unit 63 photo: eight supplied targets, seven new rows and reused photograph;
-Initial correct coverage 6/8: photocopier/photographer/photography and
-photocopy/photogenic/photosynthesize. Photograph/photosynthesis need first
-direct targets. Preserve these remaining checks in recent/due under Unit 64.
+Initial correct coverage complete 8/8 after photosynthesis November 26;
+photocopier/photographer/photography, photocopy/photogenic/photosynthesize
+and photograph retain individual new_unit/P2 states, not mastery.
 Supplied family-role pairs remain in review.
 Unit 62 phon: microphone/phonics/headphones pass first checks on November 17,
 earphones on November 18; initial coverage complete 4/4. All new_unit/P2,
 not mastery; no immediate first-practice reservation needed for earphones.
 Unit 61 initial direct coverage complete (5/5): pedal/pedometer first checks
 2026-11-11; pedicure/centipede first checks and expedition correction
-2026-11-16. Pedometer cooldown/P3; expedition remains Recovery P2;
+2026-11-16. Pedometer cooldown/P3; expedition enters cooldown/P3 November 23;
 pedal/pedicure/centipede new_unit/P2. Preserve this recent-unit coverage;
 the former steady allocation is paused for Unit 64 first practice.
 No additional family/support form supplied. Unit 60 is recent review:
 apartment/departure pass first
 WF60 checks; particularly passes corrections on November 11/19 and moves
-to cooldown/P3. Compartment gets its first correction November 17 and stays P2.
-Four of nine have direct correct fresh checks; particular remains P2;
+to cooldown/P3. Compartment's November 17/23 corrections enter cooldown/P3.
+Five of nine have direct correct fresh checks after particular's first direct
+adjective correction November 23; particular remains P2;
 apartment remains WF60 only and department retains prior Recovery P2.
 Unit 59 mit/miss is recent unfinished coverage: eleven imported new_unit/P2
 terms plus reused permit (Unit 29 Recovery P2) and submit (Unit 35 new_unit/P2).
@@ -418,8 +469,9 @@ its first confident check after uncertainty and manager passes first direct
 person target. Both stay Recovery P2. Five of eleven have direct correct
 targets; six still need first direct checks.
 Unit 57 log/logue has eight historical direct successes after logical's first
-correction on November 18. Illogical/logically first latest-error corrections
-on November 19 retain Recovery P2; all eight initial successes are not mastery.
+correction on November 18. Logical's second correction November 23 enters P3;
+illogical/logically second latest-error corrections November 26 enter P3.
+All eight initial successes are not mastery.
 Unit 56 has initial
 coverage complete; hydroelectric/hydrate remain Recovery P2, hydration/
 hydroelectricity are cooldown/P3, and hydrant/hydrosphere are new_unit/P2.
@@ -1419,27 +1471,33 @@ Current Unit 64 coverage:
 
 - Twelve supplied terms: export, exportation, import, importation, importer,
   important, support, supporter, supportive, portable, portability, porter.
-- All new_unit/P2, imported and untested, coverage 0/12. No source overlap
-  or duplicate. Use at least one supplied family form as a correct answer.
+- Historical direct-correct count 5/12, seven direct-targeted terms. Importer/
+  supportive November 23, portable/export/import November 26 have direct
+  successes. Portable Q1 correct but Q2 wrong selected role, so portable/
+  portability P1; supporter/supportive P2 after person/adjective error.
+  Five lack direct targets: exportation/importation/important/support/porter.
+  Supplied family-noun/adjective practice met, not stable mastery.
 - Supporter initially person noun; portability physical carryability noun;
   importation C/U. Preserve original raw notes and avoid export/exportation
   or import/importation choices where both process nouns would fit.
 - Daily 5R + 3 current + 2 Tactics + 1 recent + 1 cooldown; Weekly
-  8R + 6 current + 6 Tactics + 6 due/recent + 4 tour/family. Two next
-  due/recent slots reserved for Unit 63 photograph/photosynthesis.
+  8R + 6 current + 6 Tactics + 6 due/recent + 4 tour/family when applicable;
+    next Friday November 27 Monthly 50. Unit 63 complete initial 8/8 in review.
 
 Recent Unit 63 coverage:
 
 - Eight supplied targets: photocopy, photocopier, photogenic, photograph,
-  photography, photographer, photosynthesis, photosynthesize; coverage 6/8.
+  photography, photographer, photosynthesis, photosynthesize; initial coverage complete 8/8.
 - Photograph reuses canonical Unit 55; no duplicate row or reset. Seven new
   rows are new_unit/P2. Photocopier/photographer/photography pass November 18;
-  photocopy/photogenic/photosynthesize pass November 19. Photograph/photosynthesis
-  still need first targets. Use supplied family-role contrasts, including
+  photocopy/photogenic/photosynthesize pass November 19; photograph picture
+  noun passes November 23 via canonical WF55. Photosynthesis first process-noun
+  check passes November 26; retain new_unit/P2, not mastery. Continue
+  supplied family-role contrasts, including
   copy/machine, picture/person/activity, and process noun versus verb.
-- Retain two next Weekly due/recent slots for photograph/photosynthesis
-  under the current Unit 64 transition. Unit 63 no longer supplies current/new
-  quota slots; preserve the remaining targets and individual review states.
+- All eight source terms now have initial direct successes. Consolidate their
+  individual roles in recent review under unfinished Unit 64 transition;
+  no remaining first-target reservation and no mastery inference.
 
 Recent Unit 62 coverage:
 
@@ -1459,7 +1517,7 @@ Recent Unit 61 coverage:
 
 - Five core/source nouns: pedal, pedicure, pedometer, centipede, expedition.
 - Initial direct practice complete 5/5 after 2026-11-16: pedicure/centipede
-  first checks pass, expedition first correction stays Recovery P2. Pedal
+  first checks pass, expedition now cooldown/P3 after November 23 second correction. Pedal
   new_unit/P2; pedometer cooldown/P3 after its second varied success.
   Pedicure/centipede remain new_unit/P2. No extra family form or pedal verb activated.
 - Preserve Unit 61 in recent review under the current Unit 64 transition.
@@ -1475,10 +1533,10 @@ Recent Unit 60 coverage:
 - Seven new lemmas plus existing apartment activated new_unit/P2 for WF60.
   Department remains Recovery P2 with its earlier uncertainty/date intact.
   TACTICS-U16-001 apartment is still unscheduled/untested; no Tactics credit.
-  - Apartment/departure/particularly/compartment have fresh correct checks,
-  four of nine. Particularly enters cooldown/P3 after November 11/19
-  corrections; particular remains P2 and compartment stays P2 after its
-  November 17 first correction. Five still need fresh targets. Departure
+- Apartment/departure/particularly/compartment/particular have fresh correct checks,
+  five of nine. Particularly P3 after November 11/19, compartment P3 after
+  November 17/23 corrections. Particular first direct correction stays P2;
+  four still need fresh targets. Departure
   meets the support requirement; initial coverage incomplete.
 - These groups are operational; no separate textbook/extension list supplied.
 
@@ -1517,8 +1575,9 @@ Recent Unit 57 coverage:
   2026-11-04; illogical corrects its first miss and prologue passes first
   practice on 2026-11-05. Logical's first correction November 18 completes
   historical initial correct coverage 8/8, not mastery. Illogical/logically
-  pass first corrections after latest errors November 19 and retain P2;
-  logical remains P2. Transition now applies to current Unit 63.
+  pass second corrections after latest errors November 26 and enter P3;
+  logical enters cooldown/P3 after second correction November 23.
+  Transition now applies to current Unit 64.
   These are operational source groupings, not inferred textbook labels.
 
 Recent Unit 56 coverage:

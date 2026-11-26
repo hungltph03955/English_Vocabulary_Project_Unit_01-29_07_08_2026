@@ -63,3 +63,11 @@ When grading a quiz:
   therefore considered both `unfairness` and `uncertainty` plausible.
 - Meaning in context: a brother or sister; anh, chị hoặc em ruột.
 - Status: candidate only; not active vocabulary.
+
+### 2026-11-26 - `continent` (printed `continents`)
+
+- Source: DQ-2026-11-26 Q12 and learner-provided raw addendum gloss.
+- Sentence: "The firm is ______, with offices in twelve countries across three continents."
+- Learner note: added `continents: châu lục` to the addendum; no explicit claim of uncertainty or not knowing the word accompanied the answers.
+- Meaning: continent = châu lục; continents = các châu lục; count noun.
+- Status: candidate only; not promoted into the active bank by grading.
