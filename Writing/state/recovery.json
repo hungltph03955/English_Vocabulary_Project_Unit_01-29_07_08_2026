@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "entries": {
+    "25|non|nonprofit": {
+      "bank_key": "25|non|nonprofit",
+      "status": "observed",
+      "priority": null,
+      "wrong_lessons": [],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-11-26-01",
+          "date": "2026-11-27",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "63|photo-root|photographer": {
+      "bank_key": "63|photo-root|photographer",
+      "status": "observed",
+      "priority": null,
+      "wrong_lessons": [],
+      "independent_successes": [
+        {
+          "lesson_id": "WR-2026-11-26-01",
+          "date": "2026-11-27"
+        }
+      ],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-11-26-01",
+          "date": "2026-11-27",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": false,
+          "uncertain": false
+        }
+      ]
+    },
+    "64|port-root|support": {
+      "bank_key": "64|port-root|support",
+      "status": "observed",
+      "priority": null,
+      "wrong_lessons": [],
+      "independent_successes": [
+        {
+          "lesson_id": "WR-2026-11-26-01",
+          "date": "2026-11-27"
+        }
+      ],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-11-26-01",
+          "date": "2026-11-27",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": false,
+          "uncertain": false
+        }
+      ]
+    },
+    "64|port-root|supporter": {
+      "bank_key": "64|port-root|supporter",
+      "status": "recovery",
+      "priority": "P2",
+      "wrong_lessons": [],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-11-26-01",
+          "date": "2026-11-27",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "32|pro|provide": {
+      "bank_key": "32|pro|provide",
+      "status": "observed",
+      "priority": null,
+      "wrong_lessons": [],
+      "independent_successes": [
+        {
+          "lesson_id": "WR-2026-11-26-01",
+          "date": "2026-11-27"
+        }
+      ],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-11-26-01",
+          "date": "2026-11-27",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": false,
+          "uncertain": false
+        }
+      ]
+    },
+    "64|port-root|portable": {
+      "bank_key": "64|port-root|portable",
+      "status": "recovery",
+      "priority": "P1",
+      "wrong_lessons": [],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-11-26-01",
+          "date": "2026-11-27",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "63|photo-root|photocopy": {
+      "bank_key": "63|photo-root|photocopy",
+      "status": "recovery",
+      "priority": "P2",
+      "wrong_lessons": [
+        "WR-2026-11-26-01"
+      ],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-11-26-01",
+          "date": "2026-11-27",
+          "attempt": 1,
+          "outcome": "wrong",
+          "assisted": false,
+          "uncertain": false
+        }
+      ]
+    },
+    "63|photo-root|photocopier": {
+      "bank_key": "63|photo-root|photocopier",
+      "status": "recovery",
+      "priority": "P2",
+      "wrong_lessons": [
+        "WR-2026-11-26-01"
+      ],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-11-26-01",
+          "date": "2026-11-27",
+          "attempt": 1,
+          "outcome": "wrong",
+          "assisted": false,
+          "uncertain": false
+        },
+        {
+          "lesson_id": "WR-2026-11-26-01",
+          "date": "2026-11-27",
+          "attempt": 1,
+          "outcome": "wrong",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "58|manu-mani-man-root|manager": {
+      "bank_key": "58|manu-mani-man-root|manager",
+      "status": "recovery",
+      "priority": "P2",
+      "wrong_lessons": [],
+      "independent_successes": [
+        {
+          "lesson_id": "WR-2026-11-26-01",
+          "date": "2026-11-27"
+        }
+      ],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-11-26-01",
+          "date": "2026-11-27",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": false,
+          "uncertain": false
+        }
+      ]
+    },
+    "64|port-root|supportive": {
+      "bank_key": "64|port-root|supportive",
+      "status": "recovery",
+      "priority": "P2",
+      "wrong_lessons": [],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-11-26-01",
+          "date": "2026-11-27",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "64|port-root|portability": {
+      "bank_key": "64|port-root|portability",
+      "status": "recovery",
+      "priority": "P1",
+      "wrong_lessons": [],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-11-26-01",
+          "date": "2026-11-27",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "63|photo-root|photography": {
+      "bank_key": "63|photo-root|photography",
+      "status": "recovery",
+      "priority": "P2",
+      "wrong_lessons": [
+        "WR-2026-11-26-01"
+      ],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-11-26-01",
+          "date": "2026-11-27",
+          "attempt": 1,
+          "outcome": "wrong",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "33|re|reuse": {
+      "bank_key": "33|re|reuse",
+      "status": "observed",
+      "priority": null,
+      "wrong_lessons": [],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-11-26-01",
+          "date": "2026-11-27",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    }
+  }
+}

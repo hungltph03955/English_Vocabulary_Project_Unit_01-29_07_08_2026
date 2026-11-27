@@ -1,0 +1,187 @@
+{
+  "families": [
+    {
+      "id": "daily-life",
+      "label": "Đời sống và thói quen",
+      "anchors": [
+        "boredom",
+        "productive",
+        "non-smoking",
+        "manual"
+      ],
+      "subtopics": [
+        "Một thói quen mới",
+        "Buổi sáng khác thường",
+        "Sắp xếp việc trong nhà"
+      ],
+      "weight": 1
+    },
+    {
+      "id": "relationships",
+      "label": "Gia đình và các mối quan hệ",
+      "anchors": [
+        "supporter",
+        "supportive",
+        "support",
+        "particular"
+      ],
+      "subtopics": [
+        "Giúp một người bạn",
+        "Sự ủng hộ từ gia đình",
+        "Một hiểu lầm nhỏ"
+      ],
+      "weight": 1
+    },
+    {
+      "id": "shopping",
+      "label": "Mua sắm và tiêu dùng",
+      "anchors": [
+        "portable",
+        "portability",
+        "refund",
+        "product"
+      ],
+      "subtopics": [
+        "Chọn đồ mang đi xa",
+        "Đổi một món đồ",
+        "Mua ít nhưng dùng lâu"
+      ],
+      "weight": 1
+    },
+    {
+      "id": "travel",
+      "label": "Du lịch và khám phá",
+      "anchors": [
+        "expedition",
+        "photograph",
+        "porter",
+        "apartment"
+      ],
+      "subtopics": [
+        "Một chuyến đi bất ngờ",
+        "Chuẩn bị hành lý",
+        "Khám phá nơi mới"
+      ],
+      "weight": 1
+    },
+    {
+      "id": "community",
+      "label": "Cộng đồng và giáo dục",
+      "anchors": [
+        "nonprofit",
+        "supporter",
+        "admission",
+        "submission"
+      ],
+      "subtopics": [
+        "Một lớp học miễn phí",
+        "Thư viện khu phố",
+        "Hoạt động thiện nguyện"
+      ],
+      "weight": 1
+    },
+    {
+      "id": "economics",
+      "label": "Kinh tế và thương mại",
+      "anchors": [
+        "import",
+        "export",
+        "importer",
+        "production"
+      ],
+      "subtopics": [
+        "Cà phê từ nơi xa",
+        "Hàng địa phương và hàng nhập",
+        "Một thay đổi trong tiêu dùng"
+      ],
+      "weight": 1
+    },
+    {
+      "id": "environment",
+      "label": "Môi trường và năng lượng",
+      "anchors": [
+        "recycle",
+        "emission",
+        "hydroelectric",
+        "hydroelectricity"
+      ],
+      "subtopics": [
+        "Điện cho một ngôi làng",
+        "Giảm rác trong sinh hoạt",
+        "Sử dụng tài nguyên"
+      ],
+      "weight": 1
+    },
+    {
+      "id": "science",
+      "label": "Khoa học và học tập",
+      "anchors": [
+        "photosynthesis",
+        "photosynthesize",
+        "geology",
+        "geothermal"
+      ],
+      "subtopics": [
+        "Cây trong căn phòng",
+        "Tò mò về Trái Đất",
+        "Một quan sát trong lớp học"
+      ],
+      "weight": 1
+    },
+    {
+      "id": "culture",
+      "label": "Văn hóa và giải trí",
+      "anchors": [
+        "photography",
+        "photographer",
+        "photogenic",
+        "nonfiction"
+      ],
+      "subtopics": [
+        "Một triển lãm ảnh",
+        "Cuốn sách đáng nhớ",
+        "Kể chuyện bằng hình ảnh"
+      ],
+      "weight": 1
+    },
+    {
+      "id": "leisure",
+      "label": "Thể thao và thời gian rảnh",
+      "anchors": [
+        "bike",
+        "jog",
+        "swim",
+        "skiing"
+      ],
+      "subtopics": [
+        "Ngày đầu tập một môn mới",
+        "Một buổi đi dạo",
+        "Sở thích cuối tuần"
+      ],
+      "weight": 1
+    },
+    {
+      "id": "work",
+      "label": "Công việc và sản phẩm",
+      "anchors": [
+        "department",
+        "manufacturer",
+        "productive",
+        "portable"
+      ],
+      "subtopics": [
+        "Một công cụ hữu ích",
+        "Cách một nhóm phối hợp",
+        "Một thay đổi trong quy trình"
+      ],
+      "weight": 0.6
+    }
+  ],
+  "genres": [
+    "narrative",
+    "explanation",
+    "comparison",
+    "opinion",
+    "practical-suggestion"
+  ]
+}

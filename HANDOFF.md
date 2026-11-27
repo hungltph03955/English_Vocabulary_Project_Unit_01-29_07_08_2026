@@ -27,6 +27,25 @@ When Tactics targets are scheduled, read their exact rows from
 
 Do not generate any quiz until this startup sequence is complete.
 
+## Writing workflow added 2026-11-26
+
+Preference update 2026-11-27: one Writing practice per local day, one grade,
+then finish even on failure. No rewrite requirement. Failed words can reappear
+in a fresh topic on another day. WR-2026-11-26-01 has been graded and is finished;
+keep its original result and submission. Current live status remains in Writing/state.
+
+Repository-local skills now live under `Writing/skills/`: entry point
+`vi-en-writing-coach` plus topic planner, vocabulary planner, prompt writer,
+prompt reviewer, teacher and learning tracker. Start with `Writing/AGENTS.md`.
+`Writing hôm nay` requests a Vietnamese-to-English paragraph, with initial
+50–70-word expected English length and 8 hints. Three pass gates: meaning
+80%, correctly used distinct content lemmas in the eligible bank 70%,
+clarity 3/4, plus preserved essential meaning/no critical contradiction.
+Node helper validates/scores reviewed evidence and journals Writing records.
+Writing/state starts at level 1 with no issued lessons or attempts during setup;
+its live state/history become the source of truth after use. Tests are isolated.
+Root bank/Quick/Tactics records and their current states below are preserved.
+
 ## Current operating state
 
 DQ-2026-11-26 completed 10/12 (83.3%). Wrong Q2 portable for portability

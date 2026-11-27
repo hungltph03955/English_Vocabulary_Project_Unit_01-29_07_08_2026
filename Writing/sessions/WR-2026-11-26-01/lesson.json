@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "WR-2026-11-26-01",
+  "local_date": "2026-11-26",
+  "timezone": "Asia/Saigon",
+  "level": 1,
+  "topic_family": "community",
+  "subtopic": "Một lớp nhiếp ảnh miễn phí",
+  "genre": "practical-suggestion",
+  "scenario_kind": "hypothetical",
+  "seed": "d86d1852-310c-4cf3-8523-8a9b6a57e333",
+  "vietnamese": "Một tổ chức phi lợi nhuận có thể mở một lớp nhiếp ảnh miễn phí. Một nhiếp ảnh gia có thể hỗ trợ lớp học, còn một người ủng hộ có thể cung cấp một máy photocopy di động. Người quản lý rất nhiệt tình hỗ trợ và đánh giá cao tính dễ mang theo của máy. Mỗi bản sao có thể kèm một bức ảnh để học, và tổ chức có thể tái sử dụng thiết bị cho lớp sau.",
+  "bank_snapshot": "state/banks/8b5cbe5477c6f650f59efab5978dedfc4e05aec1e79e61a4e04ed107bb9b8073.json",
+  "bank_sha256": "b7bdc00f8004514e84a76cbb3aa4037265d56fc6a40d222c5df286d6b651db68",
+  "target_keys": [
+    "64|port-root|portable",
+    "64|port-root|portability",
+    "64|port-root|supporter"
+  ],
+  "hints": [
+    {
+      "lemma": "nonprofit",
+      "pos": "noun",
+      "meaning_vi": "tổ chức phi lợi nhuận",
+      "bank_key": "25|non|nonprofit"
+    },
+    {
+      "lemma": "photography",
+      "pos": "noun",
+      "meaning_vi": "nhiếp ảnh",
+      "bank_key": "63|photo-root|photography"
+    },
+    {
+      "lemma": "supporter",
+      "pos": "noun",
+      "meaning_vi": "người ủng hộ",
+      "bank_key": "64|port-root|supporter"
+    },
+    {
+      "lemma": "supportive",
+      "pos": "adjective",
+      "meaning_vi": "hay giúp đỡ, mang tính hỗ trợ",
+      "bank_key": "64|port-root|supportive"
+    },
+    {
+      "lemma": "portable",
+      "pos": "adjective",
+      "meaning_vi": "có thể mang theo, di động",
+      "bank_key": "64|port-root|portable"
+    },
+    {
+      "lemma": "portability",
+      "pos": "noun",
+      "meaning_vi": "tính dễ mang theo",
+      "bank_key": "64|port-root|portability"
+    },
+    {
+      "lemma": "photocopier",
+      "pos": "noun",
+      "meaning_vi": "máy photocopy, máy sao chụp",
+      "bank_key": "63|photo-root|photocopier"
+    },
+    {
+      "lemma": "reuse",
+      "pos": "verb",
+      "meaning_vi": "tái sử dụng",
+      "bank_key": "33|re|reuse"
+    }
+  ],
+  "ideas": [
+    {
+      "id": "I1",
+      "text_vi": "Tổ chức phi lợi nhuận có thể mở lớp nhiếp ảnh miễn phí.",
+      "weight": 1,
+      "essential": true,
+      "partial_credit": "Thiếu một thuộc tính như miễn phí hoặc nhiếp ảnh nhưng vẫn giữ hoạt động mở lớp: 0.5; đổi thành lớp có thu phí là sai ý."
+    },
+    {
+      "id": "I2",
+      "text_vi": "Nhiếp ảnh gia có thể hỗ trợ lớp học.",
+      "weight": 1,
+      "essential": false
+    },
+    {
+      "id": "I3",
+      "text_vi": "Một người ủng hộ có thể cung cấp máy photocopy di động.",
+      "weight": 1,
+      "essential": true,
+      "partial_credit": "Giữ người cung cấp và máy sao chụp nhưng bỏ tính di động, hoặc thiếu một trong các thành phần: 0.5."
+    },
+    {
+      "id": "I4",
+      "text_vi": "Người quản lý nhiệt tình hỗ trợ và đánh giá cao tính dễ mang theo của máy.",
+      "weight": 1,
+      "essential": false,
+      "partial_credit": "Giữ một trong hai ý hỗ trợ hoặc coi trọng tính dễ mang theo: 0.5."
+    },
+    {
+      "id": "I5",
+      "text_vi": "Bản sao có ảnh phục vụ lớp học; thiết bị có thể tái sử dụng cho lớp sau.",
+      "weight": 1,
+      "essential": false,
+      "partial_credit": "Giữ một trong hai ý bản sao có ảnh hoặc tái sử dụng thiết bị cho lớp sau: 0.5."
+    }
+  ],
+  "allowed_entities": [],
+  "sources": [],
+  "planning_notes": {
+    "topic_selection": "Genuine seeded random community/practical-suggestion choice; narrowed free-class subtopic to photography to match eligible words naturally.",
+    "target_rationale": "Three contextual targets cover root P1 portable/portability and P2 supporter; older photography, nonprofit, photocopier and reuse are supporting hints. All are eligible and nonqueued; no Tactics-only hint or target.",
+    "learner_length": "50–70 English words is a design range; do not fail a concise complete learner response solely for length.",
+    "semantic_policy": "Accept faithful paraphrases and understandable meaning despite minor grammar; count wrong word roles in vocabulary/clarity rather than automatically inventing a meaning contradiction."
+  }
+}

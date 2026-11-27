@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "text_sha256": "abf25648e3560402c685a2a66647db1a0f076d2cae69f31cd73eff5145f55c4d",
+  "reviewed": true,
+  "meaning": [
+    {
+      "idea_id": "I1",
+      "score": 1,
+      "evidence": "A nonprofit could provide a free photography class.",
+      "note": "Matches the charitable institution, suggested class and free photography subject."
+    },
+    {
+      "idea_id": "I2",
+      "score": 1,
+      "evidence": "A photographer could support the class",
+      "note": "Photographer assistance is suggested, without adding a specific teaching obligation."
+    },
+    {
+      "idea_id": "I3",
+      "score": 1,
+      "evidence": "a supporter could provide a portable photocopier.",
+      "note": "Preserves person-role noun, supply action, copying machine and carryable adjective."
+    },
+    {
+      "idea_id": "I4",
+      "score": 1,
+      "evidence": "The manager is very supportive and appreciates its portability.",
+      "note": "Both the manager's encouraging attitude and appreciation of carryability are explicit."
+    },
+    {
+      "idea_id": "I5",
+      "score": 1,
+      "evidence": "Each photocopy could include a photograph for the class, and the nonprofit could reuse the equipment for another class.",
+      "note": "Copies with photographs and reuse for a later class are both preserved."
+    }
+  ],
+  "clarity": {
+    "score": 3,
+    "rationale": "Four coherent beginner-level sentences with clear actors and consistent suggestion language. References of its and equipment are recoverable; no contradictory fact or forced word role."
+  },
+  "critical_contradictions": [],
+  "lexical_units": [
+    {
+      "token_ids": [
+        1
+      ],
+      "lemma": "nonprofit",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Reviewed the activated bank sense and POS in this reference clause.",
+      "bank_key": "25|non|nonprofit"
+    },
+    {
+      "token_ids": [
+        3
+      ],
+      "lemma": "provide",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Reviewed the activated bank sense and POS in this reference clause.",
+      "bank_key": "32|pro|provide"
+    },
+    {
+      "token_ids": [
+        5
+      ],
+      "lemma": "free",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "note": "Valid ordinary English context word; no eligible bank entry, so no bank credit."
+    },
+    {
+      "token_ids": [
+        6
+      ],
+      "lemma": "photography",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Reviewed the activated bank sense and POS in this reference clause.",
+      "bank_key": "63|photo-root|photography"
+    },
+    {
+      "token_ids": [
+        7
+      ],
+      "lemma": "class",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Valid ordinary English context word; no eligible bank entry, so no bank credit."
+    },
+    {
+      "token_ids": [
+        9
+      ],
+      "lemma": "photographer",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Reviewed the activated bank sense and POS in this reference clause.",
+      "bank_key": "63|photo-root|photographer"
+    },
+    {
+      "token_ids": [
+        11
+      ],
+      "lemma": "support",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Reviewed the activated bank sense and POS in this reference clause.",
+      "bank_key": "64|port-root|support"
+    },
+    {
+      "token_ids": [
+        13
+      ],
+      "lemma": "class",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Valid ordinary English context word; no eligible bank entry, so no bank credit."
+    },
+    {
+      "token_ids": [
+        16
+      ],
+      "lemma": "supporter",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Reviewed the activated bank sense and POS in this reference clause.",
+      "bank_key": "64|port-root|supporter"
+    },
+    {
+      "token_ids": [
+        18
+      ],
+      "lemma": "provide",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Reviewed the activated bank sense and POS in this reference clause.",
+      "bank_key": "32|pro|provide"
+    },
+    {
+      "token_ids": [
+        20
+      ],
+      "lemma": "portable",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "note": "Reviewed the activated bank sense and POS in this reference clause.",
+      "bank_key": "64|port-root|portable"
+    },
+    {
+      "token_ids": [
+        21
+      ],
+      "lemma": "photocopier",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Reviewed the activated bank sense and POS in this reference clause.",
+      "bank_key": "63|photo-root|photocopier"
+    },
+    {
+      "token_ids": [
+        23
+      ],
+      "lemma": "manager",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Reviewed the activated bank sense and POS in this reference clause.",
+      "bank_key": "58|manu-mani-man-root|manager"
+    },
+    {
+      "token_ids": [
+        26
+      ],
+      "lemma": "supportive",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "note": "Reviewed the activated bank sense and POS in this reference clause.",
+      "bank_key": "64|port-root|supportive"
+    },
+    {
+      "token_ids": [
+        28
+      ],
+      "lemma": "appreciate",
+      "pos": "verb",
+      "formation": "inflection",
+      "correct": true,
+      "note": "Valid ordinary English context word; no eligible bank entry, so no bank credit."
+    },
+    {
+      "token_ids": [
+        30
+      ],
+      "lemma": "portability",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Reviewed the activated bank sense and POS in this reference clause.",
+      "bank_key": "64|port-root|portability"
+    },
+    {
+      "token_ids": [
+        32
+      ],
+      "lemma": "photocopy",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Reviewed the activated bank sense and POS in this reference clause.",
+      "bank_key": "63|photo-root|photocopy"
+    },
+    {
+      "token_ids": [
+        34
+      ],
+      "lemma": "include",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Valid ordinary English context word; no eligible bank entry, so no bank credit."
+    },
+    {
+      "token_ids": [
+        36
+      ],
+      "lemma": "photograph",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Reviewed the activated bank sense and POS in this reference clause.",
+      "bank_key": "55|graph-root|photograph"
+    },
+    {
+      "token_ids": [
+        39
+      ],
+      "lemma": "class",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Valid ordinary English context word; no eligible bank entry, so no bank credit."
+    },
+    {
+      "token_ids": [
+        42
+      ],
+      "lemma": "nonprofit",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Reviewed the activated bank sense and POS in this reference clause.",
+      "bank_key": "25|non|nonprofit"
+    },
+    {
+      "token_ids": [
+        44
+      ],
+      "lemma": "reuse",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Reviewed the activated bank sense and POS in this reference clause.",
+      "bank_key": "33|re|reuse"
+    },
+    {
+      "token_ids": [
+        46
+      ],
+      "lemma": "equipment",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Valid ordinary English context word; no eligible bank entry, so no bank credit."
+    },
+    {
+      "token_ids": [
+        49
+      ],
+      "lemma": "class",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Valid ordinary English context word; no eligible bank entry, so no bank credit."
+    }
+  ],
+  "observations": [],
+  "uncertain_keys": [],
+  "errors": []
+}

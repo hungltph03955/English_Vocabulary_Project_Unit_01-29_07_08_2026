@@ -1,0 +1,522 @@
+{
+  "schema_version": 1,
+  "text_sha256": "3e2660b31aaad25c8d182a09a7c289808699ab0d9200ec5e6a60b9abc78430b4",
+  "reviewed": true,
+  "meaning": [
+    {
+      "idea_id": "I1",
+      "score": 1,
+      "evidence": "The one nonprofit oganization can open free photography class.",
+      "note": "Preserves nonprofit institution, free photography class and possibility. Articles and organization spelling do not obscure this idea."
+    },
+    {
+      "idea_id": "I2",
+      "score": 1,
+      "evidence": "One photographer can support the class.",
+      "note": "Photographer helps the class; one/a is an acceptable variation here."
+    },
+    {
+      "idea_id": "I3",
+      "score": 0.5,
+      "evidence": "another supporter can provide a portable photocopy as well.",
+      "note": "Preserves a supporting person, provision and carryable adjective, but photocopy changes the copier machine to a document copy. Award frozen partial credit; essential idea is incomplete."
+    },
+    {
+      "idea_id": "I4",
+      "score": 0.5,
+      "evidence": "The manager is very supportive  and highly appreciated the portability the photography.",
+      "note": "Supportive attitude is explicit. Appreciation of the machine's portability is unclear because the complement names photography, an activity; award the preserved half. No extra meaning penalty solely for tense variation."
+    },
+    {
+      "idea_id": "I5",
+      "score": 0.5,
+      "evidence": "Eatch copy can have a image to study, in other hand the oganization can reuse the equipment for after class .",
+      "note": "Copy with an image for study is conveyed. Reuse is mentioned but for after class means after the lesson, not clearly for a later/another class. Award frozen half-credit; specify future-class purpose in revision."
+    }
+  ],
+  "clarity": {
+    "score": 2,
+    "rationale": "The overall charitable-class story is recoverable, but the reader must infer the device behind photocopy/photography and the future-class timing. Missing of and an ill-fitting connector obscure important links; basic articles/spelling add friction. Word count itself is within the design range."
+  },
+  "critical_contradictions": [],
+  "function_corrections": [
+    {
+      "token_id": 36,
+      "correction": "Each",
+      "note": "Eatch is a one-letter insertion typo for the determiner Each; retain it in spelling errors, exclude from content vocabulary."
+    }
+  ],
+  "lexical_units": [
+    {
+      "token_ids": [
+        2
+      ],
+      "lemma": "nonprofit",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "note": "Contextual activated-bank meaning and POS are correct; article/capitalization errors are graded separately.",
+      "bank_key": "25|non|nonprofit"
+    },
+    {
+      "token_ids": [
+        3
+      ],
+      "lemma": "oganization",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": false,
+      "note": "Misspelling of organization; keep exact original surface, with no bank credit."
+    },
+    {
+      "token_ids": [
+        5
+      ],
+      "lemma": "open",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Ordinary English content word outside the frozen eligible bank; no bank credit. Not automatically a language error."
+    },
+    {
+      "token_ids": [
+        6
+      ],
+      "lemma": "free",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "note": "Ordinary English content word outside the frozen eligible bank; no bank credit. Not automatically a language error."
+    },
+    {
+      "token_ids": [
+        7
+      ],
+      "lemma": "photography",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Contextual activated-bank meaning and POS are correct; article/capitalization errors are graded separately.",
+      "bank_key": "63|photo-root|photography"
+    },
+    {
+      "token_ids": [
+        8
+      ],
+      "lemma": "class",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Ordinary English content word outside the frozen eligible bank; no bank credit. Not automatically a language error."
+    },
+    {
+      "token_ids": [
+        10
+      ],
+      "lemma": "photographer",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Contextual activated-bank meaning and POS are correct; article/capitalization errors are graded separately.",
+      "bank_key": "63|photo-root|photographer"
+    },
+    {
+      "token_ids": [
+        12
+      ],
+      "lemma": "support",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Contextual activated-bank meaning and POS are correct; article/capitalization errors are graded separately.",
+      "bank_key": "64|port-root|support"
+    },
+    {
+      "token_ids": [
+        14
+      ],
+      "lemma": "class",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Ordinary English content word outside the frozen eligible bank; no bank credit. Not automatically a language error."
+    },
+    {
+      "token_ids": [
+        16
+      ],
+      "lemma": "supporter",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Contextual activated-bank meaning and POS are correct; article/capitalization errors are graded separately.",
+      "bank_key": "64|port-root|supporter"
+    },
+    {
+      "token_ids": [
+        18
+      ],
+      "lemma": "provide",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Contextual activated-bank meaning and POS are correct; article/capitalization errors are graded separately.",
+      "bank_key": "32|pro|provide"
+    },
+    {
+      "token_ids": [
+        20
+      ],
+      "lemma": "portable",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "note": "Portable is a correctly formed carryable adjective; the wrong object head is separately recorded on photocopy.",
+      "bank_key": "64|port-root|portable"
+    },
+    {
+      "token_ids": [
+        21
+      ],
+      "lemma": "photocopy",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": false,
+      "note": "Photocopy is a paper/document copy; source requires a photocopier machine, so the word choice changes the object.",
+      "bank_key": "63|photo-root|photocopy"
+    },
+    {
+      "token_ids": [
+        25
+      ],
+      "lemma": "manager",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Contextual activated-bank meaning and POS are correct; article/capitalization errors are graded separately.",
+      "bank_key": "58|manu-mani-man-root|manager"
+    },
+    {
+      "token_ids": [
+        28
+      ],
+      "lemma": "supportive",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "note": "Contextual activated-bank meaning and POS are correct; article/capitalization errors are graded separately.",
+      "bank_key": "64|port-root|supportive"
+    },
+    {
+      "token_ids": [
+        30
+      ],
+      "lemma": "highly",
+      "pos": "adverb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Ordinary English content word outside the frozen eligible bank; no bank credit. Not automatically a language error."
+    },
+    {
+      "token_ids": [
+        31
+      ],
+      "lemma": "appreciate",
+      "pos": "verb",
+      "formation": "inflection",
+      "correct": true,
+      "note": "Ordinary English content word outside the frozen eligible bank; no bank credit. Not automatically a language error."
+    },
+    {
+      "token_ids": [
+        33
+      ],
+      "lemma": "portability",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Portability is correctly used as the noun after the; missing of and wrong complement are recorded separately, not as another noun/adjective error.",
+      "bank_key": "64|port-root|portability"
+    },
+    {
+      "token_ids": [
+        35
+      ],
+      "lemma": "photography",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": false,
+      "note": "Photography denotes the activity, not the physical machine whose portability is appreciated.",
+      "bank_key": "63|photo-root|photography"
+    },
+    {
+      "token_ids": [
+        37
+      ],
+      "lemma": "copy",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Ordinary English content word outside the frozen eligible bank; no bank credit. Not automatically a language error."
+    },
+    {
+      "token_ids": [
+        39
+      ],
+      "lemma": "have",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Have is the lexical contain/possess verb here, not an auxiliary; explicitly included in the content denominator."
+    },
+    {
+      "token_ids": [
+        41
+      ],
+      "lemma": "image",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Ordinary English content word outside the frozen eligible bank; no bank credit. Not automatically a language error."
+    },
+    {
+      "token_ids": [
+        43
+      ],
+      "lemma": "study",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Ordinary English content word outside the frozen eligible bank; no bank credit. Not automatically a language error."
+    },
+    {
+      "token_ids": [
+        46
+      ],
+      "lemma": "hand",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": false,
+      "note": "Part of the incorrect connector in other hand; source needs addition, not contrast. No bank credit."
+    },
+    {
+      "token_ids": [
+        48
+      ],
+      "lemma": "oganization",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": false,
+      "note": "Misspelling of organization; keep exact original surface, with no bank credit."
+    },
+    {
+      "token_ids": [
+        50
+      ],
+      "lemma": "reuse",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Contextual activated-bank meaning and POS are correct; article/capitalization errors are graded separately.",
+      "bank_key": "33|re|reuse"
+    },
+    {
+      "token_ids": [
+        52
+      ],
+      "lemma": "equipment",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Ordinary English content word outside the frozen eligible bank; no bank credit. Not automatically a language error."
+    },
+    {
+      "token_ids": [
+        55
+      ],
+      "lemma": "class",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Ordinary English content word outside the frozen eligible bank; no bank credit. Not automatically a language error."
+    }
+  ],
+  "observations": [
+    {
+      "bank_key": "25|non|nonprofit",
+      "outcome": "correct",
+      "token_ids": [
+        2
+      ],
+      "note": "Correct nonprofit adjective modifying organization; spelling of the head is a separate error."
+    },
+    {
+      "bank_key": "63|photo-root|photographer",
+      "outcome": "correct",
+      "token_ids": [
+        10
+      ],
+      "note": "Correct person noun, unhinted in the issued eight hints."
+    },
+    {
+      "bank_key": "64|port-root|support",
+      "outcome": "correct",
+      "token_ids": [
+        12
+      ],
+      "note": "Correct helping verb, unhinted as a standalone lemma."
+    },
+    {
+      "bank_key": "64|port-root|supporter",
+      "outcome": "correct",
+      "token_ids": [
+        16
+      ],
+      "note": "Correct hinted person noun despite lowercase after full stop."
+    },
+    {
+      "bank_key": "32|pro|provide",
+      "outcome": "correct",
+      "token_ids": [
+        18
+      ],
+      "note": "Correct unhinted supply verb."
+    },
+    {
+      "bank_key": "64|port-root|portable",
+      "outcome": "correct",
+      "token_ids": [
+        20
+      ],
+      "note": "Correct hinted adjective role; document/machine substitution is on photocopy."
+    },
+    {
+      "bank_key": "63|photo-root|photocopy",
+      "outcome": "wrong",
+      "token_ids": [
+        21
+      ],
+      "contrast_keys": [
+        "63|photo-root|photocopier"
+      ],
+      "note": "Wrong paper-copy noun where a machine is required."
+    },
+    {
+      "bank_key": "58|manu-mani-man-root|manager",
+      "outcome": "correct",
+      "token_ids": [
+        25
+      ],
+      "note": "Correct unhinted person noun."
+    },
+    {
+      "bank_key": "64|port-root|supportive",
+      "outcome": "correct",
+      "token_ids": [
+        28
+      ],
+      "note": "Correct hinted adjective predicative use after is very."
+    },
+    {
+      "bank_key": "64|port-root|portability",
+      "outcome": "correct",
+      "token_ids": [
+        33
+      ],
+      "note": "Correct hinted noun role after the; wrong complement handled on photography."
+    },
+    {
+      "bank_key": "63|photo-root|photography",
+      "outcome": "wrong",
+      "token_ids": [
+        35
+      ],
+      "contrast_keys": [
+        "63|photo-root|photocopier"
+      ],
+      "note": "Mixed use: photography class correct at token 7; token 35 incorrectly identifies the physical machine. No full-lemma bank credit for this attempt."
+    },
+    {
+      "bank_key": "33|re|reuse",
+      "outcome": "correct",
+      "token_ids": [
+        50
+      ],
+      "note": "Correct hinted reuse verb; future-class purpose is an idea/phrase issue, not a wrong verb lemma."
+    }
+  ],
+  "uncertain_keys": [],
+  "errors": [
+    {
+      "quote": "a portable photocopy",
+      "correction": "a portable photocopier",
+      "explanation_vi": "Photocopy là bản sao, còn photocopier mới là máy sao chụp được cung cấp cho lớp. Portable đang dùng đúng tính từ; lỗi nằm ở tên đồ vật.",
+      "bank_keys": [
+        "63|photo-root|photocopy",
+        "63|photo-root|photocopier"
+      ]
+    },
+    {
+      "quote": "the portability the photography",
+      "correction": "the portability of the photocopier",
+      "explanation_vi": "Portability là danh từ dùng đúng vai trò. Cụm này cần of và danh từ chỉ máy; photography là hoạt động nhiếp ảnh, không phải máy. Có thể viết gọn its portability.",
+      "bank_keys": [
+        "64|port-root|portability",
+        "63|photo-root|photography",
+        "63|photo-root|photocopier"
+      ]
+    },
+    {
+      "quote": "for after class",
+      "correction": "for another class",
+      "explanation_vi": "After class là sau giờ học. Đề nói tái sử dụng cho một lớp sau/khác; cần another class, a future class hoặc later classes.",
+      "bank_keys": []
+    },
+    {
+      "quote": "The one nonprofit oganization can open free photography class.",
+      "correction": "A nonprofit organization can open a free photography class.",
+      "explanation_vi": "Dùng a cho tổ chức mới được giới thiệu, sửa organization và thêm a trước danh từ đếm được photography class. Can open vẫn truyền đạt ý; offer/provide là lựa chọn khác tự nhiên.",
+      "bank_keys": []
+    },
+    {
+      "quote": "oganization",
+      "correction": "organization",
+      "explanation_vi": "Sửa chính tả organization ở cả hai lần xuất hiện.",
+      "bank_keys": []
+    },
+    {
+      "quote": "Eatch",
+      "correction": "Each",
+      "explanation_vi": "Sửa chính tả từ chỉ lượng Each. Đây là từ chức năng nên không được coi là một mục từ nội dung mới.",
+      "bank_keys": []
+    },
+    {
+      "quote": "a image",
+      "correction": "an image",
+      "explanation_vi": "Image bắt đầu bằng âm nguyên âm nên dùng an. Từ image vẫn truyền đạt nghĩa ảnh; có thể dùng photograph trong ngữ cảnh lớp nhiếp ảnh để thực hành từ trong kho.",
+      "bank_keys": []
+    },
+    {
+      "quote": "another supporter",
+      "correction": "Another supporter",
+      "explanation_vi": "Viết hoa Another sau dấu chấm; supporter đang đúng danh từ chỉ người.",
+      "bank_keys": [
+        "64|port-root|supporter"
+      ]
+    },
+    {
+      "quote": "in other hand",
+      "correction": "and",
+      "explanation_vi": "Hai vế đang bổ sung thông tin nên nối bằng and/also/in addition. On the other hand là thành ngữ nêu đối lập, không phù hợp quan hệ ở đây.",
+      "bank_keys": []
+    }
+  ],
+  "style_notes": [
+    {
+      "quote": "is very supportive  and highly appreciated",
+      "suggestion": "is very supportive and greatly appreciates",
+      "note": "Present-tense wording fits this scenario most directly. Coordinating a present trait and a past action can be grammatical in another context; no automatic meaning penalty solely for this tense choice."
+    }
+  ],
+  "source_provenance": "Writing/drafts/WR-2026-11-26-01/submission-001-source.json"
+}

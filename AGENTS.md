@@ -269,3 +269,24 @@ After every graded quiz:
 - Never generate Daily Quick on Friday.
 - Never generate Weekly Quick on the last Friday of the month.
 - Never repeat yesterday's sentences unless intentionally testing Recovery.
+
+## 14. Vietnamese-to-English Writing Practice
+
+For requests such as `Writing hôm nay`, a Vietnamese paragraph to render in
+English, grading a saved Writing response, or reviewing Writing progress,
+read `Writing/AGENTS.md` and `Writing/skills/vi-en-writing-coach/SKILL.md`.
+The six specialist roles are linked from that entry point.
+
+Writing uses the shared live vocabulary and Recovery context, with its own
+saved lessons, attempts, topic rotation and progression under `Writing/`.
+Its progressive length/hint levels are separate from the Quick 12/30/50
+calendar. Ordinary `gen quick` requests continue using this manual's quiz
+workflow. Do not alter root quiz scores, CSV priorities, dates or Tactics
+cursor automatically from Writing results. This routing does not install
+skills outside the user's requested Writing folder.
+
+Writing preference saved 2026-11-27: one practice per local day, one submission
+and grade per lesson. A failed result is finished practice, not rewrite homework.
+Use a fresh paragraph/topic on another day; revisit errors naturally in that new
+context. Do not ask the learner to repeat the same paragraph. Questions about
+feedback or a requested model remain available without reopening the task.

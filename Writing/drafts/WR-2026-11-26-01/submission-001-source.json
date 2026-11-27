@@ -1,0 +1,6 @@
+{
+  "source_file": "Writing/implement/Writing WR-2026-11-26-01.md",
+  "section": "implement",
+  "source_sha256": "840413277D1ADF390CC608B5958892791ED0268A7528A53A949D7E0F4044BF80",
+  "extraction": "Removed Markdown blockquote marker only; retained spelling, punctuation and internal spacing. Artifact has a final newline."
+}

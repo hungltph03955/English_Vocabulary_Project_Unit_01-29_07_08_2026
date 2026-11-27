@@ -1,0 +1,16 @@
+{
+  "template_only": true,
+  "schema_version": 1,
+  "text_sha256": "",
+  "reviewed": false,
+  "meaning": [],
+  "clarity": {
+    "score": 0,
+    "rationale": ""
+  },
+  "critical_contradictions": [],
+  "lexical_units": [],
+  "observations": [],
+  "uncertain_keys": [],
+  "errors": []
+}

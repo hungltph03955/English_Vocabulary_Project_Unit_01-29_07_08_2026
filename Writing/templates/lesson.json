@@ -1,0 +1,21 @@
+{
+  "template_only": true,
+  "schema_version": 1,
+  "id": "WR-YYYY-MM-DD-01",
+  "local_date": "YYYY-MM-DD",
+  "timezone": "Asia/Saigon",
+  "level": 1,
+  "topic_family": "",
+  "subtopic": "",
+  "genre": "explanation",
+  "scenario_kind": "hypothetical",
+  "seed": "",
+  "vietnamese": "",
+  "bank_snapshot": "",
+  "bank_sha256": "",
+  "target_keys": [],
+  "hints": [],
+  "ideas": [],
+  "allowed_entities": [],
+  "sources": []
+}

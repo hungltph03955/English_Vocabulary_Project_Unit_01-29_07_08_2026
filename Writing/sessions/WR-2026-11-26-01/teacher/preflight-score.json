@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "lesson_id": "WR-2026-11-26-01",
+  "text_sha256": "abf25648e3560402c685a2a66647db1a0f076d2cae69f31cd73eff5145f55c4d",
+  "pass": true,
+  "gates": {
+    "meaning": true,
+    "vocabulary": true,
+    "clarity": true,
+    "essential": true,
+    "contradictions": true,
+    "reference_length": true
+  },
+  "meaning": {
+    "earned": 5,
+    "total": 5,
+    "fraction": 1
+  },
+  "vocabulary": {
+    "credited": 14,
+    "distinct": 19,
+    "fraction": 0.7368421052631579,
+    "units": [
+      {
+        "lemma": "nonprofit",
+        "occurrences": 2,
+        "credited": true,
+        "keys": [
+          "25|non|nonprofit",
+          "25|non|nonprofit"
+        ]
+      },
+      {
+        "lemma": "provide",
+        "occurrences": 2,
+        "credited": true,
+        "keys": [
+          "32|pro|provide",
+          "32|pro|provide"
+        ]
+      },
+      {
+        "lemma": "free",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "photography",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "63|photo-root|photography"
+        ]
+      },
+      {
+        "lemma": "class",
+        "occurrences": 4,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "photographer",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "63|photo-root|photographer"
+        ]
+      },
+      {
+        "lemma": "support",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "64|port-root|support"
+        ]
+      },
+      {
+        "lemma": "supporter",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "64|port-root|supporter"
+        ]
+      },
+      {
+        "lemma": "portable",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "64|port-root|portable"
+        ]
+      },
+      {
+        "lemma": "photocopier",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "63|photo-root|photocopier"
+        ]
+      },
+      {
+        "lemma": "manager",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "58|manu-mani-man-root|manager"
+        ]
+      },
+      {
+        "lemma": "supportive",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "64|port-root|supportive"
+        ]
+      },
+      {
+        "lemma": "appreciate",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "portability",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "64|port-root|portability"
+        ]
+      },
+      {
+        "lemma": "photocopy",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "63|photo-root|photocopy"
+        ]
+      },
+      {
+        "lemma": "include",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "photograph",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "55|graph-root|photograph"
+        ]
+      },
+      {
+        "lemma": "reuse",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "33|re|reuse"
+        ]
+      },
+      {
+        "lemma": "equipment",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      }
+    ]
+  },
+  "clarity": {
+    "score": 3,
+    "rationale": "Four coherent beginner-level sentences with clear actors and consistent suggestion language. References of its and equipment are recoverable; no contradictory fact or forced word role."
+  },
+  "missing_essential": [],
+  "word_count": 50,
+  "teacher_reviewed": true
+}

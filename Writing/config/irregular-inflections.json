@@ -1,0 +1,145 @@
+{
+  "be": [
+    "am",
+    "is",
+    "are",
+    "was",
+    "were",
+    "been",
+    "being"
+  ],
+  "have": [
+    "has",
+    "had"
+  ],
+  "do": [
+    "does",
+    "did",
+    "done"
+  ],
+  "go": [
+    "goes",
+    "went",
+    "gone"
+  ],
+  "take": [
+    "took",
+    "taken"
+  ],
+  "make": [
+    "made"
+  ],
+  "buy": [
+    "bought"
+  ],
+  "bring": [
+    "brought"
+  ],
+  "write": [
+    "wrote",
+    "written"
+  ],
+  "read": [
+    "read"
+  ],
+  "see": [
+    "saw",
+    "seen"
+  ],
+  "give": [
+    "gave",
+    "given"
+  ],
+  "get": [
+    "got",
+    "gotten"
+  ],
+  "run": [
+    "ran",
+    "running"
+  ],
+  "swim": [
+    "swam",
+    "swum",
+    "swimming"
+  ],
+  "ride": [
+    "rode",
+    "ridden"
+  ],
+  "choose": [
+    "chose",
+    "chosen"
+  ],
+  "teach": [
+    "taught"
+  ],
+  "think": [
+    "thought"
+  ],
+  "find": [
+    "found"
+  ],
+  "leave": [
+    "left"
+  ],
+  "build": [
+    "built"
+  ],
+  "send": [
+    "sent"
+  ],
+  "spend": [
+    "spent"
+  ],
+  "pay": [
+    "paid"
+  ],
+  "feel": [
+    "felt"
+  ],
+  "keep": [
+    "kept"
+  ],
+  "hold": [
+    "held"
+  ],
+  "meet": [
+    "met"
+  ],
+  "say": [
+    "said"
+  ],
+  "tell": [
+    "told"
+  ],
+  "child": [
+    "children"
+  ],
+  "person": [
+    "people"
+  ],
+  "man": [
+    "men"
+  ],
+  "woman": [
+    "women"
+  ],
+  "foot": [
+    "feet"
+  ],
+  "tooth": [
+    "teeth"
+  ],
+  "mouse": [
+    "mice"
+  ],
+  "good": [
+    "better",
+    "best"
+  ],
+  "bad": [
+    "worse",
+    "worst"
+  ]
+}

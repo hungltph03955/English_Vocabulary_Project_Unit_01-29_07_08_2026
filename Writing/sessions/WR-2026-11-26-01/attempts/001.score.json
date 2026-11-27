@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "lesson_id": "WR-2026-11-26-01",
+  "text_sha256": "3e2660b31aaad25c8d182a09a7c289808699ab0d9200ec5e6a60b9abc78430b4",
+  "pass": false,
+  "gates": {
+    "meaning": false,
+    "vocabulary": false,
+    "clarity": false,
+    "essential": false,
+    "contradictions": true
+  },
+  "meaning": {
+    "earned": 3.5,
+    "total": 5,
+    "fraction": 0.7
+  },
+  "vocabulary": {
+    "credited": 10,
+    "distinct": 24,
+    "fraction": 0.4166666666666667,
+    "units": [
+      {
+        "lemma": "nonprofit",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "25|non|nonprofit"
+        ]
+      },
+      {
+        "lemma": "oganization",
+        "occurrences": 2,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "open",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "free",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "photography",
+        "occurrences": 2,
+        "credited": false,
+        "keys": [
+          "63|photo-root|photography",
+          "63|photo-root|photography"
+        ]
+      },
+      {
+        "lemma": "class",
+        "occurrences": 3,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "photographer",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "63|photo-root|photographer"
+        ]
+      },
+      {
+        "lemma": "support",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "64|port-root|support"
+        ]
+      },
+      {
+        "lemma": "supporter",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "64|port-root|supporter"
+        ]
+      },
+      {
+        "lemma": "provide",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "32|pro|provide"
+        ]
+      },
+      {
+        "lemma": "portable",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "64|port-root|portable"
+        ]
+      },
+      {
+        "lemma": "photocopy",
+        "occurrences": 1,
+        "credited": false,
+        "keys": [
+          "63|photo-root|photocopy"
+        ]
+      },
+      {
+        "lemma": "manager",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "58|manu-mani-man-root|manager"
+        ]
+      },
+      {
+        "lemma": "supportive",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "64|port-root|supportive"
+        ]
+      },
+      {
+        "lemma": "highly",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "appreciate",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "portability",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "64|port-root|portability"
+        ]
+      },
+      {
+        "lemma": "copy",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "have",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "image",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "study",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "hand",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "reuse",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "33|re|reuse"
+        ]
+      },
+      {
+        "lemma": "equipment",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      }
+    ]
+  },
+  "clarity": {
+    "score": 2,
+    "rationale": "The overall charitable-class story is recoverable, but the reader must infer the device behind photocopy/photography and the future-class timing. Missing of and an ill-fitting connector obscure important links; basic articles/spelling add friction. Word count itself is within the design range."
+  },
+  "missing_essential": [
+    "I3"
+  ],
+  "word_count": 56,
+  "excluded_function_spelling": [
+    {
+      "token_id": 36,
+      "correction": "Each",
+      "note": "Eatch is a one-letter insertion typo for the determiner Each; retain it in spelling errors, exclude from content vocabulary."
+    }
+  ],
+  "teacher_reviewed": true
+}

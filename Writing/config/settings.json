@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "timezone": "Asia/Saigon",
+  "practice_policy": {
+    "max_new_lessons_per_day": 1,
+    "max_grades_per_day": 1,
+    "max_graded_attempts_per_lesson": 1,
+    "close_after_grading": true,
+    "request_rewrite_on_failure": false,
+    "review_errors_in_new_topics": true
+  },
+  "bank_file": "../VOCABULARY_STATE.csv",
+  "thresholds": {
+    "meaning": 0.8,
+    "vocabulary": 0.7,
+    "clarity": 3
+  },
+  "levels": [
+    {
+      "id": 1,
+      "min_words": 50,
+      "max_words": 70,
+      "min_hints": 6,
+      "max_hints": 8,
+      "default_hints": 8,
+      "idea_count": 5
+    },
+    {
+      "id": 2,
+      "min_words": 80,
+      "max_words": 110,
+      "min_hints": 4,
+      "max_hints": 6,
+      "default_hints": 6,
+      "idea_count": 6
+    },
+    {
+      "id": 3,
+      "min_words": 120,
+      "max_words": 160,
+      "min_hints": 2,
+      "max_hints": 4,
+      "default_hints": 4,
+      "idea_count": 7
+    },
+    {
+      "id": 4,
+      "min_words": 170,
+      "max_words": 220,
+      "min_hints": 0,
+      "max_hints": 2,
+      "default_hints": 2,
+      "idea_count": 8
+    }
+  ],
+  "progression": {
+    "passes": 3,
+    "hint_step": 2,
+    "failures_for_more_hints": 2
+  },
+  "topic_rotation": {
+    "avoid_recent_families": 3,
+    "work_window": 6,
+    "max_work_in_window": 2
+  },
+  "coverage_policy": "distinct_lemma_all_uses_correct"
+}

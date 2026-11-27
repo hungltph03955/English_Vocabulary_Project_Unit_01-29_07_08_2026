@@ -210,3 +210,17 @@ do not treat it as active vocabulary unless the user explicitly asks to add it.
 
 If a word appears only in `NEW_WORD_CANDIDATES.md`, treat it as a candidate for
 future update, not as required quiz vocabulary.
+
+## 8. Vietnamese-to-English Writing
+
+Use `Writing/AGENTS.md` and `Writing/skills/vi-en-writing-coach/SKILL.md` for
+Writing practice. Reuse this project's context reading, memory, feedback
+and Recovery principles. Topic variety, staged hints, meaning coverage,
+correct-use bank coverage and clarity are specified under Writing/references.
+Writing logs preserve production evidence separately from multiple-choice
+Quick retrievals. Hinted or model-assisted writing never automatically clears
+root Recovery. Quick schedule and grading rules above remain in effect for Quick.
+
+Writing daily preference (2026-11-27): one exercise and one grade per day;
+finish after feedback whether it passes or fails. Never prescribe a rewrite as
+routine homework. Practice errors again in new topics on later days.
