@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "lesson_id": "WR-2026-11-30-01",
+  "text_sha256": "e70b8f0c03e7f6dadd8e4dced03f3edf78c33eb876836f1147bd335b1278b61d",
+  "pass": true,
+  "gates": {
+    "meaning": true,
+    "vocabulary": true,
+    "clarity": true,
+    "essential": true,
+    "contradictions": true,
+    "reference_length": true
+  },
+  "meaning": {
+    "earned": 5,
+    "total": 5,
+    "fraction": 1
+  },
+  "vocabulary": {
+    "credited": 20,
+    "distinct": 24,
+    "fraction": 0.8333333333333334,
+    "units": [
+      {
+        "lemma": "midday",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "22|mid|midday"
+        ]
+      },
+      {
+        "lemma": "jog",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "8|tactics-u08|jog"
+        ]
+      },
+      {
+        "lemma": "suburb",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "35|sub|suburb"
+        ]
+      },
+      {
+        "lemma": "depart",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "60|part-root|depart"
+        ]
+      },
+      {
+        "lemma": "prepare",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "31|pre|prepare"
+        ]
+      },
+      {
+        "lemma": "portable",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "64|port-root|portable"
+        ]
+      },
+      {
+        "lemma": "pedometer",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "61|ped-root|pedometer"
+        ]
+      },
+      {
+        "lemma": "remind",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "33|re|remind"
+        ]
+      },
+      {
+        "lemma": "everyone",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "hydrate",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "56|hydro-hydr-root|hydrate"
+        ]
+      },
+      {
+        "lemma": "supportive",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "64|port-root|supportive"
+        ]
+      },
+      {
+        "lemma": "friend",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "provide",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "32|pro|provide"
+        ]
+      },
+      {
+        "lemma": "water",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "proceed",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "32|pro|proceed"
+        ]
+      },
+      {
+        "lemma": "comfortable",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "3|tactics-u03|comfortable"
+        ]
+      },
+      {
+        "lemma": "pace",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "progress",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "32|pro|progress"
+        ]
+      },
+      {
+        "lemma": "gradual",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "54|grad-gress-root|gradual"
+        ]
+      },
+      {
+        "lemma": "persevere",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "29|per|persevere"
+        ]
+      },
+      {
+        "lemma": "outdoor",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "27|out|outdoor"
+        ]
+      },
+      {
+        "lemma": "activity",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "43|act-root|activity"
+        ]
+      },
+      {
+        "lemma": "particularly",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "60|part-root|particularly"
+        ]
+      },
+      {
+        "lemma": "important",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "64|port-root|important"
+        ]
+      }
+    ]
+  },
+  "clarity": {
+    "score": 4,
+    "rationale": "Four connected sentences describe a fictional leisure routine. Before-departure details elaborate the opening overview; actors, device referent, conjunction and causal link are clear. The reference is a feasibility witness; valid paraphrases remain acceptable."
+  },
+  "missing_essential": [],
+  "word_count": 50,
+  "excluded_function_spelling": [],
+  "teacher_reviewed": true
+}

@@ -1,7 +1,7 @@
 # Tactics Rotation State
 
 Date initialized: Monday 2026-10-12
-Last updated: Thursday 2026-11-26 after Daily grading, 10/12; carried pair reserved for November 27 Monthly
+Last updated: Monday 2026-11-30 after Daily grading, 10/12; next pair bed/bedside
 Source: Tactics Vocabulary Index images, pages 110-112
 Source units: Tactics 01-24
 Detailed mapping: `TACTICS_IMPORT_MAP.csv`
@@ -24,6 +24,52 @@ answer or distractor. An item becomes eligible only when this rotation selects
 it and its source text has `ocr_status=verified`.
 
 ## Current Cursor
+
+- Current pass A; current source unit T09. Next unscheduled cursor
+  TACTICS-U09-004. Current pending Quick: none. DQ-2026-11-30 graded 10/12.
+- Next Daily December 1 scheduled IDs: TACTICS-U09-002 bed (sleeping-furniture
+  noun), TACTICS-U09-003 bedside (area beside a bed; situated/used beside it).
+  Both verified Tier A queued/P2, untested. Definitions normalized in bank/map;
+  import dates preserved. Shared bed T16 source independently unscheduled/untested.
+- Windsurfing U08-012 Q9 C correct unmarked -> new_unit/P2; normal review
+  December 7. Battery U09-001 Q10 C compartment versus B battery, wrong
+  unmarked -> Recovery P2. Selected compartment reactivates P3 -> Recovery P2.
+- No November 27 result inferred. Bank 1,471 rows, 774 nonqueued/697 queued.
+  No extra queued item eligible; no next quiz issued by grading.
+- Unit 64 historical correct coverage 10/12; remaining first targets
+  importation/support. Daily 5 Recovery + 3 current/new (include earlier
+  unfinished coverage as needed) + 2 Tactics + 1 recent/due + 1 cooldown.
+  Next Friday December 4 Weekly 30; December 25 Monthly 50.
+
+## Grading Ledger - Monday 2026-11-30
+
+Exact source: QUIZ_2026-11-30_DAILY.md. Overall 10/12 (83.3%).
+
+| Target ID | Lemma | Q | Final / key | Result | Confidence | Error type | Current state | Earliest normal review |
+|---|---|---:|---|---|---|---|---|---|
+| TACTICS-U08-012 | windsurfing | 9 | C / C | correct; first check | no uncertainty marker | none | new_unit/P2 | 2026-12-07 |
+| TACTICS-U09-001 | battery | 10 | C / B | wrong; first check | no uncertainty marker | storage space versus electrical power source | recovery/P2 | Recovery due |
+
+Next verified pair bed U09-002/bedside U09-003 stays queued/P2; cursor U09-004.
+No independent T16 bed retrieval. Supporter-family error is WF64 only.
+
+### November 30 issuance - historical pre-grading snapshot
+
+- Current pending quiz: DQ-2026-11-30, awaiting answers; exact source
+  QUIZ_2026-11-30_DAILY.md. Current pass A; carried batch T08 -> T09.
+- Explicit scheduled eligibility for today's Daily: TACTICS-U08-012 windsurfing
+  Q9 and TACTICS-U09-001 battery Q10. Both verified Tier A, queued/P2, untested.
+  Exact source rows and contextual meanings checked before issuance.
+- No November 27 Monthly quiz/result exists. Carry its unissued pair to today;
+  original map planned-date notes are historical, not tested events.
+- Next unscheduled cursor TACTICS-U09-002 unchanged. No extra queued option,
+  no skipped target, no bank/map result or status/date change from issuance.
+- Grade this source before advancing. Bank 1,471 rows: 772 nonqueued/699 queued.
+- Today Monday November 30 Daily 12 uses Unit 64 transition 5 Recovery +
+  3 current + 2 Tactics + 1 recent/due + 1 cooldown. Unit 64 unfinished 5/12;
+  Unit 63 initial 8/8 retained. Next Friday December 4 Weekly 30.
+
+### November 26 cursor and November 27 plan - historical snapshot
 
 - Current pass: A - anchor words
 - Current source unit: Tactics Unit 08; carried Monthly batch reaches Unit 09
@@ -472,8 +518,8 @@ Pass-A anchors for the current unit; exact scheduled eligibility is above.
 | T05 | 36 | 36 | 36 | 0 | 0 | 22 | 8 | 6 | Pass-A anchors tested |
 | T06 | 43 | 43 | 39 | 3 | 1 | 27 | 14 | 2 | Pass-A anchors tested |
 | T07 | 37 | 37 | 34 | 2 | 1 | 23 | 10 | 4 | Pass-A anchors tested |
-| T08 | 29 | 29 | 29 | 0 | 0 | 12 | 15 | 2 | U08-001 to U08-011 tested; U08-012 next Monthly |
-| T09 | 41 | 41 | 38 | 3 | 0 | 26 | 15 | 0 | U09-001 next Monthly; U09-002 next unscheduled |
+| T08 | 29 | 29 | 29 | 0 | 0 | 12 | 15 | 2 | U08-001 to U08-012 tested; windsurfing first success |
+| T09 | 41 | 41 | 38 | 3 | 0 | 26 | 15 | 0 | U09-001 battery Recovery; U09-002/003 next; cursor U09-004 |
 | T10 | 28 | 28 | 26 | 0 | 2 | 19 | 8 | 1 | U10-001, 002, 003, 005, 006 |
 | T11 | 25 | 25 | 22 | 0 | 3 | 11 | 7 | 7 | U11-001, 003, 004, 006, 007 |
 | T12 | 40 | 40 | 37 | 2 | 1 | 23 | 12 | 5 | U12-001 to U12-005 |
@@ -528,6 +574,19 @@ The detailed mapping row retains the printed form and source. The main CSV row
 stores the canonical lemma or phrase.
 
 ## Quick Allocation
+
+Current override after November 30 grading: Unit 64 unfinished historical
+10/12, with importation/support awaiting first targets. Supporter/supportive
+now P1; portable/portability first fully correct pair still P1. Particular
+enters P3, compartment reactivates P2 and battery first miss enters P2.
+Daily 5 Recovery + 3 current/new (two Unit 64 plus earlier unfinished coverage)
++ 2 Tactics + 1 recent/due + 1 cooldown. Next scheduled pair bed/bedside,
+cursor U09-004; bank 1,471 rows, 774 nonqueued/697 queued. Unit 63 initial 8/8.
+Weekly December 4 keeps transition 8 Recovery + 6 current/new + 6 Tactics +
+6 due/recent + 4 tour/family, using earlier unfinished terms as needed.
+No next quiz issued. Earlier allocation snapshots below are historical.
+
+### Historical allocation after November 26
 
 Current phase: Unit 64 transition after November 26 grading, with next
 last-Friday Monthly 50 on November 27. Portable/portability P1 from repeated

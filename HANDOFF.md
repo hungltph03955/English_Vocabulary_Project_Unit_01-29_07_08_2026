@@ -1,6 +1,6 @@
 # English Vocabulary Project - HANDOFF
 
-Date: Thursday 2026-11-26
+Date: Monday 2026-11-30
 Package: `English_Vocabulary_Project_Unit_01-29_07_08_2026.zip`
 Current scope: Unit 01-64 plus Tactics Units 01-24
 
@@ -16,10 +16,10 @@ Read `AGENTS.md` first. Then read the current state files in this order:
 3. `HANDOFF.md`
 4. `ROTATION_STATE.md`
 5. `TACTICS_ROTATION_STATE.md`
-6. latest `RECOVERY_PRIORITIES_*.md` (`RECOVERY_PRIORITIES_2026-11-26.md`)
+6. latest `RECOVERY_PRIORITIES_*.md` (`RECOVERY_PRIORITIES_2026-11-30.md`)
 7. `WORD_FORMATION_ADDENDUM_Units_22-34.md`
 8. `VOCABULARY_STATE.csv`
-9. latest `QUIZ_HISTORY_*.md` (`QUIZ_HISTORY_WEEK_2026-11-23_to_2026-11-27.md`)
+9. latest `QUIZ_HISTORY_*.md` (`QUIZ_HISTORY_WEEK_2026-11-30_to_2026-12-04.md`)
 10. monthly reports if the task touches cumulative performance
 
 When Tactics targets are scheduled, read their exact rows from
@@ -47,6 +47,40 @@ its live state/history become the source of truth after use. Tests are isolated.
 Root bank/Quick/Tactics records and their current states below are preserved.
 
 ## Current operating state
+
+DQ-2026-11-30 completed 10/12 (83.3%); wrong unmarked Q4 supporter for
+supportive and Q10 compartment for battery. Ten correct unmarked; no uncertain/
+unresolved item, reasoning or incidental unknown word. Exact source/history
+saved; latest Recovery November 30. Supporter/supportive repeated inverse role
+error raises P2 -> P1 despite Q3 supporter correction. Portable/portability
+first fully correct pair since latest error stays P1 for further varied checks.
+Battery enters Recovery P2; compartment reactivates P3 -> P2. Particular second
+correction enters cooldown/P3; multilingual remains P3. Unit 64 historical
+correct coverage 10/12, only importation/support lack first targets; four family
+forms remain P1. Unit 63 initial 8/8 retained. Participate first success takes
+Unit 60 fresh correct coverage to 6/9. Windsurfing first success -> new_unit/P2,
+normal review December 7. Bank 1,471 rows, 774 nonqueued/697 queued.
+No Quick pending. Next December 1 Daily pair bed U09-002/bedside U09-003:
+verified queued/P2, contextual definitions checked, dates unchanged; bed T16
+independently unscheduled/untested. Cursor U09-004. Continue Daily 5 Recovery +
+3 current/new (two unfinished Unit 64 plus earlier unfinished coverage) +
+2 Tactics + 1 recent/due + 1 cooldown. Next Friday December 4 Weekly 30;
+December 25 Monthly 50. No November 27 result or candidate promotion.
+Writing WR-2026-11-30-01 is separately issued and pending; Writing records and
+its frozen snapshot remain unchanged. Earlier issuance/grading plans historical.
+
+DQ-2026-11-30 issued and awaiting answers; exact source QUIZ_2026-11-30_DAILY.md,
+history QUIZ_HISTORY_WEEK_2026-11-30_to_2026-12-04.md. Daily transition 5 Recovery
+portability/portable P1 and supporter/supportive/particular P2; 3 first Unit 64
+exportation/important/porter; carried Tactics windsurfing U08-012/battery U09-001;
+recent first participate WF60; cooldown multilingual WF24. No November 27
+Monthly quiz/result exists. Its unissued verified pair is reassigned to today's
+Daily; cursor U09-002 unchanged. No score, bank date/status/priority, map result,
+Recovery/Cooldown or candidate changes. Unit 64 historical correct coverage 5/12,
+Unit 63 initial 8/8; bank 1,471 rows, 772 nonqueued/699 queued. Last completed
+November 26 result below retained. Latest Recovery remains November 26.
+Next Friday December 4 Weekly 30; last Friday December 25 Monthly 50.
+The November 26 and earlier planning snapshots below are historical.
 
 DQ-2026-11-26 completed 10/12 (83.3%). Wrong Q2 portable for portability
 and Q8 supportive for supporter. Ten correct unmarked; no uncertain/unresolved

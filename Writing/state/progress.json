@@ -4,9 +4,11 @@
   "hints": 8,
   "initial_pass_streak": [],
   "consecutive_initial_failures": 1,
-  "issued": 1,
+  "issued": 2,
   "initial_graded": 1,
   "revisions": 0,
-  "pending": [],
-  "last_event_id": "1872b446-7b06-4536-980e-5a589f291871"
+  "pending": [
+    "WR-2026-11-30-01"
+  ],
+  "last_event_id": "179d2af3-a50d-4e8c-82fc-89232734716c"
 }

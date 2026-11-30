@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "WR-2026-11-30-01",
+  "local_date": "2026-11-30",
+  "timezone": "Asia/Saigon",
+  "level": 1,
+  "topic_family": "leisure",
+  "subtopic": "Một buổi chạy bộ ở ngoại ô",
+  "genre": "narrative",
+  "scenario_kind": "hypothetical",
+  "seed": "WR-2026-11-30-01",
+  "vietnamese": "Buổi trưa, chúng tôi chạy bộ chậm ở vùng ngoại ô. Trước khi khởi hành, tôi chuẩn bị một máy đếm bước chân dễ mang theo và nhắc mọi người bổ sung nước. Người bạn nhiệt tình hỗ trợ của tôi chuẩn bị nước cho nhóm, rồi chúng tôi tiếp tục với nhịp độ thoải mái. Dù tiến bộ từ từ, chúng tôi vẫn kiên trì vì hoạt động ngoài trời này đặc biệt quan trọng với tất cả chúng tôi.",
+  "bank_snapshot": "state/banks/8b5cbe5477c6f650f59efab5978dedfc4e05aec1e79e61a4e04ed107bb9b8073.json",
+  "bank_sha256": "b7bdc00f8004514e84a76cbb3aa4037265d56fc6a40d222c5df286d6b651db68",
+  "target_keys": ["56|hydro-hydr-root|hydrate", "61|ped-root|pedometer", "64|port-root|portable"],
+  "hints": [
+    {"lemma": "jog", "bank_key": "8|tactics-u08|jog", "pos": "verb", "meaning_vi": "chạy bộ chậm, đều để tập thể dục"},
+    {"lemma": "pedometer", "bank_key": "61|ped-root|pedometer", "pos": "noun", "meaning_vi": "máy đếm bước chân"},
+    {"lemma": "portable", "bank_key": "64|port-root|portable", "pos": "adjective", "meaning_vi": "dễ mang theo"},
+    {"lemma": "remind", "bank_key": "33|re|remind", "pos": "verb", "meaning_vi": "nhắc ai làm gì", "chunk": "remind someone to do something"},
+    {"lemma": "hydrate", "bank_key": "56|hydro-hydr-root|hydrate", "pos": "verb", "meaning_vi": "bổ sung nước cho cơ thể"},
+    {"lemma": "supportive", "bank_key": "64|port-root|supportive", "pos": "adjective", "meaning_vi": "nhiệt tình hỗ trợ, giúp đỡ"},
+    {"lemma": "gradual", "bank_key": "54|grad-gress-root|gradual", "pos": "adjective", "meaning_vi": "từ từ, dần dần"},
+    {"lemma": "persevere", "bank_key": "29|per|persevere", "pos": "verb", "meaning_vi": "kiên trì, tiếp tục cố gắng"}
+  ],
+  "ideas": [
+    {"id": "I1", "text_vi": "Buổi trưa, cả nhóm chạy bộ chậm ở vùng ngoại ô.", "weight": 1, "essential": true},
+    {"id": "I2", "text_vi": "Trước khi khởi hành, người kể chuẩn bị máy đếm bước chân dễ mang theo.", "weight": 1, "essential": true},
+    {"id": "I3", "text_vi": "Người kể nhắc mọi người bổ sung nước trước khi khởi hành.", "weight": 1, "essential": false},
+    {"id": "I4", "text_vi": "Người bạn nhiệt tình hỗ trợ chuẩn bị nước cho nhóm; nhóm tiếp tục với nhịp độ thoải mái.", "weight": 1, "essential": false},
+    {"id": "I5", "text_vi": "Dù tiến bộ từ từ, nhóm vẫn kiên trì vì hoạt động ngoài trời này đặc biệt quan trọng với tất cả họ.", "weight": 1, "essential": true}
+  ],
+  "allowed_entities": [],
+  "sources": []
+}

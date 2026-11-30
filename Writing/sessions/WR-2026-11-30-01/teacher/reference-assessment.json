@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "text_sha256": "e70b8f0c03e7f6dadd8e4dced03f3edf78c33eb876836f1147bd335b1278b61d",
+  "reviewed": true,
+  "meaning": [
+    {
+      "idea_id": "I1",
+      "score": 1,
+      "evidence": "At midday, we jog in the suburb.",
+      "note": "Preserves midday, slow exercise-running and suburban location."
+    },
+    {
+      "idea_id": "I2",
+      "score": 1,
+      "evidence": "Before we depart, I prepare a portable pedometer",
+      "note": "Preserves before-departure preparation, step-counting device and carryable adjective."
+    },
+    {
+      "idea_id": "I3",
+      "score": 1,
+      "evidence": "remind everyone to hydrate",
+      "note": "Same before-departure clause preserves the reminder and water intake."
+    },
+    {
+      "idea_id": "I4",
+      "score": 1,
+      "evidence": "My supportive friend provides water, and we proceed at a comfortable pace.",
+      "note": "Supplies water is a valid rendering of preparing water for the group; supportive friend and comfortable continuation preserved."
+    },
+    {
+      "idea_id": "I5",
+      "score": 1,
+      "evidence": "Although our progress is gradual, we persevere because this outdoor activity is particularly important to all of us.",
+      "note": "Preserves slow progress, persistence, concessive link and the shared reason, including emphasis."
+    }
+  ],
+  "clarity": {
+    "score": 4,
+    "rationale": "Four connected sentences describe a fictional leisure routine. Before-departure details elaborate the opening overview; actors, device referent, conjunction and causal link are clear. The reference is a feasibility witness; valid paraphrases remain acceptable."
+  },
+  "critical_contradictions": [],
+  "lexical_units": [
+    {
+      "token_ids": [
+        1
+      ],
+      "lemma": "midday",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "22|mid|midday",
+      "note": "Time around noon, in at midday."
+    },
+    {
+      "token_ids": [
+        3
+      ],
+      "lemma": "jog",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "8|tactics-u08|jog",
+      "note": "Slow steady exercise running; verified U08-006, active nonqueued. No root source credit from Writing."
+    },
+    {
+      "token_ids": [
+        6
+      ],
+      "lemma": "suburb",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "35|sub|suburb",
+      "note": "Area near/outside a city, appropriate location sense."
+    },
+    {
+      "token_ids": [
+        9
+      ],
+      "lemma": "depart",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "60|part-root|depart",
+      "note": "Leaving to begin the outing."
+    },
+    {
+      "token_ids": [
+        11
+      ],
+      "lemma": "prepare",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "31|pre|prepare",
+      "note": "Get the device ready before leaving; does not mean manufacture it."
+    },
+    {
+      "token_ids": [
+        13
+      ],
+      "lemma": "portable",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "64|port-root|portable",
+      "note": "Carryable adjective modifying pedometer; hinted current P1 use."
+    },
+    {
+      "token_ids": [
+        14
+      ],
+      "lemma": "pedometer",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "61|ped-root|pedometer",
+      "note": "Step-counting device, not paper or a general exercise activity."
+    },
+    {
+      "token_ids": [
+        16
+      ],
+      "lemma": "remind",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "33|re|remind",
+      "note": "Natural remind everyone to do something construction."
+    },
+    {
+      "token_ids": [
+        17
+      ],
+      "lemma": "everyone",
+      "pos": "pronoun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Valid pronoun, not on the configured function-word screen; explicitly retained in the uncredited denominator."
+    },
+    {
+      "token_ids": [
+        19
+      ],
+      "lemma": "hydrate",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "56|hydro-hydr-root|hydrate",
+      "note": "Intransitive replenish bodily water; allowed supplying/absorbing water sense, not chemical hydrate noun."
+    },
+    {
+      "token_ids": [
+        21
+      ],
+      "lemma": "supportive",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "64|port-root|supportive",
+      "note": "Helpful encouraging adjective describing friend, not person noun supporter."
+    },
+    {
+      "token_ids": [
+        22
+      ],
+      "lemma": "friend",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Valid everyday person noun; no eligible standalone entry; no bank credit."
+    },
+    {
+      "token_ids": [
+        23
+      ],
+      "lemma": "provide",
+      "pos": "verb",
+      "formation": "inflection",
+      "correct": true,
+      "bank_key": "32|pro|provide",
+      "note": "Third-person singular provides; supplying water to the group."
+    },
+    {
+      "token_ids": [
+        24
+      ],
+      "lemma": "water",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Valid everyday water noun; no eligible standalone entry; no bank credit."
+    },
+    {
+      "token_ids": [
+        27
+      ],
+      "lemma": "proceed",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "32|pro|proceed",
+      "note": "Continue the outing at a comfortable pace."
+    },
+    {
+      "token_ids": [
+        30
+      ],
+      "lemma": "comfortable",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "3|tactics-u03|comfortable",
+      "note": "At-ease pace; verified active U03-004; combined T23 source gets no independent Writing retrieval credit."
+    },
+    {
+      "token_ids": [
+        31
+      ],
+      "lemma": "pace",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Valid rate-of-movement noun; no eligible entry; no bank credit."
+    },
+    {
+      "token_ids": [
+        34
+      ],
+      "lemma": "progress",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "32|pro|progress",
+      "note": "Improvement over time, appropriately modified by gradual."
+    },
+    {
+      "token_ids": [
+        36
+      ],
+      "lemma": "gradual",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "54|grad-gress-root|gradual",
+      "note": "Adjective predicated of progress; does not substitute adverb gradually."
+    },
+    {
+      "token_ids": [
+        38
+      ],
+      "lemma": "persevere",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "29|per|persevere",
+      "note": "Continue despite slow improvement; concessive context supplies the difficulty."
+    },
+    {
+      "token_ids": [
+        41
+      ],
+      "lemma": "outdoor",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "27|out|outdoor",
+      "note": "Describes activity taking place outdoors."
+    },
+    {
+      "token_ids": [
+        42
+      ],
+      "lemma": "activity",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "43|act-root|activity",
+      "note": "The running activity, a supplied act-root noun."
+    },
+    {
+      "token_ids": [
+        44
+      ],
+      "lemma": "particularly",
+      "pos": "adverb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "60|part-root|particularly",
+      "note": "Emphasizes important, not a specific-item particular adjective."
+    },
+    {
+      "token_ids": [
+        45
+      ],
+      "lemma": "important",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "64|port-root|important",
+      "note": "Shared significance of the outdoor activity."
+    }
+  ],
+  "observations": [],
+  "uncertain_keys": [],
+  "errors": []
+}

@@ -1,10 +1,49 @@
 # Rotation State - Snapshot
 
-Date: Thursday 2026-11-26
+Date: Monday 2026-11-30
 Scope: Unit 01-64 plus Tactics Units 01-24
-Last valid quiz: DQ-2026-11-26, Thursday Daily Quick, 10/12 (83.3%); no uncertainty markers
+Last valid quiz: DQ-2026-11-30, Monday Daily Quick, 10/12 (83.3%); no uncertainty markers
 Current pending quiz: none
-Next expected quiz: MQ-2026-11-27, last-Friday Monthly Quick, 50 questions; not issued
+Next expected quiz: DQ-2026-12-01, Daily Quick 12; Friday 2026-12-04 Weekly 30
+
+## 2026-11-30 Daily grading - current priorities
+
+- Completed 10/12 (83.3%); wrong unmarked Q4 supporter for supportive and
+  Q10 compartment for battery. Ten correct unmarked, no uncertainty/unresolved
+  item, supplied reasoning or incidental unknown word. Exact reviews saved.
+- Supporter/supportive raise P2 -> P1 for repeated inverse role confusion
+  despite supporter Q3 first correction. Portable/portability both correct,
+  first fully correct pair since latest error; retain P1 for further checks.
+- Battery first eligible miss -> Recovery P2; selected compartment reactivates
+  P3 -> Recovery P2. Particular second direct correction -> cooldown/P3.
+  Multilingual remains P3. All other untested states unchanged.
+- Unit 64 historical direct-correct coverage 10/12, ten distinct targets;
+  only importation/support lack first targets. Role P1 remains, not mastery.
+  Unit 63 initial 8/8 retained. Participate first success -> Unit 60 fresh 6/9.
+- Windsurfing U08-012 first success -> new_unit/P2, normal review December 7;
+  battery U09-001 first miss -> Recovery P2. No November 27 result inferred.
+- Next verified queued/P2 pair for December 1: bed U09-002/bedside U09-003;
+  definitions normalized, import dates unchanged. Shared bed T16 independently
+  unscheduled/untested. Next unscheduled cursor U09-004.
+- Bank 1,471 rows, 774 nonqueued/697 queued; latest Recovery November 30.
+  Daily 5 Recovery + 3 current/new (two remaining Unit 64 plus earlier
+  unfinished coverage) + 2 Tactics + 1 recent/due + 1 cooldown. No next quiz
+  issued by grading. Friday December 4 Weekly 30; December 25 Monthly 50.
+- Writing WR-2026-11-30-01 remains separately pending; no Writing state change.
+
+## 2026-11-30 Daily issuance - historical pre-grading allocation
+
+- Exact source QUIZ_2026-11-30_DAILY.md; new week history saved.
+- 5 Recovery portability/portable P1, supporter/supportive/particular P2;
+  3 first Unit 64 exportation/important/porter; 2 carried Tactics windsurfing
+  U08-012/battery U09-001; recent first participate WF60; cooldown multilingual WF24.
+- No November 27 Monthly quiz/result exists. Reassign its unissued verified
+  pair to today's Daily explicitly; cursor U09-002 unchanged, no skipped ID.
+- Unit 64 historical correct coverage remains 5/12, Unit 63 initial 8/8.
+  Bank 1,471 rows, 772 nonqueued, 699 queued. No grade, bank date/status/priority,
+  Recovery/Cooldown, candidate or map-result change at issuance.
+- Today Monday 2026-11-30 Daily 12; next Friday December 4 Weekly 30;
+  December's last Friday December 25 Monthly 50. Older plans below historical.
 
 ## 2026-11-26 Daily grading - current priorities
 
