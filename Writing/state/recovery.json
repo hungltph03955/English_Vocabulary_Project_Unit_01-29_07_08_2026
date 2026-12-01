@@ -115,6 +115,14 @@
           "outcome": "correct",
           "assisted": true,
           "uncertain": false
+        },
+        {
+          "lesson_id": "WR-2026-11-30-01",
+          "date": "2026-11-30",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": true,
+          "uncertain": false
         }
       ]
     },
@@ -200,6 +208,14 @@
           "outcome": "correct",
           "assisted": true,
           "uncertain": false
+        },
+        {
+          "lesson_id": "WR-2026-11-30-01",
+          "date": "2026-11-30",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": true,
+          "uncertain": false
         }
       ]
     },
@@ -252,6 +268,402 @@
           "attempt": 1,
           "outcome": "correct",
           "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "8|tactics-u08|jog": {
+      "bank_key": "8|tactics-u08|jog",
+      "status": "observed",
+      "priority": null,
+      "wrong_lessons": [],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-11-30-01",
+          "date": "2026-11-30",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "35|sub|suburb": {
+      "bank_key": "35|sub|suburb",
+      "status": "recovery",
+      "priority": "P2",
+      "wrong_lessons": [],
+      "independent_successes": [
+        {
+          "lesson_id": "WR-2026-11-30-01",
+          "date": "2026-11-30"
+        }
+      ],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-11-30-01",
+          "date": "2026-11-30",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": false,
+          "uncertain": false
+        }
+      ]
+    },
+    "33|re|remind": {
+      "bank_key": "33|re|remind",
+      "status": "recovery",
+      "priority": "P1",
+      "wrong_lessons": [
+        "WR-2026-11-30-01",
+        "WR-2026-12-01-01"
+      ],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-11-30-01",
+          "date": "2026-11-30",
+          "attempt": 1,
+          "outcome": "wrong",
+          "assisted": true,
+          "uncertain": false
+        },
+        {
+          "lesson_id": "WR-2026-12-01-01",
+          "date": "2026-12-01",
+          "attempt": 1,
+          "outcome": "wrong",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "56|hydro-hydr-root|hydrate": {
+      "bank_key": "56|hydro-hydr-root|hydrate",
+      "status": "recovery",
+      "priority": "P2",
+      "wrong_lessons": [],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-11-30-01",
+          "date": "2026-11-30",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "54|grad-gress-root|gradual": {
+      "bank_key": "54|grad-gress-root|gradual",
+      "status": "recovery",
+      "priority": "P2",
+      "wrong_lessons": [],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-11-30-01",
+          "date": "2026-11-30",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "29|per|persevere": {
+      "bank_key": "29|per|persevere",
+      "status": "observed",
+      "priority": null,
+      "wrong_lessons": [],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-11-30-01",
+          "date": "2026-11-30",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "27|out|outside": {
+      "bank_key": "27|out|outside",
+      "status": "observed",
+      "priority": null,
+      "wrong_lessons": [],
+      "independent_successes": [
+        {
+          "lesson_id": "WR-2026-11-30-01",
+          "date": "2026-11-30"
+        }
+      ],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-11-30-01",
+          "date": "2026-11-30",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": false,
+          "uncertain": false
+        }
+      ]
+    },
+    "43|act-root|action": {
+      "bank_key": "43|act-root|action",
+      "status": "recovery",
+      "priority": "P2",
+      "wrong_lessons": [
+        "WR-2026-11-30-01"
+      ],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-11-30-01",
+          "date": "2026-11-30",
+          "attempt": 1,
+          "outcome": "wrong",
+          "assisted": false,
+          "uncertain": false
+        }
+      ]
+    },
+    "64|port-root|important": {
+      "bank_key": "64|port-root|important",
+      "status": "observed",
+      "priority": null,
+      "wrong_lessons": [],
+      "independent_successes": [
+        {
+          "lesson_id": "WR-2026-11-30-01",
+          "date": "2026-11-30"
+        },
+        {
+          "lesson_id": "WR-2026-12-01-01",
+          "date": "2026-12-01"
+        }
+      ],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-11-30-01",
+          "date": "2026-11-30",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": false,
+          "uncertain": false
+        },
+        {
+          "lesson_id": "WR-2026-12-01-01",
+          "date": "2026-12-01",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": false,
+          "uncertain": false
+        }
+      ]
+    },
+    "24|multi|multicultural": {
+      "bank_key": "24|multi|multicultural",
+      "status": "observed",
+      "priority": null,
+      "wrong_lessons": [],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-12-01-01",
+          "date": "2026-12-01",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "28|over|overpriced": {
+      "bank_key": "28|over|overpriced",
+      "status": "observed",
+      "priority": null,
+      "wrong_lessons": [],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-12-01-01",
+          "date": "2026-12-01",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "31|pre|precaution": {
+      "bank_key": "31|pre|precaution",
+      "status": "recovery",
+      "priority": "P2",
+      "wrong_lessons": [],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-12-01-01",
+          "date": "2026-12-01",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "31|pre|prepare": {
+      "bank_key": "31|pre|prepare",
+      "status": "observed",
+      "priority": null,
+      "wrong_lessons": [],
+      "independent_successes": [
+        {
+          "lesson_id": "WR-2026-12-01-01",
+          "date": "2026-12-01"
+        }
+      ],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-12-01-01",
+          "date": "2026-12-01",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": false,
+          "uncertain": false
+        }
+      ]
+    },
+    "31|pre|prepaid": {
+      "bank_key": "31|pre|prepaid",
+      "status": "observed",
+      "priority": null,
+      "wrong_lessons": [],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-12-01-01",
+          "date": "2026-12-01",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "39|un|reliable": {
+      "bank_key": "39|un|reliable",
+      "status": "observed",
+      "priority": null,
+      "wrong_lessons": [],
+      "independent_successes": [
+        {
+          "lesson_id": "WR-2026-12-01-01",
+          "date": "2026-12-01"
+        }
+      ],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-12-01-01",
+          "date": "2026-12-01",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": false,
+          "uncertain": false
+        }
+      ]
+    },
+    "24|multi|multilingual": {
+      "bank_key": "24|multi|multilingual",
+      "status": "recovery",
+      "priority": "P2",
+      "wrong_lessons": [
+        "WR-2026-12-01-01"
+      ],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-12-01-01",
+          "date": "2026-12-01",
+          "attempt": 1,
+          "outcome": "wrong",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "26|ob|observant": {
+      "bank_key": "26|ob|observant",
+      "status": "recovery",
+      "priority": "P2",
+      "wrong_lessons": [],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-12-01-01",
+          "date": "2026-12-01",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "43|act-root|activity": {
+      "bank_key": "43|act-root|activity",
+      "status": "observed",
+      "priority": null,
+      "wrong_lessons": [],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-12-01-01",
+          "date": "2026-12-01",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "39|un|predictable": {
+      "bank_key": "39|un|predictable",
+      "status": "recovery",
+      "priority": "P2",
+      "wrong_lessons": [
+        "WR-2026-12-01-01"
+      ],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-12-01-01",
+          "date": "2026-12-01",
+          "attempt": 1,
+          "outcome": "wrong",
+          "assisted": false,
+          "uncertain": false
+        }
+      ]
+    },
+    "31|pre|predict": {
+      "bank_key": "31|pre|predict",
+      "status": "recovery",
+      "priority": "P2",
+      "wrong_lessons": [
+        "WR-2026-12-01-01"
+      ],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-12-01-01",
+          "date": "2026-12-01",
+          "attempt": 1,
+          "outcome": "wrong",
+          "assisted": false,
           "uncertain": false
         }
       ]

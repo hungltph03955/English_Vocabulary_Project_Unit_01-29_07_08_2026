@@ -1,9 +1,10 @@
 # English Vocabulary Project - Agent Operating Manual
 
 Date created: 2026-08-07
-Current scope: Unit 01-64 plus Tactics Units 01-24
+Current scope: Unit 01-65 plus Tactics Units 01-24
 
-This file is the mandatory entry point for every Codex session in this project.
+This file is the mandatory entry point for every Claude Code session in this
+project. `CLAUDE.md` imports it, so it is always in context.
 
 Conversation history is not the source of truth. Project files are the source of
 truth. The agent must load the project files before generating, grading, or
@@ -11,11 +12,10 @@ updating any quiz.
 
 ## Pre-Action Rule
 
-Before taking any project action after the initial opening of this file, the
-agent must read AGENTS.md again. This applies to creating a quiz, grading an
-answer, updating state files, inspecting project data, or using any project
-tool. The agent must then follow the required reading order before generating,
-grading, or updating a quiz.
+This file is loaded through `CLAUDE.md` at session start. Re-read it only after
+the context was compacted or when the file changed during the session. Before
+creating a quiz, grading an answer or updating state files, follow the required
+reading order in section 2, using the large-file rules there.
 
 ## 1. Mandatory Startup Checklist
 
@@ -58,6 +58,43 @@ When a quiz selects Tactics targets, read the exact target rows from
 `TACTICS_IMPORT_MAP.csv` after loading the Tactics rotation state.
 
 Only after this sequence may the agent generate a quiz.
+
+### Large-file reading rules
+
+Several state files are larger than one Read call. "Read" in the startup list
+means read the current part as follows, not the whole file:
+
+- `HANDOFF.md` and `ROTATION_STATE.md`: read from the top down to the line
+  `## History (newest first)` (Grep `^## History` for its line number, then
+  Read with that limit). Everything below the marker is history: Grep it when
+  a past decision is needed; never read it whole at startup.
+- `VOCABULARY_STATE.csv` (1,400+ rows): never read whole. Line 1 is the header
+  `unit,prefix_group,word,part_of_speech,meaning_en,meaning_vi_ascii,status,priority,last_seen,source,notes`.
+  Some rows quote every field and some do not, so patterns allow optional
+  quotes. Query with Grep, for example `^"?64"?,` (a unit),
+  `,"?recovery"?,"?P1"?,` (Recovery P1), `,"?cooldown"?,"?P3"?,` (cooldown),
+  `^"?\d+"?,"?[^,"]*"?,"?portable"?,` (one word). Use Grep count mode for bank
+  counts: `^"?\d+"?,` counts all rows, `,"?queued"?,"?P\d"?,` counts queued rows.
+  When editing a row, keep that row's existing quoting style.
+- `WORD_FORMATION_ADDENDUM_*.md`: Grep the unit heading and read only the
+  sections of the units the quiz uses.
+- `TACTICS_IMPORT_MAP.csv`: Grep the scheduled target IDs only.
+- `TACTICS_ROTATION_STATE.md`: small enough to read whole.
+- Quiz history: the latest `QUIZ_HISTORY_WEEK_*.md` and the latest `QUIZ_*.md`
+  files; Grep older ones when checking repeated sentences.
+
+### State-file write rules
+
+- `HANDOFF.md` and `ROTATION_STATE.md` each have a `## Current state` section
+  at the top and a `## History (newest first)` section below it. After each
+  issuance, grading or update: replace `### Latest result and next quiz` in
+  `HANDOFF.md` and the status block of `ROTATION_STATE.md` `## Current state`,
+  then add the dated entry directly below the History marker. Keep the other
+  `###` subsections of `HANDOFF.md` (startup, Writing workflow, schedule, unit
+  list, source note); change them only when their facts change. Never append a
+  new current snapshot under an old one.
+- Edit `VOCABULARY_STATE.csv` row by row (Grep the row, Read those lines, Edit).
+  Never rewrite the whole file.
 
 ## 3. Quiz Schedule Rules
 

@@ -1,7 +1,7 @@
 # Writing operating instructions
 
 Scope: this folder implements learner-requested Vietnamese-to-English writing practice.
-Inherit and reread ../AGENTS.md before each project action. Read this file for writing work.
+Inherit ../AGENTS.md (always in context via ../CLAUDE.md). Read this file for writing work.
 Use skills/vi-en-writing-coach/SKILL.md as the entry point; route only to the relevant role.
 These are repository-local skills. Root routing makes them discoverable here; no global
 installation, plugin, account or external service is needed.

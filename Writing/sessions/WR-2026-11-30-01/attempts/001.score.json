@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "lesson_id": "WR-2026-11-30-01",
+  "text_sha256": "4d6565d5a2302f0448bed53326f46907e16356dbb8f5ee077d30ef52d1e3be4b",
+  "pass": false,
+  "gates": {
+    "meaning": true,
+    "vocabulary": false,
+    "clarity": false,
+    "essential": false,
+    "contradictions": true
+  },
+  "meaning": {
+    "earned": 4.5,
+    "total": 5,
+    "fraction": 0.9
+  },
+  "vocabulary": {
+    "credited": 9,
+    "distinct": 23,
+    "fraction": 0.391304347826087,
+    "units": [
+      {
+        "lemma": "afternoon",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "jog",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "8|tactics-u08|jog"
+        ]
+      },
+      {
+        "lemma": "suburb",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "35|sub|suburb"
+        ]
+      },
+      {
+        "lemma": "equiped",
+        "occurrences": 2,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "portable",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "64|port-root|portable"
+        ]
+      },
+      {
+        "lemma": "pedomater",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "remind",
+        "occurrences": 1,
+        "credited": false,
+        "keys": [
+          "33|re|remind"
+        ]
+      },
+      {
+        "lemma": "evenryone",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "hydrate",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "56|hydro-hydr-root|hydrate"
+        ]
+      },
+      {
+        "lemma": "supportive",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "64|port-root|supportive"
+        ]
+      },
+      {
+        "lemma": "firiend",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "water",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "team",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "keep",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "go",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "confortably",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "pace",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "gradual",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "54|grad-gress-root|gradual"
+        ]
+      },
+      {
+        "lemma": "progess",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "persevere",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "29|per|persevere"
+        ]
+      },
+      {
+        "lemma": "outside",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "27|out|outside"
+        ]
+      },
+      {
+        "lemma": "action",
+        "occurrences": 1,
+        "credited": false,
+        "keys": [
+          "43|act-root|action"
+        ]
+      },
+      {
+        "lemma": "important",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "64|port-root|important"
+        ]
+      }
+    ]
+  },
+  "clarity": {
+    "score": 2,
+    "rationale": "The jogging story and its order are recoverable, but the reader must guess at have been equiped a (who prepared what), equiped water and the outside action. Six misspellings in 47 words (equiped x2, pedomater, evenryone, firiend, confortably, progess), Although + noun phrase, missing articles and present/past switching add friction beyond minor errors. 47 words is also below the 50-70 target."
+  },
+  "missing_essential": [
+    "I2"
+  ],
+  "word_count": 47,
+  "excluded_function_spelling": [],
+  "teacher_reviewed": true
+}

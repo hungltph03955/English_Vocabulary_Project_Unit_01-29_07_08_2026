@@ -1,10 +1,52 @@
 # Rotation State - Snapshot
 
-Date: Monday 2026-11-30
-Scope: Unit 01-64 plus Tactics Units 01-24
-Last valid quiz: DQ-2026-11-30, Monday Daily Quick, 10/12 (83.3%); no uncertainty markers
+## Current state
+
+Overwrite this section after every issuance, grading or update. Add the dated
+entry directly below `## History (newest first)`. Startup reads stop at History.
+
+Date: Tuesday 2026-12-01
+Scope: Unit 01-65 plus Tactics Units 01-24
+Last valid quiz: DQ-2026-12-01, Tuesday Daily Quick, 11/12 (91.7%); Q12 uncertain
 Current pending quiz: none
-Next expected quiz: DQ-2026-12-01, Daily Quick 12; Friday 2026-12-04 Weekly 30
+Next expected quiz: DQ-2026-12-02, Daily Quick 12; Friday 2026-12-04 Weekly 30
+Latest Recovery file: RECOVERY_PRIORITIES_2026-12-01.md
+
+- Completed 11/12 (91.7%); wrong unmarked Q9 support for bed. Q12 outskirts
+  correct but uncertain with partly wrong outline reasoning. Reviews saved.
+- Supporter/supportive first correct pair since error: stay P1.
+  Portable/portability second consecutive correct pair: P1 -> P2.
+- Battery/compartment first corrections, stay P2. Bed U09-002 first miss and
+  support wrong selection -> Recovery P2. Outskirts P3 -> Recovery P2 watch.
+- Unit 64 initial direct coverage complete 12/12 (importation/support first
+  successes); not mastery. Depart first success -> Unit 60 fresh 7/9.
+- Bedside U09-003 first success -> new_unit/P2, normal review December 8.
+- Unit 65 press imported after grading: 14 new_unit/P2 rows, untested 0/14.
+  Transition: Daily 5 Recovery + 3 Unit 65 + 2 Tactics + 1 recent/due +
+  1 cooldown; Weekly 8 Recovery + 6 Unit 65 + 6 Tactics + 6 due/recent +
+  4 tour/family. Include a supplied family form (impressive vs U39 impressed).
+- Next Daily December 2 Tactics: behind U09-004, belong U09-005. Belt U09-006,
+  beside U09-007 held for Weekly December 4 plus four from cursor U09-008.
+- Bank 1,485 rows, 790 nonqueued/695 queued. December 25 Monthly 50.
+- Writing WR-2026-12-01-01 graded 2026-12-01: CHƯA ĐẠT, finished; no Writing
+  pending. Root priorities unchanged by Writing.
+
+<!-- Startup reading stops here. Below is history: Grep it, do not read it whole. -->
+## History (newest first)
+
+### 2026-12-01 - Unit 65 press imported
+
+14 new_unit/P2 rows; transition allocation restored; Dec 2 Tactics behind/belong.
+
+### 2026-12-01 - DQ-2026-12-01 graded 11/12
+
+Q9 support for bed wrong; Q12 outskirts uncertain. Unit 64 initial 12/12; steady
+allocation starts. Next Tactics behind/belong/belt/beside; cursor U09-008.
+
+### 2026-12-01 - DQ-2026-12-01 issued
+
+Daily 12 issued, awaiting answers; source QUIZ_2026-12-01_DAILY.md. Tactics
+bed/bedside scheduled targets used; cursor U09-004 unchanged.
 
 ## 2026-11-30 Daily grading - current priorities
 

@@ -1,0 +1,8 @@
+{
+  "source_file": "Writing/implement/Writing WR-2026-11-26-30.md",
+  "section": "Implement (line 38, under the WR-2026-11-30-01 prompt)",
+  "source_sha256": "85D05978661102216212E2DA8CE9A9744BE9C2CEE416A5938BFF85EB9EFA088A",
+  "text_sha256": "4d6565d5a2302f0448bed53326f46907e16356dbb8f5ee077d30ef52d1e3be4b",
+  "extraction": "Took line 38 only; removed leading 3 and trailing 4 spaces of the Markdown line; preserved spelling, punctuation and internal spacing (including the space before the comma). Artifact ends with one newline.",
+  "graded_on": "2026-11-30"
+}

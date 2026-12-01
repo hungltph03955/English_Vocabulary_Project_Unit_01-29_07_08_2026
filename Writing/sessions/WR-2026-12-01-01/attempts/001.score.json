@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "lesson_id": "WR-2026-12-01-01",
+  "text_sha256": "58aa1b40a11c46148e386fdf8fb3d1805abcd84cb2d3146edf7a8df4fbb864e7",
+  "pass": false,
+  "gates": {
+    "meaning": true,
+    "vocabulary": false,
+    "clarity": false,
+    "essential": true,
+    "contradictions": true
+  },
+  "meaning": {
+    "earned": 4,
+    "total": 5,
+    "fraction": 0.8
+  },
+  "vocabulary": {
+    "credited": 9,
+    "distinct": 28,
+    "fraction": 0.32142857142857145,
+    "units": [
+      {
+        "lemma": "sometime",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "plan",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "travel",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "multicultural",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "24|multi|multicultural"
+        ]
+      },
+      {
+        "lemma": "town",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "alway",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "avoild",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "overpriced",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "28|over|overpriced"
+        ]
+      },
+      {
+        "lemma": "tour",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "precaution",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "31|pre|precaution"
+        ]
+      },
+      {
+        "lemma": "prepare",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "31|pre|prepare"
+        ]
+      },
+      {
+        "lemma": "prepaid",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "31|pre|prepaid"
+        ]
+      },
+      {
+        "lemma": "card",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "reliable",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "39|un|reliable"
+        ]
+      },
+      {
+        "lemma": "application",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "know",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "multilingual",
+        "occurrences": 1,
+        "credited": false,
+        "keys": [
+          "24|multi|multilingual"
+        ]
+      },
+      {
+        "lemma": "remind",
+        "occurrences": 1,
+        "credited": false,
+        "keys": [
+          "33|re|remind"
+        ]
+      },
+      {
+        "lemma": "observant",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "26|ob|observant"
+        ]
+      },
+      {
+        "lemma": "photograp",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "different",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "area",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "center",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "point",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "activity",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "43|act-root|activity"
+        ]
+      },
+      {
+        "lemma": "important",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "64|port-root|important"
+        ]
+      },
+      {
+        "lemma": "easy",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "predictable",
+        "occurrences": 1,
+        "credited": false,
+        "keys": [
+          "39|un|predictable"
+        ]
+      }
+    ]
+  },
+  "clarity": {
+    "score": 2,
+    "rationale": "Sentences 1 and 4 are readable with effort, but sentence 3 (I reminded must observant and photograp some different at area center) forces the reader to guess structure and objects; spelling errors alway, avoild, photograp, nerver add load."
+  },
+  "missing_essential": [],
+  "word_count": 57,
+  "excluded_function_spelling": [
+    {
+      "token_id": 53,
+      "correction": "never",
+      "note": "One-letter insertion typo nerver -> never; spelling error kept in feedback."
+    }
+  ],
+  "teacher_reviewed": true
+}

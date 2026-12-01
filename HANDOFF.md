@@ -1,24 +1,33 @@
 # English Vocabulary Project - HANDOFF
 
-Date: Monday 2026-11-30
+## Current state
+
+After every issuance, grading or update, replace `### Latest result and next
+quiz` and add the dated entry directly below `## History (newest first)`. Keep
+the other subsections; change them only when their facts change. Startup reads
+stop at History.
+
+Date: Tuesday 2026-12-01
 Package: `English_Vocabulary_Project_Unit_01-29_07_08_2026.zip`
-Current scope: Unit 01-64 plus Tactics Units 01-24
+Current scope: Unit 01-65 plus Tactics Units 01-24
+Agent: Claude Code (migrated from Codex 2026-11-30; Codex baseline commit d77f54b)
 
 This handoff supersedes the 2026-07-31 package while preserving it under
 `source_material/package_2026-07-31/`.
 
-## Mandatory startup
+### Mandatory startup
 
-Read `AGENTS.md` first. Then read the current state files in this order:
+`AGENTS.md` is in context through `CLAUDE.md`. Follow its sections 1-2,
+including the large-file reading rules. Read in this order:
 
 1. `PROJECT_SKILLS.md`
 2. `NEW_WORD_CANDIDATES.md`
-3. `HANDOFF.md`
-4. `ROTATION_STATE.md`
+3. `HANDOFF.md`: this `## Current state` section only
+4. `ROTATION_STATE.md`: its `## Current state` section only
 5. `TACTICS_ROTATION_STATE.md`
-6. latest `RECOVERY_PRIORITIES_*.md` (`RECOVERY_PRIORITIES_2026-11-30.md`)
-7. `WORD_FORMATION_ADDENDUM_Units_22-34.md`
-8. `VOCABULARY_STATE.csv`
+6. latest `RECOVERY_PRIORITIES_*.md` (`RECOVERY_PRIORITIES_2026-12-01.md`)
+7. `WORD_FORMATION_ADDENDUM_Units_22-34.md`: sections of the units in use
+8. `VOCABULARY_STATE.csv`: Grep queries only, never the whole file
 9. latest `QUIZ_HISTORY_*.md` (`QUIZ_HISTORY_WEEK_2026-11-30_to_2026-12-04.md`)
 10. monthly reports if the task touches cumulative performance
 
@@ -27,7 +36,7 @@ When Tactics targets are scheduled, read their exact rows from
 
 Do not generate any quiz until this startup sequence is complete.
 
-## Writing workflow added 2026-11-26
+### Writing workflow added 2026-11-26
 
 Preference update 2026-11-27: one Writing practice per local day, one grade,
 then finish even on failure. No rewrite requirement. Failed words can reappear
@@ -46,7 +55,121 @@ Writing/state starts at level 1 with no issued lessons or attempts during setup;
 its live state/history become the source of truth after use. Tests are isolated.
 Root bank/Quick/Tactics records and their current states below are preserved.
 
-## Current operating state
+### Latest result and next quiz
+
+DQ-2026-12-01 completed 11/12 (91.7%); wrong unmarked Q9 support for bed;
+Q12 outskirts correct but uncertain (learner thought outline plausible). Exact
+source/history saved; latest Recovery December 1. Supporter/supportive first
+correct pair since error, stay P1. Portable/portability second consecutive
+correct pair, P1 -> P2. Battery/compartment first corrections, stay P2. Bed
+U09-002 first miss -> Recovery P2; support (Q7 correct) wrongly selected ->
+Recovery P2; outskirts P3 -> Recovery P2 light watch. Bedside U09-003 ->
+new_unit/P2, review December 8. Importation/support first targets complete Unit
+64 initial coverage 12/12 (not mastery). Depart first success: Unit 60 7/9.
+Unit 65 press imported after grading (14 new_unit/P2 rows, 0/14 tested;
+impressed/unimpressed U39 and oppress U26 cross-referenced only). Bank 1,485
+rows, 790 nonqueued/695 queued. Transition: Daily 5 Recovery + 3 Unit 65 +
+2 Tactics + 1 recent/due + 1 cooldown. Next Daily Wednesday December 2 Tactics
+behind U09-004/belong U09-005; belt U09-006/beside U09-007 held for Weekly
+December 4 (+ four from cursor U09-008). No Quick pending. December 25 Monthly 50.
+Writing WR-2026-12-01-01 graded 2026-12-01: CHƯA ĐẠT, finished. Meaning 4/5,
+bank 9/28, clarity 2/4; essentials kept. Writing progress: level 1, 8 hints
+(level max), consecutive initial failures 1. No Writing pending; next Writing 2026-12-02. Root unchanged
+by Writing. Learner answers for both came from
+`Writing/implement/Writing WR-2026-12-26-01.md` (file name date is not the lesson date).
+
+Per-unit coverage: the latest `RECOVERY_PRIORITIES_*.md` "Coverage and next
+allocation" section is current. Older per-unit notes (Units 50-62) are in
+History under `## Project state snapshot after DQ-2026-11-26 (historical)`;
+the latest Recovery file overrides them.
+
+### Quiz schedule
+
+- Monday-Thursday: Daily Quick, 12 questions
+- Every Friday: Weekly Quick, 30 questions
+- Last Friday of month: Monthly Quick / Cumulative Test, 50 questions, replacing Weekly Quick
+
+### Recent unit coverage
+
+- Unit 22: `mid-`
+- Unit 23: `mis-`
+- Unit 24: `multi-`
+- Unit 25: `non-`
+- Unit 26: `ob-` / `op-` / related `ob` family
+- Unit 27: `out-`
+- Unit 28: `over-`
+- Unit 29: `per-`
+- Unit 30: `post-`
+- Unit 31: `pre-`
+- Unit 32: `pro-`
+- Unit 33: `re-`
+- Unit 34: `semi-`
+- Unit 35: `sub-`
+- Unit 36: `super-`
+- Unit 37: `syn-` / `sym-`
+- Unit 38: `trans-`
+- Unit 39: `un-`
+- Unit 40: `under-`
+- Unit 41: `uni-`
+- Unit 42: `up-`
+- Unit 43: root `act`
+- Unit 44: root `aqua`
+- Unit 45: root `aud`
+- Unit 46: root `cred`
+- Unit 47: root `dict`
+- Unit 48: roots `duc` / `duct`
+- Unit 49: roots `flect` / `flex`
+- Unit 50: root `form`
+- Unit 51: root `funct`
+- Unit 52: root `gen`
+- Unit 53: root `geo`
+- Unit 54: roots `grad` / `gress`
+- Unit 55: root `graph`
+- Unit 56: roots `hydro` / `hydr`
+- Unit 57: roots `log` / `logue`
+- Unit 58: roots `manu` / `mani` / `man`
+- Unit 59: roots `mit` / `miss`
+- Unit 60: root `part`
+- Unit 61: root `ped`
+- Unit 62: root `phon`
+- Unit 63: root `photo` (photograph shared with canonical Unit 55)
+- Unit 64: root `port`
+- Unit 65: root `press`
+
+### Source limitation note
+
+The earlier Word Formation source files for Unit 01-21 were not available in
+this workspace. The Tactics Vocabulary Index is a separate source track and
+now provides Tactics Units 01-24. Do not treat those Tactics units as missing
+Word Formation units or merge their numbering without the `tactics-uXX`
+namespace.
+
+<!-- Startup reading stops here. Below is history: Grep it, do not read it whole. -->
+## History (newest first)
+
+### 2026-12-01 - Unit 65 press imported
+
+14 rows appended new_unit/P2 (bank 1,485: 790 nonqueued/695 queued). Transition
+allocation restored; Dec 2 Tactics behind/belong, belt/beside held for Weekly.
+
+### 2026-12-01 - DQ-2026-12-01 graded 11/12; WR-2026-12-01-01 graded
+
+Quick 11/12: Q9 support for bed wrong; Q12 outskirts uncertain. Unit 64 initial 12/12;
+steady allocation starts. Writing CHƯA ĐẠT 4/5, 9/28, 2/4. Next Tactics U09-004..007.
+
+### 2026-12-01 - DQ-2026-12-01 issued
+
+Tuesday Daily 12 issued from `QUIZ_2026-12-01_DAILY.md`, awaiting answers.
+Scheduled Tactics bed U09-002/bedside U09-003; cursor U09-004. No state change.
+
+## 2026-11-30 Writing WR-2026-11-30-01 grading
+
+First Writing grade by Claude Code after migration. CHƯA ĐẠT, finished, no rewrite.
+Meaning 4.5/5 (90%), bank correct-use 9/23 (39.1%), clarity 2/4; essential I2
+partial (before-departure missing, equip passive). 47 words. Record, assessment
+and feedback under Writing/sessions/WR-2026-11-30-01. No candidate, no root change.
+
+## Operating state log (historical snapshots, newest first)
 
 DQ-2026-11-30 completed 10/12 (83.3%); wrong unmarked Q4 supporter for
 supportive and Q10 compartment for battery. Ten correct unmarked; no uncertain/
@@ -473,7 +596,7 @@ not be counted as a valid completed quiz.
 - Every Friday: Weekly Quick, 30 questions
 - Last Friday of month: Monthly Quick / Cumulative Test, 50 questions, replacing Weekly Quick
 
-## Current project state
+## Project state snapshot after DQ-2026-11-26 (historical)
 
 The project has advanced through Unit 64 and now includes a queued Tactics
 Vocabulary Index track covering Tactics Units 01-24.
@@ -1400,7 +1523,7 @@ Unit 42 `uplift`, `upfront`, and support word `root` were correct. Unit 40
 `understaffed` and cooldown `illegible` were also correct. No incidental
 candidate was added.
 
-## Last valid completed quiz
+## Last valid completed quiz (historical)
 
 - Quiz date: Monday 2026-11-16
 - Answer/grade date: Monday 2026-11-16
@@ -1438,7 +1561,7 @@ Available results from the first August quiz week:
 | 2026-08-11 | Daily Quick | 10/12 | Q4 `perception` wrong; Q8 `endurance` wrong and uncertain; `rotated` recorded as candidate |
 | 2026-08-12 | Daily Quick | 9/12 | Q4 `tolerating` wrong; Q10 `sustained` wrong and uncertain; Q12 `precaution` wrong; Q2/Q11 correct but uncertain |
 
-## Current week progress
+## Current week progress (historical, August 2026)
 
 | Date | Type | Result | Notes |
 |---|---|---:|---|
@@ -1452,7 +1575,7 @@ Available results from the first August quiz week:
 |---|---|---:|---|
 | 2026-08-24 | Daily Quick | 9/12 | Q1 `semicircular` wrong; Q5 `sustained` accepted due ambiguous prompt; Q10 `provision` wrong and uncertain; Q11 `protective` wrong; Q2/Q12 correct but uncertain; `emergency` recorded as candidate |
 
-## Current recovery priorities
+## Current recovery priorities (historical; see latest RECOVERY_PRIORITIES_*.md)
 
 Use `RECOVERY_PRIORITIES_2026-11-16.md` and the current CSV for the complete queue.
 

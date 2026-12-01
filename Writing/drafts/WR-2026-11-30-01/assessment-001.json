@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "text_sha256": "4d6565d5a2302f0448bed53326f46907e16356dbb8f5ee077d30ef52d1e3be4b",
+  "reviewed": true,
+  "meaning": [
+    {
+      "idea_id": "I1",
+      "score": 1,
+      "evidence": "At Afternoon we jog in suburb.",
+      "note": "Group jogging (jog = slow steady run) in the suburbs is conveyed. Afternoon is later than buổi trưa (noon/midday) but overlaps it; not a time reversal. Preposition, article and tense errors are recorded separately."
+    },
+    {
+      "idea_id": "I2",
+      "score": 0.5,
+      "evidence": "I have been equiped a portable pedomater",
+      "note": "A portable pedometer is present, but the frozen idea also requires the narrator preparing it before setting off. Trước khi khởi hành is missing, and have been equipped turns the narrator's own preparing into being equipped by someone else. Half credit; essential idea incomplete."
+    },
+    {
+      "idea_id": "I3",
+      "score": 1,
+      "evidence": "reminded evenryone hydrate",
+      "note": "Reminding everyone to drink water is conveyed; missing to and the everyone typo do not hide the meaning. The shared before-departure timing is already penalised in I2."
+    },
+    {
+      "idea_id": "I4",
+      "score": 1,
+      "evidence": "My supportive firiend equiped water for team, and then we kept going with confortably pace.",
+      "note": "Supportive friend providing water for the group and continuing at a comfortable pace are both recoverable. Equip is the wrong verb for water and the pace phrase is malformed; recorded as errors, meaning still clear."
+    },
+    {
+      "idea_id": "I5",
+      "score": 1,
+      "evidence": "Although gradual progess , we still persevere as the outside action is so important with us.",
+      "note": "Concession (slow progress), persevering and the reason (this outdoor activity matters to us) are all present. Đặc biệt/tất cả are weakened and outside action is a poor choice for outdoor activity, but the reader recovers the idea."
+    }
+  ],
+  "clarity": {
+    "score": 2,
+    "rationale": "The jogging story and its order are recoverable, but the reader must guess at have been equiped a (who prepared what), equiped water and the outside action. Six misspellings in 47 words (equiped x2, pedomater, evenryone, firiend, confortably, progess), Although + noun phrase, missing articles and present/past switching add friction beyond minor errors. 47 words is also below the 50-70 target."
+  },
+  "critical_contradictions": [],
+  "function_corrections": [],
+  "lexical_units": [
+    { "token_ids": [1], "lemma": "afternoon", "pos": "noun", "formation": "identity", "correct": true, "note": "Valid English time noun outside the eligible bank; no bank credit. Noon/midday is closer to buổi trưa; capital A and At are recorded as errors." },
+    { "token_ids": [3], "lemma": "jog", "pos": "verb", "formation": "identity", "correct": true, "note": "Correct hinted verb for slow steady running; tense consistency recorded separately.", "bank_key": "8|tactics-u08|jog" },
+    { "token_ids": [5], "lemma": "suburb", "pos": "noun", "formation": "identity", "correct": true, "note": "Correct unhinted noun for the area outside the city centre; missing the/plural recorded separately.", "bank_key": "35|sub|suburb" },
+    { "token_ids": [9], "lemma": "equiped", "pos": "verb", "formation": "identity", "correct": false, "note": "Misspelling of equipped, and equip (give someone equipment) in have been equipped makes the narrator the receiver, not the one preparing. Outside the bank; no credit." },
+    { "token_ids": [11], "lemma": "portable", "pos": "adjective", "formation": "identity", "correct": true, "note": "Correct hinted adjective before the device noun; the device noun is misspelled separately.", "bank_key": "64|port-root|portable" },
+    { "token_ids": [12], "lemma": "pedomater", "pos": "noun", "formation": "identity", "correct": false, "note": "Misspelling of the target pedometer; the exact surface cannot earn pedometer bank credit in this attempt." },
+    { "token_ids": [14], "lemma": "remind", "pos": "verb", "formation": "inflection", "correct": false, "note": "Remind needs the hinted pattern remind someone to do something; reminded everyone hydrate omits to, so the verb pattern is wrong in this use.", "bank_key": "33|re|remind" },
+    { "token_ids": [15], "lemma": "evenryone", "pos": "pronoun", "formation": "identity", "correct": false, "note": "Misspelling of everyone (extra n). Everyone is not in the closed-class list, so it stays a content token; no credit." },
+    { "token_ids": [16], "lemma": "hydrate", "pos": "verb", "formation": "identity", "correct": true, "note": "Correct hinted verb meaning drink water / take in water; the missing to belongs to the remind pattern.", "bank_key": "56|hydro-hydr-root|hydrate" },
+    { "token_ids": [18], "lemma": "supportive", "pos": "adjective", "formation": "identity", "correct": true, "note": "Correct hinted attributive adjective before friend: adjective role, not supporter. Root Recovery P1 is not cleared by a hinted Writing use.", "bank_key": "64|port-root|supportive" },
+    { "token_ids": [19], "lemma": "firiend", "pos": "noun", "formation": "identity", "correct": false, "note": "Misspelling of friend; outside the bank, no credit." },
+    { "token_ids": [20], "lemma": "equiped", "pos": "verb", "formation": "identity", "correct": false, "note": "Second use: equip is not used with water as object; prepared/brought water is needed. Misspelled as well." },
+    { "token_ids": [21], "lemma": "water", "pos": "noun", "formation": "identity", "correct": true, "note": "Ordinary English noun outside the eligible bank; no bank credit." },
+    { "token_ids": [23], "lemma": "team", "pos": "noun", "formation": "identity", "correct": true, "note": "Ordinary English noun outside the eligible bank (group would match nhóm equally); missing the recorded separately." },
+    { "token_ids": [27], "lemma": "keep", "pos": "verb", "formation": "inflection", "correct": true, "note": "Kept going = continued, a valid English use. The bank keep row activates retain/continue to have (upkeep support), not keep + -ing, so no bank key or credit." },
+    { "token_ids": [28], "lemma": "go", "pos": "verb", "formation": "inflection", "correct": true, "note": "Part of the valid kept going; ordinary English outside the bank." },
+    { "token_ids": [30], "lemma": "confortably", "pos": "adverb", "formation": "identity", "correct": false, "note": "Misspelled and wrong POS: an adverb cannot modify the noun pace; comfortable (bank adjective) is needed. No credit." },
+    { "token_ids": [31], "lemma": "pace", "pos": "noun", "formation": "identity", "correct": true, "note": "Correct English noun outside the eligible bank; preposition at a recorded separately." },
+    { "token_ids": [33], "lemma": "gradual", "pos": "adjective", "formation": "identity", "correct": true, "note": "Correct hinted adjective modifying progress; the Although + noun phrase structure is a separate grammar error.", "bank_key": "54|grad-gress-root|gradual" },
+    { "token_ids": [34], "lemma": "progess", "pos": "noun", "formation": "identity", "correct": false, "note": "Misspelling of progress (bank Unit 32); the exact surface earns no bank credit." },
+    { "token_ids": [37], "lemma": "persevere", "pos": "verb", "formation": "identity", "correct": true, "note": "Correct hinted verb meaning keep trying; present tense in a past narrative recorded separately.", "bank_key": "29|per|persevere" },
+    { "token_ids": [40], "lemma": "outside", "pos": "adjective", "formation": "identity", "correct": true, "note": "Lexical adjective use (not a preposition), so included manually. Bank sense not inside fits an activity held outside; outdoor is the more natural choice and is suggested in feedback.", "bank_key": "27|out|outside" },
+    { "token_ids": [41], "lemma": "action", "pos": "noun", "formation": "identity", "correct": false, "note": "Action means a deed or the act of doing something; hoạt động as a leisure pastime needs activity. Wrong word choice in this context.", "bank_key": "43|act-root|action" },
+    { "token_ids": [44], "lemma": "important", "pos": "adjective", "formation": "identity", "correct": true, "note": "Correct unhinted adjective; the preposition must be important to us, recorded separately.", "bank_key": "64|port-root|important" }
+  ],
+  "observations": [
+    { "bank_key": "8|tactics-u08|jog", "outcome": "correct", "token_ids": [3], "note": "Correct hinted verb." },
+    { "bank_key": "35|sub|suburb", "outcome": "correct", "token_ids": [5], "note": "Correct unhinted noun; article/plural is a separate error." },
+    { "bank_key": "64|port-root|portable", "outcome": "correct", "token_ids": [11], "note": "Target: correct hinted adjective role before the device noun." },
+    { "bank_key": "33|re|remind", "outcome": "wrong", "token_ids": [14], "note": "Hinted chunk remind someone to do something not followed: to is missing." },
+    { "bank_key": "56|hydro-hydr-root|hydrate", "outcome": "correct", "token_ids": [16], "note": "Target: correct hinted verb." },
+    { "bank_key": "64|port-root|supportive", "outcome": "correct", "token_ids": [18], "note": "Correct hinted adjective before friend; supporter/supportive role kept right in this use." },
+    { "bank_key": "54|grad-gress-root|gradual", "outcome": "correct", "token_ids": [33], "note": "Correct hinted adjective before progress; clause structure is a separate error." },
+    { "bank_key": "29|per|persevere", "outcome": "correct", "token_ids": [37], "note": "Correct hinted verb; tense is a separate error." },
+    { "bank_key": "27|out|outside", "outcome": "correct", "token_ids": [40], "note": "Unhinted adjective use, acceptable; outdoor is more natural." },
+    { "bank_key": "43|act-root|action", "outcome": "wrong", "token_ids": [41], "note": "Action used where activity (a pastime) is needed." },
+    { "bank_key": "64|port-root|important", "outcome": "correct", "token_ids": [44], "note": "Correct unhinted adjective; preposition to is a separate error." }
+  ],
+  "uncertain_keys": [],
+  "errors": [
+    {
+      "quote": "I have been equiped a portable pedomater",
+      "correction": "Before setting off, I packed a portable pedometer",
+      "explanation_vi": "Thiếu ý 'trước khi khởi hành'. Have been equipped là bị động: người khác trang bị cho mình (equip someone with something), không phải mình tự chuẩn bị. Dùng packed/prepared/brought. Sửa chính tả pedometer.",
+      "bank_keys": ["61|ped-root|pedometer", "64|port-root|portable"]
+    },
+    {
+      "quote": "the outside action",
+      "correction": "this outdoor activity",
+      "explanation_vi": "Hoạt động (thú vui, việc làm thường xuyên) là activity; action là hành động/việc làm cụ thể. Ngoài trời tự nhiên nhất là outdoor: an outdoor activity.",
+      "bank_keys": ["43|act-root|action", "27|out|outdoor", "27|out|outside"]
+    },
+    {
+      "quote": "Although gradual progess ,",
+      "correction": "Although our progress was gradual,",
+      "explanation_vi": "Although phải đi với một mệnh đề (chủ ngữ + động từ). Nếu muốn dùng cụm danh từ thì dùng Despite: Despite our gradual progress. Sửa chính tả progress và bỏ dấu cách trước dấu phẩy.",
+      "bank_keys": ["54|grad-gress-root|gradual", "32|pro|progress"]
+    },
+    {
+      "quote": "reminded evenryone hydrate",
+      "correction": "reminded everyone to hydrate",
+      "explanation_vi": "Mẫu trong gợi ý: remind someone to do something, cần to trước động từ. Sửa chính tả everyone.",
+      "bank_keys": ["33|re|remind", "56|hydro-hydr-root|hydrate"]
+    },
+    {
+      "quote": "At Afternoon we jog in suburb.",
+      "correction": "At noon, we jogged slowly in the suburbs.",
+      "explanation_vi": "Buổi trưa là noon/midday; afternoon là buổi chiều. Không viết hoa afternoon giữa câu, và nếu dùng thì là in the afternoon. Vùng ngoại ô: in the suburbs. Kể chuyện đã xảy ra nên dùng quá khứ jogged.",
+      "bank_keys": ["22|mid|midday", "35|sub|suburb", "8|tactics-u08|jog"]
+    },
+    {
+      "quote": "My supportive firiend equiped water for team",
+      "correction": "My supportive friend prepared water for the team",
+      "explanation_vi": "Equip không dùng với water; chuẩn bị nước là prepared/brought water. Sửa chính tả friend và thêm the trước team. Supportive đang đúng vai trò tính từ.",
+      "bank_keys": ["64|port-root|supportive"]
+    },
+    {
+      "quote": "with confortably pace",
+      "correction": "at a comfortable pace",
+      "explanation_vi": "Trước danh từ pace cần tính từ comfortable, không phải trạng từ comfortably. Cụm cố định: at a comfortable pace. Sửa chính tả comfortable.",
+      "bank_keys": ["3|tactics-u03|comfortable"]
+    },
+    {
+      "quote": "so important with us",
+      "correction": "especially important to all of us",
+      "explanation_vi": "Important to someone, không dùng with. Đặc biệt = especially; tất cả chúng tôi = all of us.",
+      "bank_keys": ["64|port-root|important"]
+    },
+    {
+      "quote": "we still persevere",
+      "correction": "we still persevered",
+      "explanation_vi": "Cả đoạn kể lại buổi chạy đã xảy ra (reminded, kept going), nên giữ thì quá khứ: persevered, jogged.",
+      "bank_keys": ["29|per|persevere"]
+    }
+  ],
+  "style_notes": [
+    {
+      "quote": "and then we kept going",
+      "suggestion": "then we continued",
+      "note": "Kept going is correct; continued maps more directly to tiếp tục. No penalty."
+    }
+  ],
+  "source_provenance": "Writing/drafts/WR-2026-11-30-01/submission-001-source.json"
+}

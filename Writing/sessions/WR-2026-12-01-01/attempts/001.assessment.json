@@ -1,0 +1,531 @@
+{
+  "schema_version": 1,
+  "text_sha256": "58aa1b40a11c46148e386fdf8fb3d1805abcd84cb2d3146edf7a8df4fbb864e7",
+  "reviewed": true,
+  "meaning": [
+    {
+      "idea_id": "I1",
+      "score": 1,
+      "evidence": "when I have plan to traveling multicultural town, I alway avoild overpriced tours",
+      "note": "Core idea kept: in a multicultural town the writer always avoids overpriced tours. Sometime and plan to travel blur mỗi khi đến, but action and setting are recoverable."
+    },
+    {
+      "idea_id": "I2",
+      "score": 0.5,
+      "evidence": "As a precaution I prepared a prepaid card and some reliable applications",
+      "note": "Precaution, prepaid card and reliability kept; translation app becomes generic applications, so ứng dụng dịch is lost."
+    },
+    {
+      "idea_id": "I3",
+      "score": 1,
+      "evidence": "because I don't know much multilingual",
+      "note": "Reason recoverable: the writer does not know many languages; word-role error recorded separately."
+    },
+    {
+      "idea_id": "I4",
+      "score": 0.5,
+      "evidence": "I reminded must observant and photograp some different",
+      "note": "Self-reminder to be observant partly recoverable; what to photograph and where (unusual things in the center) is garbled in some different at area center."
+    },
+    {
+      "idea_id": "I5",
+      "score": 1,
+      "evidence": "At my point , the activity is so important as it's nerver easy to predictable.",
+      "note": "Opinion frame, importance and never-predictable reason recoverable despite idiom and grammar errors."
+    }
+  ],
+  "clarity": {
+    "score": 2,
+    "rationale": "Sentences 1 and 4 are readable with effort, but sentence 3 (I reminded must observant and photograp some different at area center) forces the reader to guess structure and objects; spelling errors alway, avoild, photograp, nerver add load."
+  },
+  "critical_contradictions": [],
+  "lexical_units": [
+    {
+      "token_ids": [
+        0
+      ],
+      "lemma": "sometime",
+      "pos": "adverb",
+      "formation": "identity",
+      "correct": false,
+      "note": "Outside word; sometime/sometimes does not render mỗi khi (whenever)."
+    },
+    {
+      "token_ids": [
+        4
+      ],
+      "lemma": "plan",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": false,
+      "note": "Outside word; have plan to traveling needs plan to travel / a plan to travel."
+    },
+    {
+      "token_ids": [
+        6
+      ],
+      "lemma": "travel",
+      "pos": "verb",
+      "formation": "inflection",
+      "correct": false,
+      "note": "Outside word; wrong form traveling after to, and missing to before the destination."
+    },
+    {
+      "token_ids": [
+        7
+      ],
+      "lemma": "multicultural",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "24|multi|multicultural",
+      "note": "Correct hinted adjective before town."
+    },
+    {
+      "token_ids": [
+        8
+      ],
+      "lemma": "town",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Valid outside noun; city is closer to thành phố but town is acceptable."
+    },
+    {
+      "token_ids": [
+        10
+      ],
+      "lemma": "alway",
+      "pos": "adverb",
+      "formation": "identity",
+      "correct": false,
+      "note": "Misspelling of always; outside word."
+    },
+    {
+      "token_ids": [
+        11
+      ],
+      "lemma": "avoild",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": false,
+      "note": "Misspelling of avoid; outside word."
+    },
+    {
+      "token_ids": [
+        12
+      ],
+      "lemma": "overpriced",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "28|over|overpriced",
+      "note": "Correct hinted adjective before tours."
+    },
+    {
+      "token_ids": [
+        13
+      ],
+      "lemma": "tour",
+      "pos": "noun",
+      "formation": "inflection",
+      "correct": true,
+      "note": "Valid outside plural noun."
+    },
+    {
+      "token_ids": [
+        16
+      ],
+      "lemma": "precaution",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "31|pre|precaution",
+      "note": "Target: correct hinted chunk As a precaution; missing comma separate."
+    },
+    {
+      "token_ids": [
+        18
+      ],
+      "lemma": "prepare",
+      "pos": "verb",
+      "formation": "inflection",
+      "correct": true,
+      "bank_key": "31|pre|prepare",
+      "note": "Correct unhinted verb; past tense versus habitual present recorded separately."
+    },
+    {
+      "token_ids": [
+        20
+      ],
+      "lemma": "prepaid",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "31|pre|prepaid",
+      "note": "Correct hinted adjective before card."
+    },
+    {
+      "token_ids": [
+        21
+      ],
+      "lemma": "card",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Valid outside noun."
+    },
+    {
+      "token_ids": [
+        24
+      ],
+      "lemma": "reliable",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "39|un|reliable",
+      "note": "Correct unhinted adjective."
+    },
+    {
+      "token_ids": [
+        25
+      ],
+      "lemma": "application",
+      "pos": "noun",
+      "formation": "inflection",
+      "correct": true,
+      "note": "Valid outside noun; translation meaning omitted (idea issue)."
+    },
+    {
+      "token_ids": [
+        29
+      ],
+      "lemma": "know",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Valid outside verb; problem is the object multilingual."
+    },
+    {
+      "token_ids": [
+        31
+      ],
+      "lemma": "multilingual",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": false,
+      "bank_key": "24|multi|multilingual",
+      "note": "Hinted adjective used as an object noun after know much; needs I am not multilingual / I do not know many languages."
+    },
+    {
+      "token_ids": [
+        33
+      ],
+      "lemma": "remind",
+      "pos": "verb",
+      "formation": "inflection",
+      "correct": false,
+      "bank_key": "33|re|remind",
+      "note": "Hinted chunk remind someone to do something not followed: no object myself and no to be; past tense also wrong."
+    },
+    {
+      "token_ids": [
+        35
+      ],
+      "lemma": "observant",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "26|ob|observant",
+      "note": "Target: right adjective choice for tinh ý; missing be is part of the remind-chunk error."
+    },
+    {
+      "token_ids": [
+        37
+      ],
+      "lemma": "photograp",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": false,
+      "note": "Misspelling of photograph; cannot earn bank credit."
+    },
+    {
+      "token_ids": [
+        39
+      ],
+      "lemma": "different",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": false,
+      "note": "Outside adjective used as a noun after some; needs something different / unusual things."
+    },
+    {
+      "token_ids": [
+        41
+      ],
+      "lemma": "area",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": false,
+      "note": "Outside noun; area center is wrong order: city center / central area / midtown."
+    },
+    {
+      "token_ids": [
+        42
+      ],
+      "lemma": "center",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": false,
+      "note": "Outside noun inside the wrong compound area center."
+    },
+    {
+      "token_ids": [
+        45
+      ],
+      "lemma": "point",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": false,
+      "note": "Outside noun; At my point is not an English idiom for theo góc nhìn của tôi."
+    },
+    {
+      "token_ids": [
+        47
+      ],
+      "lemma": "activity",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "43|act-root|activity",
+      "note": "Target: correct hinted noun; this is better than the."
+    },
+    {
+      "token_ids": [
+        50
+      ],
+      "lemma": "important",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "64|port-root|important",
+      "note": "Correct unhinted adjective."
+    },
+    {
+      "token_ids": [
+        54
+      ],
+      "lemma": "easy",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "note": "Valid outside adjective; error is the following to predictable."
+    },
+    {
+      "token_ids": [
+        56
+      ],
+      "lemma": "predictable",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": false,
+      "bank_key": "39|un|predictable",
+      "note": "Unhinted adjective placed after to; needs never predictable or never easy to predict."
+    }
+  ],
+  "observations": [
+    {
+      "bank_key": "24|multi|multicultural",
+      "outcome": "correct",
+      "token_ids": [
+        7
+      ],
+      "note": "Correct hinted adjective before town."
+    },
+    {
+      "bank_key": "28|over|overpriced",
+      "outcome": "correct",
+      "token_ids": [
+        12
+      ],
+      "note": "Correct hinted adjective before tours."
+    },
+    {
+      "bank_key": "31|pre|precaution",
+      "outcome": "correct",
+      "token_ids": [
+        16
+      ],
+      "note": "Target: correct hinted chunk As a precaution; missing comma separate."
+    },
+    {
+      "bank_key": "31|pre|prepare",
+      "outcome": "correct",
+      "token_ids": [
+        18
+      ],
+      "note": "Correct unhinted verb; past tense versus habitual present recorded separately."
+    },
+    {
+      "bank_key": "31|pre|prepaid",
+      "outcome": "correct",
+      "token_ids": [
+        20
+      ],
+      "note": "Correct hinted adjective before card."
+    },
+    {
+      "bank_key": "39|un|reliable",
+      "outcome": "correct",
+      "token_ids": [
+        24
+      ],
+      "note": "Correct unhinted adjective."
+    },
+    {
+      "bank_key": "24|multi|multilingual",
+      "outcome": "wrong",
+      "token_ids": [
+        31
+      ],
+      "note": "Hinted adjective used as an object noun after know much; needs I am not multilingual / I do not know many languages."
+    },
+    {
+      "bank_key": "33|re|remind",
+      "outcome": "wrong",
+      "token_ids": [
+        33
+      ],
+      "note": "Hinted chunk remind someone to do something not followed: no object myself and no to be; past tense also wrong."
+    },
+    {
+      "bank_key": "26|ob|observant",
+      "outcome": "correct",
+      "token_ids": [
+        35
+      ],
+      "note": "Target: right adjective choice for tinh ý; missing be is part of the remind-chunk error."
+    },
+    {
+      "bank_key": "43|act-root|activity",
+      "outcome": "correct",
+      "token_ids": [
+        47
+      ],
+      "note": "Target: correct hinted noun; this is better than the."
+    },
+    {
+      "bank_key": "64|port-root|important",
+      "outcome": "correct",
+      "token_ids": [
+        50
+      ],
+      "note": "Correct unhinted adjective."
+    },
+    {
+      "bank_key": "39|un|predictable",
+      "outcome": "wrong",
+      "token_ids": [
+        56
+      ],
+      "note": "Unhinted adjective placed after to; needs never predictable or never easy to predict.",
+      "contrast_keys": [
+        "31|pre|predict"
+      ]
+    }
+  ],
+  "uncertain_keys": [],
+  "function_corrections": [
+    {
+      "token_id": 53,
+      "correction": "never",
+      "note": "One-letter insertion typo nerver -> never; spelling error kept in feedback."
+    }
+  ],
+  "errors": [
+    {
+      "quote": "Sometime when I have plan to traveling multicultural town",
+      "correction": "Whenever I arrive in a multicultural city",
+      "explanation_vi": "Mỗi khi = whenever/every time; sometime là một lúc nào đó. Plan to + động từ nguyên mẫu: plan to travel to a city. Đoạn Việt nói đến (arrive), không phải lên kế hoạch.",
+      "bank_keys": [
+        "24|multi|multicultural",
+        "5|tactics-u05|arrive"
+      ]
+    },
+    {
+      "quote": "I alway avoild",
+      "correction": "I always avoid",
+      "explanation_vi": "Chính tả always, avoid.",
+      "bank_keys": []
+    },
+    {
+      "quote": "nerver",
+      "correction": "never",
+      "explanation_vi": "Chính tả never (không bao giờ).",
+      "bank_keys": []
+    },
+    {
+      "quote": "tours .As a precaution I prepared",
+      "correction": "tours. As a precaution, I prepare",
+      "explanation_vi": "Dấu chấm sát chữ, cách sau dấu chấm; phẩy sau As a precaution. Thói quen mỗi lần đi: thì hiện tại prepare.",
+      "bank_keys": [
+        "31|pre|precaution",
+        "31|pre|prepare"
+      ]
+    },
+    {
+      "quote": "some reliable applications",
+      "correction": "a reliable translation app",
+      "explanation_vi": "Thiếu ý dịch: ứng dụng dịch = translation app.",
+      "bank_keys": [
+        "38|trans|translation"
+      ]
+    },
+    {
+      "quote": "I don't know much multilingual",
+      "correction": "I am not multilingual",
+      "explanation_vi": "multilingual là tính từ (biết nhiều ngôn ngữ), không làm tân ngữ cho know. Hoặc: I do not know many languages.",
+      "bank_keys": [
+        "24|multi|multilingual"
+      ]
+    },
+    {
+      "quote": "I reminded must observant",
+      "correction": "I also remind myself to be observant",
+      "explanation_vi": "remind someone to do something: remind myself to be observant. Không dùng must sau remind; tính từ observant cần be.",
+      "bank_keys": [
+        "33|re|remind",
+        "26|ob|observant"
+      ]
+    },
+    {
+      "quote": "photograp some different at area center",
+      "correction": "photograph unusual things in midtown / in the city center",
+      "explanation_vi": "Chính tả photograph. Different là tính từ, cần danh từ: something different / unusual things. Khu trung tâm = the city center / midtown, không phải area center.",
+      "bank_keys": [
+        "55|graph-root|photograph",
+        "39|un|unusual",
+        "22|mid|midtown"
+      ]
+    },
+    {
+      "quote": "At my point ,",
+      "correction": "From my perspective,",
+      "explanation_vi": "Theo góc nhìn của tôi = from my perspective / in my opinion. Bỏ cách trước dấu phẩy.",
+      "bank_keys": [
+        "29|per|perspective"
+      ]
+    },
+    {
+      "quote": "the activity is so important as it's nerver easy to predictable",
+      "correction": "this activity is particularly important because it is never predictable",
+      "explanation_vi": "Hoạt động này = this activity. Đặc biệt = particularly. Chính tả never. Sau to cần động từ: easy to predict; hoặc dùng tính từ: never predictable.",
+      "bank_keys": [
+        "43|act-root|activity",
+        "60|part-root|particularly",
+        "39|un|predictable",
+        "31|pre|predict"
+      ]
+    }
+  ]
+}

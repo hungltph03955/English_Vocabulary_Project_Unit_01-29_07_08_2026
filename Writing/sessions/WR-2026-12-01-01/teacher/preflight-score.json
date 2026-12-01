@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "lesson_id": "WR-2026-12-01-01",
+  "text_sha256": "125312de8db1c5b6db13a45c7e58af3bb8a90b367cec80ddb9ca3087f0135139",
+  "pass": true,
+  "gates": {
+    "meaning": true,
+    "vocabulary": true,
+    "clarity": true,
+    "essential": true,
+    "contradictions": true,
+    "reference_length": true
+  },
+  "meaning": {
+    "earned": 5,
+    "total": 5,
+    "fraction": 1
+  },
+  "vocabulary": {
+    "credited": 19,
+    "distinct": 24,
+    "fraction": 0.7916666666666666,
+    "units": [
+      {
+        "lemma": "arrive",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "5|tactics-u05|arrive"
+        ]
+      },
+      {
+        "lemma": "multicultural",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "24|multi|multicultural"
+        ]
+      },
+      {
+        "lemma": "city",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "avoid",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "overpriced",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "28|over|overpriced"
+        ]
+      },
+      {
+        "lemma": "tour",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "precaution",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "31|pre|precaution"
+        ]
+      },
+      {
+        "lemma": "prepare",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "31|pre|prepare"
+        ]
+      },
+      {
+        "lemma": "prepaid",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "31|pre|prepaid"
+        ]
+      },
+      {
+        "lemma": "card",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "reliable",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "39|un|reliable"
+        ]
+      },
+      {
+        "lemma": "translation",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "38|trans|translation"
+        ]
+      },
+      {
+        "lemma": "app",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "multilingual",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "24|multi|multilingual"
+        ]
+      },
+      {
+        "lemma": "remind",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "33|re|remind"
+        ]
+      },
+      {
+        "lemma": "observant",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "26|ob|observant"
+        ]
+      },
+      {
+        "lemma": "photograph",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "55|graph-root|photograph"
+        ]
+      },
+      {
+        "lemma": "unusual",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "39|un|unusual"
+        ]
+      },
+      {
+        "lemma": "midtown",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "22|mid|midtown"
+        ]
+      },
+      {
+        "lemma": "perspective",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "29|per|perspective"
+        ]
+      },
+      {
+        "lemma": "activity",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "43|act-root|activity"
+        ]
+      },
+      {
+        "lemma": "particularly",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "60|part-root|particularly"
+        ]
+      },
+      {
+        "lemma": "important",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "64|port-root|important"
+        ]
+      },
+      {
+        "lemma": "predictable",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "39|un|predictable"
+        ]
+      }
+    ]
+  },
+  "clarity": {
+    "score": 4,
+    "rationale": "Four connected sentences; opinion, preparation, reason and conclusion are clear. Reference is one feasibility witness; paraphrases accepted."
+  },
+  "missing_essential": [],
+  "word_count": 56,
+  "excluded_function_spelling": [],
+  "teacher_reviewed": true
+}

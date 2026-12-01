@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(node Writing/scripts/writing.mjs *)",
+      "PowerShell(node --test Writing/tests/*)",
+      "PowerShell(node Writing/tests/live-bank-check.mjs)",
+      "PowerShell(git status *)",
+      "PowerShell(git diff *)",
+      "PowerShell(git log *)",
+      "PowerShell(git add *)",
+      "PowerShell(git commit *)",
+      "Bash(node Writing/scripts/writing.mjs *)",
+      "Bash(node --test Writing/tests/*)",
+      "Bash(node Writing/tests/live-bank-check.mjs)",
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}

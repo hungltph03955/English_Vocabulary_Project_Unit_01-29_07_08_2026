@@ -3944,3 +3944,90 @@ DQ-2026-11-19 12/12. Last Friday 2026-11-27 Monthly Quick 50.
 
 
 continents: châu lục 
+
+## Unit 65 - press (imported 2026-12-01)
+
+### Original learner notes
+
+```text
+/press  :
+
+express : v : bày tỏ , biểu lộ 
+expression : n : sự bày tỏ
+expressive : adj : diễn cảm , đầy biểu cảm 
+expressively : adv : một cách đầy biểu cảm 
+expressiveness : n : sự diễn cảm 
+
+
+impress : v : gây ấn tượng 
+impression : n :  ấn tượng 
+impressive : adj : ấn tượng 
+impressively : adv : một cách ấn tượng 
+
+
+
+suppress : v : đàn áp 
+suppression : n : sự đàn áp 
+
+pressure : n, v : sức ép , áp lực 
+
+blood pressure : huyết áp 
+peer pressure : áp lực đồng trang lứa
+```
+
+### Normalized source words
+
+All 14 are supplied terms (12 words, 2 fixed phrases). Press is a root label
+only; no standalone press row is activated.
+
+| Word | Part of speech | Meaning (English) | Nghĩa dùng trong Quick |
+| --- | --- | --- | --- |
+| express | verb | show or communicate a feeling or opinion or idea in words or actions | bày tỏ; biểu lộ |
+| expression | noun | act of showing feelings or ideas in words or actions | sự bày tỏ; sự biểu lộ |
+| expressive | adjective | clearly showing feelings or meaning | diễn cảm; đầy biểu cảm |
+| expressively | adverb | in a way that clearly shows feelings or meaning | một cách đầy biểu cảm |
+| expressiveness | uncountable noun | quality of clearly showing feelings or meaning | sự diễn cảm |
+| impress | verb | make someone feel admiration or respect | gây ấn tượng |
+| impression | noun | idea or feeling formed about someone or something; effect on people | ấn tượng |
+| impressive | adjective | causing admiration because of size or skill or quality | ấn tượng; gây ấn tượng |
+| impressively | adverb | in a way that causes admiration | một cách ấn tượng |
+| suppress | verb | use force or authority to stop an activity or protest | đàn áp |
+| suppression | noun | act of stopping an activity or protest by force or authority | sự đàn áp |
+| pressure | noun / verb | stress or force or influence to make someone act; try to force someone to do something | sức ép; áp lực; gây áp lực |
+| blood pressure | noun phrase | force of blood pushing against the walls of the blood vessels | huyết áp |
+| peer pressure | noun phrase | influence from people of your own age or group to behave like them | áp lực đồng trang lứa |
+
+### Supplied word families and support-word practice
+
+Include at least one supplied family form as a correct answer in this cycle:
+expression, expressive, expressively, expressiveness, impression, impressive,
+impressively or suppression. Distractor exposure does not count as retrieval.
+
+- Express (verb) / expression (act noun) / expressive (adjective) /
+  expressively (adverb) / expressiveness (quality noun).
+  Memory: `express your opinion` / `freedom of expression` /
+  `an expressive voice` / `sing expressively` / `the expressiveness of her face`.
+- Impress (verb) / impression (noun) / impressive (adjective: causes admiration) /
+  impressively (adverb). Unit 39 impressed is the feeling adjective for the person.
+  Memory: `The view impressed us.` / `We were impressed.` /
+  `an impressive view` / `make a good first impression`.
+- Suppress / suppression: stop by force or authority. Unit 26 oppress is
+  long-term cruel or unfair treatment. Holding-back-feeling sense not activated.
+  Memory: `The army suppressed the protest.`
+- Pressure: `under pressure`, `pressure someone into doing something`.
+  Phrases: `check your blood pressure`, `give in to peer pressure`.
+
+### Merge and rotation note - 2026-12-01
+
+All 14 lemmas/phrases are absent from the existing bank and Tactics canonical
+map; impressed/unimpressed (Unit 39) and oppress (Unit 26) are related existing
+rows, cross-referenced only. Append 14 new_unit/P2 rows, all untested (0/14).
+Import date is bookkeeping, not a retrieval result. The continents line above
+this section remains a NEW_WORD_CANDIDATES.md candidate, not promoted.
+Bank: 1,485 rows, 790 nonqueued, 695 queued.
+
+Unit 65 becomes current; transition allocation returns. Daily: 5 Recovery +
+3 Unit 65 + 2 Tactics + 1 recent/due + 1 cooldown. Weekly Friday 2026-12-04:
+8 Recovery + 6 current Unit 65 + 6 Tactics + 6 due/recent + 4 tour/family.
+Tactics December 2 Daily: behind U09-004, belong U09-005; belt U09-006 and
+beside U09-007 held for Weekly December 4. Cursor U09-008.

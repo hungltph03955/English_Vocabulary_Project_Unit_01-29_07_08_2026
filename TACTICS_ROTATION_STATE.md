@@ -1,7 +1,7 @@
 # Tactics Rotation State
 
 Date initialized: Monday 2026-10-12
-Last updated: Monday 2026-11-30 after Daily grading, 10/12; next pair bed/bedside
+Last updated: Tuesday 2026-12-01 after Daily grading 11/12 and Unit 65 import; next behind/belong
 Source: Tactics Vocabulary Index images, pages 110-112
 Source units: Tactics 01-24
 Detailed mapping: `TACTICS_IMPORT_MAP.csv`
@@ -26,20 +26,33 @@ it and its source text has `ocr_status=verified`.
 ## Current Cursor
 
 - Current pass A; current source unit T09. Next unscheduled cursor
-  TACTICS-U09-004. Current pending Quick: none. DQ-2026-11-30 graded 10/12.
-- Next Daily December 1 scheduled IDs: TACTICS-U09-002 bed (sleeping-furniture
-  noun), TACTICS-U09-003 bedside (area beside a bed; situated/used beside it).
-  Both verified Tier A queued/P2, untested. Definitions normalized in bank/map;
-  import dates preserved. Shared bed T16 source independently unscheduled/untested.
-- Windsurfing U08-012 Q9 C correct unmarked -> new_unit/P2; normal review
-  December 7. Battery U09-001 Q10 C compartment versus B battery, wrong
-  unmarked -> Recovery P2. Selected compartment reactivates P3 -> Recovery P2.
-- No November 27 result inferred. Bank 1,471 rows, 774 nonqueued/697 queued.
-  No extra queued item eligible; no next quiz issued by grading.
-- Unit 64 historical correct coverage 10/12; remaining first targets
-  importation/support. Daily 5 Recovery + 3 current/new (include earlier
-  unfinished coverage as needed) + 2 Tactics + 1 recent/due + 1 cooldown.
-  Next Friday December 4 Weekly 30; December 25 Monthly 50.
+  TACTICS-U09-008. Current pending Quick: none. DQ-2026-12-01 graded 11/12.
+- Unit 65 press import (2026-12-01, after grading) restores transition with
+  2 Daily Tactics. Next Daily December 2 scheduled IDs: TACTICS-U09-004 behind
+  (at or toward the back of), TACTICS-U09-005 belong (be the property of;
+  belong to). Held for Weekly December 4: TACTICS-U09-006 belt (strip worn
+  around the waist), TACTICS-U09-007 beside (at the side of; next to). All
+  verified Tier A queued/P2, untested. Definitions normalized in bank/map;
+  import dates preserved.
+  Beside contrasts with bedside; do not test both forms in one item unintentionally.
+- Bed U09-002 Q9 D support versus B bed, wrong unmarked -> Recovery P2;
+  selected support (WF64) -> Recovery P2. Bedside U09-003 Q10 A correct
+  unmarked -> new_unit/P2, normal review December 8. Battery U09-001 Q4
+  correct, first correction, stays Recovery P2. Shared T16 bed untested.
+- Bank 1,485 rows, 790 nonqueued/695 queued. Unit 64 initial 12/12; Unit 65
+  current 0/14. Daily 5 Recovery + 3 Unit 65 + 2 Tactics + 1 recent/due +
+  1 cooldown. Friday December 4 Weekly 30 with 6 Tactics: belt, beside plus
+  four verified targets from cursor U09-008. December 25 Monthly 50.
+
+## Grading Ledger - Tuesday 2026-12-01
+
+Exact source: QUIZ_2026-12-01_DAILY.md. Overall 11/12 (91.7%).
+
+| Target ID | Lemma | Q | Final / key | Result | Confidence | Error type | Current state | Earliest normal review |
+|---|---|---:|---|---|---|---|---|---|
+| TACTICS-U09-001 | battery | 4 | B / B | correct; first correction | no uncertainty marker | none | recovery/P2 | Recovery due |
+| TACTICS-U09-002 | bed | 9 | D / B | wrong; first check | no uncertainty marker | sleeping furniture versus help/prop (go to bed) | recovery/P2 | Recovery due |
+| TACTICS-U09-003 | bedside | 10 | A / A | correct; first check | no uncertainty marker | none | new_unit/P2 | 2026-12-08 |
 
 ## Grading Ledger - Monday 2026-11-30
 
@@ -519,7 +532,7 @@ Pass-A anchors for the current unit; exact scheduled eligibility is above.
 | T06 | 43 | 43 | 39 | 3 | 1 | 27 | 14 | 2 | Pass-A anchors tested |
 | T07 | 37 | 37 | 34 | 2 | 1 | 23 | 10 | 4 | Pass-A anchors tested |
 | T08 | 29 | 29 | 29 | 0 | 0 | 12 | 15 | 2 | U08-001 to U08-012 tested; windsurfing first success |
-| T09 | 41 | 41 | 38 | 3 | 0 | 26 | 15 | 0 | U09-001 battery Recovery; U09-002/003 next; cursor U09-004 |
+| T09 | 41 | 41 | 38 | 3 | 0 | 26 | 15 | 0 | U09-001 battery/U09-002 bed Recovery; U09-003 bedside new_unit; U09-004/005 Daily, 006/007 Weekly; cursor U09-008 |
 | T10 | 28 | 28 | 26 | 0 | 2 | 19 | 8 | 1 | U10-001, 002, 003, 005, 006 |
 | T11 | 25 | 25 | 22 | 0 | 3 | 11 | 7 | 7 | U11-001, 003, 004, 006, 007 |
 | T12 | 40 | 40 | 37 | 2 | 1 | 23 | 12 | 5 | U12-001 to U12-005 |
@@ -575,7 +588,17 @@ stores the canonical lemma or phrase.
 
 ## Quick Allocation
 
-Current override after November 30 grading: Unit 64 unfinished historical
+Current after Unit 65 press import (2026-12-01): transition. Daily 5 Recovery
++ 3 Unit 65 + 2 Tactics + 1 recent/due + 1 cooldown; Weekly 8 Recovery +
+6 current Unit 65 + 6 Tactics + 6 due/recent + 4 tour/family. Supporter/
+supportive P1; portable/portability, bed, support, outskirts, battery,
+compartment P2. Daily Dec 2 behind/belong; Weekly Dec 4 belt/beside + four
+from cursor U09-008. The brief same-day steady plan (4 Tactics) is superseded.
+The November 30 override below is historical.
+
+### Historical override after November 30
+
+Override after November 30 grading: Unit 64 unfinished historical
 10/12, with importation/support awaiting first targets. Supporter/supportive
 now P1; portable/portability first fully correct pair still P1. Particular
 enters P3, compartment reactivates P2 and battery first miss enters P2.

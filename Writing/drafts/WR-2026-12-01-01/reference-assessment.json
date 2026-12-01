@@ -1,0 +1,459 @@
+{
+  "schema_version": 1,
+  "text_sha256": "125312de8db1c5b6db13a45c7e58af3bb8a90b367cec80ddb9ca3087f0135139",
+  "reviewed": true,
+  "meaning": [
+    {
+      "idea_id": "I1",
+      "score": 1,
+      "evidence": "When I arrive in a multicultural city, I avoid overpriced tours.",
+      "note": "Arrival in a multicultural city and avoiding too-expensive tours preserved."
+    },
+    {
+      "idea_id": "I2",
+      "score": 1,
+      "evidence": "As a precaution, I prepare a prepaid card and a reliable translation app",
+      "note": "Precaution, prepaid card and reliable translation app preserved."
+    },
+    {
+      "idea_id": "I3",
+      "score": 1,
+      "evidence": "because I am not multilingual",
+      "note": "Reason clause preserved with negation."
+    },
+    {
+      "idea_id": "I4",
+      "score": 1,
+      "evidence": "I also remind myself to be observant and photograph what is unusual in midtown.",
+      "note": "Self-reminder, observant, photographing unusual things in the central district preserved."
+    },
+    {
+      "idea_id": "I5",
+      "score": 1,
+      "evidence": "From my perspective, this activity is particularly important because it is never predictable.",
+      "note": "Opinion frame, emphasis and never-predictable reason preserved."
+    }
+  ],
+  "clarity": {
+    "score": 4,
+    "rationale": "Four connected sentences; opinion, preparation, reason and conclusion are clear. Reference is one feasibility witness; paraphrases accepted."
+  },
+  "critical_contradictions": [],
+  "lexical_units": [
+    {
+      "token_ids": [
+        2
+      ],
+      "lemma": "arrive",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "5|tactics-u05|arrive",
+      "note": "Reach a place at the end of a journey."
+    },
+    {
+      "token_ids": [
+        5
+      ],
+      "lemma": "multicultural",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "24|multi|multicultural",
+      "note": "City with many cultures."
+    },
+    {
+      "token_ids": [
+        6
+      ],
+      "lemma": "city",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word; no bank credit."
+    },
+    {
+      "token_ids": [
+        8
+      ],
+      "lemma": "avoid",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word; no bank credit."
+    },
+    {
+      "token_ids": [
+        9
+      ],
+      "lemma": "overpriced",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "28|over|overpriced",
+      "note": "Too expensive tours."
+    },
+    {
+      "token_ids": [
+        10
+      ],
+      "lemma": "tour",
+      "pos": "noun",
+      "formation": "inflection",
+      "correct": true,
+      "note": "Plural tours; outside word."
+    },
+    {
+      "token_ids": [
+        13
+      ],
+      "lemma": "precaution",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "31|pre|precaution",
+      "note": "Chunk as a precaution."
+    },
+    {
+      "token_ids": [
+        15
+      ],
+      "lemma": "prepare",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "31|pre|prepare",
+      "note": "Get ready in advance."
+    },
+    {
+      "token_ids": [
+        17
+      ],
+      "lemma": "prepaid",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "31|pre|prepaid",
+      "note": "Paid before use, modifying card."
+    },
+    {
+      "token_ids": [
+        18
+      ],
+      "lemma": "card",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word."
+    },
+    {
+      "token_ids": [
+        21
+      ],
+      "lemma": "reliable",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "39|un|reliable",
+      "note": "Trustworthy app."
+    },
+    {
+      "token_ids": [
+        22
+      ],
+      "lemma": "translation",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "38|trans|translation",
+      "note": "Noun modifier in translation app."
+    },
+    {
+      "token_ids": [
+        23
+      ],
+      "lemma": "app",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word."
+    },
+    {
+      "token_ids": [
+        28
+      ],
+      "lemma": "multilingual",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "24|multi|multilingual",
+      "note": "Using several languages; negated."
+    },
+    {
+      "token_ids": [
+        31
+      ],
+      "lemma": "remind",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "33|re|remind",
+      "note": "remind myself to be: correct chunk."
+    },
+    {
+      "token_ids": [
+        35
+      ],
+      "lemma": "observant",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "26|ob|observant",
+      "note": "Good at noticing details after be."
+    },
+    {
+      "token_ids": [
+        37
+      ],
+      "lemma": "photograph",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "55|graph-root|photograph",
+      "note": "Verb sense: take pictures of."
+    },
+    {
+      "token_ids": [
+        40
+      ],
+      "lemma": "unusual",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "39|un|unusual",
+      "note": "Not common."
+    },
+    {
+      "token_ids": [
+        42
+      ],
+      "lemma": "midtown",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "22|mid|midtown",
+      "note": "Central part of a city."
+    },
+    {
+      "token_ids": [
+        45
+      ],
+      "lemma": "perspective",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "29|per|perspective",
+      "note": "Point of view."
+    },
+    {
+      "token_ids": [
+        47
+      ],
+      "lemma": "activity",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "43|act-root|activity",
+      "note": "Something done; not action."
+    },
+    {
+      "token_ids": [
+        49
+      ],
+      "lemma": "particularly",
+      "pos": "adverb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "60|part-root|particularly",
+      "note": "Emphasizing adverb."
+    },
+    {
+      "token_ids": [
+        50
+      ],
+      "lemma": "important",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "64|port-root|important",
+      "note": "Significant."
+    },
+    {
+      "token_ids": [
+        55
+      ],
+      "lemma": "predictable",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "39|un|predictable",
+      "note": "Negated by never."
+    }
+  ],
+  "observations": [
+    {
+      "bank_key": "5|tactics-u05|arrive",
+      "outcome": "correct",
+      "token_ids": [
+        2
+      ],
+      "note": "Reference feasibility use."
+    },
+    {
+      "bank_key": "24|multi|multicultural",
+      "outcome": "correct",
+      "token_ids": [
+        5
+      ],
+      "note": "Reference feasibility use."
+    },
+    {
+      "bank_key": "28|over|overpriced",
+      "outcome": "correct",
+      "token_ids": [
+        9
+      ],
+      "note": "Reference feasibility use."
+    },
+    {
+      "bank_key": "31|pre|precaution",
+      "outcome": "correct",
+      "token_ids": [
+        13
+      ],
+      "note": "Reference feasibility use."
+    },
+    {
+      "bank_key": "31|pre|prepare",
+      "outcome": "correct",
+      "token_ids": [
+        15
+      ],
+      "note": "Reference feasibility use."
+    },
+    {
+      "bank_key": "31|pre|prepaid",
+      "outcome": "correct",
+      "token_ids": [
+        17
+      ],
+      "note": "Reference feasibility use."
+    },
+    {
+      "bank_key": "39|un|reliable",
+      "outcome": "correct",
+      "token_ids": [
+        21
+      ],
+      "note": "Reference feasibility use."
+    },
+    {
+      "bank_key": "38|trans|translation",
+      "outcome": "correct",
+      "token_ids": [
+        22
+      ],
+      "note": "Reference feasibility use."
+    },
+    {
+      "bank_key": "24|multi|multilingual",
+      "outcome": "correct",
+      "token_ids": [
+        28
+      ],
+      "note": "Reference feasibility use."
+    },
+    {
+      "bank_key": "33|re|remind",
+      "outcome": "correct",
+      "token_ids": [
+        31
+      ],
+      "note": "Reference feasibility use."
+    },
+    {
+      "bank_key": "26|ob|observant",
+      "outcome": "correct",
+      "token_ids": [
+        35
+      ],
+      "note": "Reference feasibility use."
+    },
+    {
+      "bank_key": "55|graph-root|photograph",
+      "outcome": "correct",
+      "token_ids": [
+        37
+      ],
+      "note": "Reference feasibility use."
+    },
+    {
+      "bank_key": "39|un|unusual",
+      "outcome": "correct",
+      "token_ids": [
+        40
+      ],
+      "note": "Reference feasibility use."
+    },
+    {
+      "bank_key": "22|mid|midtown",
+      "outcome": "correct",
+      "token_ids": [
+        42
+      ],
+      "note": "Reference feasibility use."
+    },
+    {
+      "bank_key": "29|per|perspective",
+      "outcome": "correct",
+      "token_ids": [
+        45
+      ],
+      "note": "Reference feasibility use."
+    },
+    {
+      "bank_key": "43|act-root|activity",
+      "outcome": "correct",
+      "token_ids": [
+        47
+      ],
+      "note": "Reference feasibility use."
+    },
+    {
+      "bank_key": "60|part-root|particularly",
+      "outcome": "correct",
+      "token_ids": [
+        49
+      ],
+      "note": "Reference feasibility use."
+    },
+    {
+      "bank_key": "64|port-root|important",
+      "outcome": "correct",
+      "token_ids": [
+        50
+      ],
+      "note": "Reference feasibility use."
+    },
+    {
+      "bank_key": "39|un|predictable",
+      "outcome": "correct",
+      "token_ids": [
+        55
+      ],
+      "note": "Reference feasibility use."
+    }
+  ],
+  "uncertain_keys": [],
+  "errors": []
+}

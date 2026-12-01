@@ -97,3 +97,85 @@ compartment reactivates from cooldown/P3 to Recovery P2.
 - No incidental candidate addition/promotion. Writing lesson/state untouched;
   its issued frozen vocabulary snapshot remains the grading source.
 
+
+## Tuesday 2026-12-01 - Daily Quick issued; awaiting answers
+
+Quiz ID: DQ-2026-12-01
+Exact source: QUIZ_2026-12-01_DAILY.md
+Local clock checked: Tuesday 2026-12-01 09:43:21 +07:00, Asia/Saigon.
+Last completed quiz: DQ-2026-11-30, 10/12 (83.3%).
+
+- 5 Recovery supportive/supporter/portability (P1) and battery/compartment (P2);
+  3 current/new importation/support (WF64 first targets) and depart (WF60 first);
+  2 Tactics bed U09-002/bedside U09-003; recent/due portable; cooldown outskirts.
+- Exact questions/options/key/source map saved before presentation.
+- Cursor U09-004 unchanged. Bank 1,471 rows, 774 nonqueued/697 queued.
+  Issuance changes no bank, map, Recovery, Cooldown, candidate or score.
+
+
+
+## Grading result - 2026-12-01
+
+Answer/grade date: 2026-12-01, Asia/Saigon. Source: learner answers in
+`Writing/implement/Writing WR-2026-12-26-01.md` lines 30-46.
+Score: 11/12 = 91.7%.
+Learner final answers: 1D 2A 3C 4B 5D 6C 7A 8D 9D 10A 11C 12B (12 marked ?).
+Saved answer key: 1D 2A 3C 4B 5D 6C 7A 8D 9B 10A 11C 12B.
+
+- Correct without uncertainty markers: Q1-Q8, Q10-Q11 (10).
+- Correct but uncertain: Q12 outskirts, with reasoning (1).
+- Wrong without uncertainty markers: Q9 (1). Unanswered/unresolved: none.
+- No incidental unknown word reported.
+
+### Q9 - bed versus support
+
+Original: `I was so tired after the night shift that I went straight to ______ without eating dinner.`
+
+Learner: D. support. Correct: B. bed.
+`Go (straight) to bed` is the fixed chunk for going to sleep; bed is the
+furniture you sleep in. Support is help or a physical prop, and `went straight
+to support` has no meaning here.
+Remember: `go to bed` / `support my team`.
+Corrected example: `I was exhausted, so I went straight to bed.`
+
+### Q12 - outskirts (correct, uncertain)
+
+Original: `Rent is much cheaper on the ______ of the city, so many young workers live there and take the bus to work.`
+
+Learner: B? with reasoning that outline (viền) could also mean the city's edge.
+Final answer correct. Reasoning partly wrong: outline is the shape/line drawn
+around something or a summary plan (`the outline of a report`); people cannot
+live on it. Outskirts is the outer residential area: `live on the outskirts`.
+
+### Graded state changes
+
+- Supportive Q1/supporter Q2 both correct: first fully correct pair since the
+  2026-11-30 inverse error; retain Recovery P1 for another varied paired check.
+- Portability Q3/portable Q11 correct: second consecutive fully correct pair
+  (Nov 30, Dec 1); lower Recovery P1 -> P2.
+- Battery Q4 and compartment Q5 first corrections; both stay Recovery P2.
+- Importation Q6 and support Q7 pass first direct targets. Unit 64 initial
+  direct coverage complete 12/12 (not mastery). Support then wrongly selected
+  in Q9 -> new_unit to Recovery P2 (bike precedent).
+- Depart Q8 first direct success, new_unit/P2. Unit 60 fresh coverage 7/9;
+  apart and department shop-section remain.
+- Bed U09-002 first eligible miss -> Recovery P2. Bedside U09-003 first
+  success -> new_unit/P2, normal review no earlier than 2026-12-08.
+- Outskirts correct but uncertain -> cooldown/P3 to Recovery P2 light watch.
+  Outline not selected; contrast noted, state unchanged.
+- Bank 1,471 rows: 776 nonqueued, 695 queued; 164 cooldown, 482 new_unit,
+  130 Recovery.
+- Unit 64 completion starts steady allocation: Daily 5 Recovery + 4 Tactics
+  + 2 due Word Formation + 1 cooldown. Next Daily December 2 scheduled verified
+  Tier-A queued/P2: behind U09-004, belong U09-005, belt U09-006, beside U09-007;
+  definitions normalized; cursor U09-008. Friday December 4 Weekly 30.
+
+## Tuesday 2026-12-01 - Unit 65 press imported (after grading)
+
+- Learner added Unit 65 `press` to WORD_FORMATION_ADDENDUM_Units_22-34.md.
+  14 rows appended new_unit/P2, untested: express, expression, expressive,
+  expressively, expressiveness, impress, impression, impressive, impressively,
+  suppress, suppression, pressure, blood pressure, peer pressure.
+- Bank 1,485 rows, 790 nonqueued/695 queued. Transition allocation restored.
+- Next Daily December 2 Tactics behind U09-004/belong U09-005; belt/beside held
+  for Weekly December 4. No score, Recovery or Cooldown change from import.

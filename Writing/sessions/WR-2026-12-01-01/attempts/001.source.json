@@ -1,0 +1,8 @@
+{
+  "source_file": "Writing/implement/Writing WR-2026-12-26-01.md",
+  "section": "implemented (line 59, under the WR-2026-12-01-01 prompt; learner referred to it as line 58)",
+  "source_sha256": "EF57CD3F7C84A8588EA444EA0648F637D4CDB20B74E6697F0E3A8C8E5D72DF2F",
+  "text_sha256": "58aa1b40a11c46148e386fdf8fb3d1805abcd84cb2d3146edf7a8df4fbb864e7",
+  "extraction": "Took line 59 only; removed one trailing space of the Markdown line; preserved spelling, punctuation and internal spacing. Artifact ends with one newline. File name says 12-26 but content is the WR-2026-12-01-01 prompt.",
+  "graded_on": "2026-12-01"
+}
