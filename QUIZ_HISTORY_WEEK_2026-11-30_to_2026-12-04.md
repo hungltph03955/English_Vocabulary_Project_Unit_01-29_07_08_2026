@@ -179,3 +179,62 @@ live on it. Outskirts is the outer residential area: `live on the outskirts`.
 - Bank 1,485 rows, 790 nonqueued/695 queued. Transition allocation restored.
 - Next Daily December 2 Tactics behind U09-004/belong U09-005; belt/beside held
   for Weekly December 4. No score, Recovery or Cooldown change from import.
+
+## Wednesday 2026-12-02 - Daily Quick issued; awaiting answers
+
+Quiz ID: DQ-2026-12-02
+Exact source: QUIZ_2026-12-02_DAILY.md
+Local clock checked: Wednesday 2026-12-02 09:42:41 +07:00, Asia/Saigon.
+Last completed quiz: DQ-2026-12-01, 11/12 (91.7%).
+
+- 5 Recovery supporter/supportive (P1), bed/outskirts/permission (P2);
+  3 Unit 65 first targets impressive/express/peer pressure; 2 Tactics behind
+  U09-004/belong U09-005; recent/due apart WF60; cooldown misspell WF23.
+- Exact questions/options/key/source map saved before presentation.
+- Cursor U09-008 unchanged. Bank 1,485 rows, 790 nonqueued/695 queued.
+  Issuance changes no bank, map, Recovery, Cooldown, candidate or score.
+
+## Grading result - 2026-12-02 (DQ-2026-12-02)
+
+Answer/grade date: 2026-12-02, Asia/Saigon. Source: learner answers in
+`Writing/implement/Writing WR-2026-12-26-02.md` lines 32-47.
+Score: 11/12 = 91.7%.
+Learner final answers: 1B 2D 3A 4C 5B 6A 7C 8C? 9D 10C 11A 12B.
+Saved answer key: 1B 2D 3A 4C 5B 6A 7C 8D 9D 10C 11A 12B.
+
+- Correct without uncertainty markers: Q1-Q7, Q9-Q12 (11).
+- Wrong and uncertain: Q8 (marked ?, final C impression, with reasoning).
+- Correct but uncertain: none. Unanswered/unresolved: none.
+- No incidental unknown word reported.
+
+### Q8 - peer pressure versus impression
+
+Original: `Many teenagers start smoking because of ______: all their friends do it, and they want to fit in.`
+
+Learner: C? impression, reasoning that teenagers smoke to make an impression
+and that people of that age have no real pressure. Correct: D. peer pressure.
+The cue `all their friends do it, and they want to fit in` describes influence
+from people of the same age group, which is exactly peer pressure. Pressure here
+is social influence, not work stress. Impression is a countable noun (an idea or
+feeling about someone); `because of impression` lacks its usual chunk
+`make an impression`, and the sentence gives no cue about impressing anyone.
+Remember: `give in to peer pressure` / `make a good first impression`.
+Corrected example: `He started smoking because of peer pressure from his classmates.`
+
+### Graded state changes
+
+- Supporter Q1/supportive Q2: second consecutive fully correct pair (Dec 1,
+  Dec 2) -> Recovery P1 to P2 (portable/portability precedent).
+- Bed Q3 first correction after Dec 1 miss; stays Recovery P2. Support not selected.
+- Outskirts Q4 first confident correct after uncertain Dec 1; stays Recovery P2 light watch.
+- Permission Q5 correct; stays Recovery P2 pending one more varied check.
+- Unit 65 first targets: impressive Q6 and express Q7 pass (new_unit/P2);
+  supplied family-form rule satisfied by impressive. Peer pressure Q8 first
+  check wrong and uncertain -> Recovery P2. Impression wrongly selected ->
+  Recovery P2. Unit 65 coverage 2/14.
+- Behind U09-004 Q9 and belong U09-005 Q10 first eligible checks correct ->
+  new_unit/P2, normal review no earlier than 2026-12-09.
+- Apart Q11 first direct target correct; Unit 60 fresh coverage 8/9
+  (department shop-section remains).
+- Misspell Q12 cooldown check correct; stays cooldown/P3.
+- Bank 1,485 rows: 792 nonqueued, 693 queued; 132 Recovery, 164 cooldown.

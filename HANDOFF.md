@@ -7,7 +7,7 @@ quiz` and add the dated entry directly below `## History (newest first)`. Keep
 the other subsections; change them only when their facts change. Startup reads
 stop at History.
 
-Date: Tuesday 2026-12-01
+Date: Wednesday 2026-12-02
 Package: `English_Vocabulary_Project_Unit_01-29_07_08_2026.zip`
 Current scope: Unit 01-65 plus Tactics Units 01-24
 Agent: Claude Code (migrated from Codex 2026-11-30; Codex baseline commit d77f54b)
@@ -25,7 +25,7 @@ including the large-file reading rules. Read in this order:
 3. `HANDOFF.md`: this `## Current state` section only
 4. `ROTATION_STATE.md`: its `## Current state` section only
 5. `TACTICS_ROTATION_STATE.md`
-6. latest `RECOVERY_PRIORITIES_*.md` (`RECOVERY_PRIORITIES_2026-12-01.md`)
+6. latest `RECOVERY_PRIORITIES_*.md` (`RECOVERY_PRIORITIES_2026-12-02.md`)
 7. `WORD_FORMATION_ADDENDUM_Units_22-34.md`: sections of the units in use
 8. `VOCABULARY_STATE.csv`: Grep queries only, never the whole file
 9. latest `QUIZ_HISTORY_*.md` (`QUIZ_HISTORY_WEEK_2026-11-30_to_2026-12-04.md`)
@@ -57,26 +57,27 @@ Root bank/Quick/Tactics records and their current states below are preserved.
 
 ### Latest result and next quiz
 
-DQ-2026-12-01 completed 11/12 (91.7%); wrong unmarked Q9 support for bed;
-Q12 outskirts correct but uncertain (learner thought outline plausible). Exact
-source/history saved; latest Recovery December 1. Supporter/supportive first
-correct pair since error, stay P1. Portable/portability second consecutive
-correct pair, P1 -> P2. Battery/compartment first corrections, stay P2. Bed
-U09-002 first miss -> Recovery P2; support (Q7 correct) wrongly selected ->
-Recovery P2; outskirts P3 -> Recovery P2 light watch. Bedside U09-003 ->
-new_unit/P2, review December 8. Importation/support first targets complete Unit
-64 initial coverage 12/12 (not mastery). Depart first success: Unit 60 7/9.
-Unit 65 press imported after grading (14 new_unit/P2 rows, 0/14 tested;
-impressed/unimpressed U39 and oppress U26 cross-referenced only). Bank 1,485
-rows, 790 nonqueued/695 queued. Transition: Daily 5 Recovery + 3 Unit 65 +
-2 Tactics + 1 recent/due + 1 cooldown. Next Daily Wednesday December 2 Tactics
-behind U09-004/belong U09-005; belt U09-006/beside U09-007 held for Weekly
-December 4 (+ four from cursor U09-008). No Quick pending. December 25 Monthly 50.
-Writing WR-2026-12-01-01 graded 2026-12-01: CHƯA ĐẠT, finished. Meaning 4/5,
-bank 9/28, clarity 2/4; essentials kept. Writing progress: level 1, 8 hints
-(level max), consecutive initial failures 1. No Writing pending; next Writing 2026-12-02. Root unchanged
-by Writing. Learner answers for both came from
-`Writing/implement/Writing WR-2026-12-26-01.md` (file name date is not the lesson date).
+DQ-2026-12-02 completed 11/12 (91.7%); Q8 wrong and uncertain: C impression
+for peer pressure (learner read pressure as adult stress). Exact source/history
+saved; latest Recovery `RECOVERY_PRIORITIES_2026-12-02.md`. Supporter/supportive
+second consecutive correct pair, P1 -> P2 (no root P1 remains). Bed, outskirts,
+permission correct, stay P2. Peer pressure and wrongly selected impression ->
+Recovery P2. Impressive/express first targets pass: Unit 65 coverage 2/14,
+family-form rule satisfied. Behind U09-004/belong U09-005 -> new_unit/P2,
+review December 9. Apart first target: Unit 60 8/9. Misspell cooldown passes.
+Bank 1,485 rows, 792 nonqueued/693 queued. No Quick pending. Next quiz Friday
+December 4 Weekly 30: 8 Recovery + 6 Unit 65 + 6 Tactics (belt U09-006, beside
+U09-007, then between/bookcase/bookshelf/bottom from cursor U09-008; keep
+bookcase and bookshelf out of the same item) + 6 due/recent + 4 tour/family.
+December 25 Monthly 50. Learner answers came from
+`Writing/implement/Writing WR-2026-12-26-02.md` (file name date is not the lesson date).
+
+Writing WR-2026-12-02-01 graded 2026-12-02: CHƯA ĐẠT, finished. Meaning
+4.5/5 (90%), bank 7/29 (24.1%), clarity 3/4; essentials kept. Remind wrong for
+the third lesson (Writing Recovery P1); react and forget enter Writing Recovery
+P2. Progress: level 1, 8 hints (level max). No Writing pending; next Writing
+2026-12-03. Root unchanged by Writing. Source line 56 of
+`Writing/implement/Writing WR-2026-12-26-02.md`.
 
 Per-unit coverage: the latest `RECOVERY_PRIORITIES_*.md` "Coverage and next
 allocation" section is current. Older per-unit notes (Units 50-62) are in
@@ -146,6 +147,16 @@ namespace.
 
 <!-- Startup reading stops here. Below is history: Grep it, do not read it whole. -->
 ## History (newest first)
+
+### 2026-12-02 - DQ-2026-12-02 graded 11/12
+
+Q8 impression for peer pressure wrong/uncertain; supporter/supportive P1 -> P2;
+behind/belong new_unit. Next Weekly December 4; Writing WR-2026-12-02-01 pending.
+
+### 2026-12-02 - DQ-2026-12-02 issued
+
+Daily 12 issued, awaiting answers; source QUIZ_2026-12-02_DAILY.md. Tactics
+behind/belong used; cursor U09-008 unchanged. No state change from issuance.
 
 ### 2026-12-01 - Unit 65 press imported
 

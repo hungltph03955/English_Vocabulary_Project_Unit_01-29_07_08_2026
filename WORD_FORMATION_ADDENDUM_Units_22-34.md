@@ -3950,28 +3950,45 @@ continents: châu lục
 ### Original learner notes
 
 ```text
-/press  :
-
-express : v : bày tỏ , biểu lộ 
-expression : n : sự bày tỏ
-expressive : adj : diễn cảm , đầy biểu cảm 
-expressively : adv : một cách đầy biểu cảm 
-expressiveness : n : sự diễn cảm 
-
-
-impress : v : gây ấn tượng 
-impression : n :  ấn tượng 
-impressive : adj : ấn tượng 
-impressively : adv : một cách ấn tượng 
-
-
-
-suppress : v : đàn áp 
-suppression : n : sự đàn áp 
-
-pressure : n, v : sức ép , áp lực 
-
-blood pressure : huyết áp 
+/press  :
+
+
+
+express : v : bày tỏ , biểu lộ 
+
+expression : n : sự bày tỏ
+
+expressive : adj : diễn cảm , đầy biểu cảm 
+
+expressively : adv : một cách đầy biểu cảm 
+
+expressiveness : n : sự diễn cảm 
+
+
+
+
+
+impress : v : gây ấn tượng 
+
+impression : n :  ấn tượng 
+
+impressive : adj : ấn tượng 
+
+impressively : adv : một cách ấn tượng 
+
+
+suppress : v : đàn áp 
+
+suppression : n : sự đàn áp 
+
+
+
+pressure : n, v : sức ép , áp lực 
+
+
+
+blood pressure : huyết áp 
+
 peer pressure : áp lực đồng trang lứa
 ```
 
@@ -4031,3 +4048,25 @@ Unit 65 becomes current; transition allocation returns. Daily: 5 Recovery +
 8 Recovery + 6 current Unit 65 + 6 Tactics + 6 due/recent + 4 tour/family.
 Tactics December 2 Daily: behind U09-004, belong U09-005; belt U09-006 and
 beside U09-007 held for Weekly December 4. Cursor U09-008.
+
+Spect 
+
+aspect : n : góc nhìn , khía cạnh 
+
+expect : v : kỳ vọng , mong chờ , cho rằng 
+expectant : adj , n : đầy mong đợi , thai phụ 
+expectancy : n : sự mong chờ 
+
+life expectancy : n : tuổi thọ trung bình 
+
+inspect  : v : kiểm tra , xem xét kĩ lương 
+inspection : n : sự kiểm tra 
+inspecttor : n : người kiểm tra 
+
+respect : v : tôn trọng , kính trọng 
+respectable : adj : đáng  kính
+respectful : adj : đầy kính trọng , lễ phép 
+
+suspect : v , n , adj : nghi ngờ , kẻ tình nghi , đáng ngờ 
+suspicion : n : sự nghi ngờ 
+suspicious : adj : đáng ngờ , hoài nghi 

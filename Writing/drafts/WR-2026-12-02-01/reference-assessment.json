@@ -1,0 +1,393 @@
+{
+  "schema_version": 1,
+  "text_sha256": "2ac096b14e81bde52ef950fa60e24f38da1b4205129d5bd6c60f6d6688d2688d",
+  "reviewed": true,
+  "meaning": [
+    {
+      "idea_id": "I1",
+      "score": 1,
+      "evidence": "Yesterday, my friend texted me, but I misread it and assumed that she had forgotten our appointment.",
+      "note": "Text, misreading, assumption of forgotten appointment preserved."
+    },
+    {
+      "idea_id": "I2",
+      "score": 1,
+      "evidence": "I was upset and overreacted, so I was unfair to her.",
+      "note": "Upset, overreaction and unfairness preserved."
+    },
+    {
+      "idea_id": "I3",
+      "score": 1,
+      "evidence": "Actually, she arrived late because the subway had a malfunction.",
+      "note": "Actual cause: late because of subway malfunction."
+    },
+    {
+      "idea_id": "I4",
+      "score": 1,
+      "evidence": "Now she reminds me to ask before I react",
+      "note": "Friend now reminds writer to ask before reacting."
+    },
+    {
+      "idea_id": "I5",
+      "score": 1,
+      "evidence": "so I do not misunderstand her again.",
+      "note": "Purpose: not misunderstanding her again."
+    }
+  ],
+  "clarity": {
+    "score": 4,
+    "rationale": "Four connected sentences; event, reaction, real cause and lesson are in clear order. Reference is one feasibility witness; paraphrases accepted."
+  },
+  "critical_contradictions": [],
+  "lexical_units": [
+    {
+      "token_ids": [
+        0
+      ],
+      "lemma": "yesterday",
+      "pos": "adverb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word; time frame."
+    },
+    {
+      "token_ids": [
+        2
+      ],
+      "lemma": "friend",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word."
+    },
+    {
+      "token_ids": [
+        3
+      ],
+      "lemma": "text",
+      "pos": "verb",
+      "formation": "inflection",
+      "correct": true,
+      "bank_key": "4|tactics-u04|text",
+      "note": "Past texted: sent a phone message."
+    },
+    {
+      "token_ids": [
+        7
+      ],
+      "lemma": "misread",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "23|mis|misread",
+      "note": "Past misread: read incorrectly."
+    },
+    {
+      "token_ids": [
+        10
+      ],
+      "lemma": "assume",
+      "pos": "verb",
+      "formation": "inflection",
+      "correct": true,
+      "bank_key": "0|general|assume",
+      "note": "Past assumed that: supposed without proof."
+    },
+    {
+      "token_ids": [
+        14
+      ],
+      "lemma": "forget",
+      "pos": "verb",
+      "formation": "inflection",
+      "correct": true,
+      "bank_key": "1|tactics-u01|forget",
+      "note": "Past perfect had forgotten."
+    },
+    {
+      "token_ids": [
+        16
+      ],
+      "lemma": "appointment",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "5|tactics-u05|appointment",
+      "note": "Arranged meeting."
+    },
+    {
+      "token_ids": [
+        19
+      ],
+      "lemma": "upset",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "42|up|upset",
+      "note": "Was upset: unhappy."
+    },
+    {
+      "token_ids": [
+        21
+      ],
+      "lemma": "overreact",
+      "pos": "verb",
+      "formation": "inflection",
+      "correct": true,
+      "bank_key": "28|over|overreact",
+      "note": "Past overreacted."
+    },
+    {
+      "token_ids": [
+        25
+      ],
+      "lemma": "unfair",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "39|un|unfair",
+      "note": "Be unfair to her."
+    },
+    {
+      "token_ids": [
+        28
+      ],
+      "lemma": "actually",
+      "pos": "adverb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "43|act-root|actually",
+      "note": "In fact; corrects the wrong assumption."
+    },
+    {
+      "token_ids": [
+        30
+      ],
+      "lemma": "arrive",
+      "pos": "verb",
+      "formation": "inflection",
+      "correct": true,
+      "bank_key": "5|tactics-u05|arrive",
+      "note": "Past arrived."
+    },
+    {
+      "token_ids": [
+        31
+      ],
+      "lemma": "late",
+      "pos": "adverb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word."
+    },
+    {
+      "token_ids": [
+        34
+      ],
+      "lemma": "subway",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "35|sub|subway",
+      "note": "Underground railway."
+    },
+    {
+      "token_ids": [
+        37
+      ],
+      "lemma": "malfunction",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "51|funct-root|malfunction",
+      "note": "Had a malfunction: failure to work properly."
+    },
+    {
+      "token_ids": [
+        38
+      ],
+      "lemma": "now",
+      "pos": "adverb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word."
+    },
+    {
+      "token_ids": [
+        40
+      ],
+      "lemma": "remind",
+      "pos": "verb",
+      "formation": "inflection",
+      "correct": true,
+      "bank_key": "33|re|remind",
+      "note": "Reminds me to ask: remind someone to do something."
+    },
+    {
+      "token_ids": [
+        43
+      ],
+      "lemma": "ask",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word."
+    },
+    {
+      "token_ids": [
+        46
+      ],
+      "lemma": "react",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "43|act-root|react",
+      "note": "Respond to a situation."
+    },
+    {
+      "token_ids": [
+        51
+      ],
+      "lemma": "misunderstand",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "23|mis|misunderstand",
+      "note": "Understand incorrectly."
+    },
+    {
+      "token_ids": [
+        53
+      ],
+      "lemma": "again",
+      "pos": "adverb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word."
+    }
+  ],
+  "observations": [
+    {
+      "bank_key": "4|tactics-u04|text",
+      "outcome": "correct",
+      "token_ids": [
+        3
+      ],
+      "note": "Past texted: sent a phone message."
+    },
+    {
+      "bank_key": "23|mis|misread",
+      "outcome": "correct",
+      "token_ids": [
+        7
+      ],
+      "note": "Past misread: read incorrectly."
+    },
+    {
+      "bank_key": "0|general|assume",
+      "outcome": "correct",
+      "token_ids": [
+        10
+      ],
+      "note": "Past assumed that: supposed without proof."
+    },
+    {
+      "bank_key": "1|tactics-u01|forget",
+      "outcome": "correct",
+      "token_ids": [
+        14
+      ],
+      "note": "Past perfect had forgotten."
+    },
+    {
+      "bank_key": "5|tactics-u05|appointment",
+      "outcome": "correct",
+      "token_ids": [
+        16
+      ],
+      "note": "Arranged meeting."
+    },
+    {
+      "bank_key": "42|up|upset",
+      "outcome": "correct",
+      "token_ids": [
+        19
+      ],
+      "note": "Was upset: unhappy."
+    },
+    {
+      "bank_key": "28|over|overreact",
+      "outcome": "correct",
+      "token_ids": [
+        21
+      ],
+      "note": "Past overreacted."
+    },
+    {
+      "bank_key": "39|un|unfair",
+      "outcome": "correct",
+      "token_ids": [
+        25
+      ],
+      "note": "Be unfair to her."
+    },
+    {
+      "bank_key": "43|act-root|actually",
+      "outcome": "correct",
+      "token_ids": [
+        28
+      ],
+      "note": "In fact; corrects the wrong assumption."
+    },
+    {
+      "bank_key": "5|tactics-u05|arrive",
+      "outcome": "correct",
+      "token_ids": [
+        30
+      ],
+      "note": "Past arrived."
+    },
+    {
+      "bank_key": "35|sub|subway",
+      "outcome": "correct",
+      "token_ids": [
+        34
+      ],
+      "note": "Underground railway."
+    },
+    {
+      "bank_key": "51|funct-root|malfunction",
+      "outcome": "correct",
+      "token_ids": [
+        37
+      ],
+      "note": "Had a malfunction: failure to work properly."
+    },
+    {
+      "bank_key": "33|re|remind",
+      "outcome": "correct",
+      "token_ids": [
+        40
+      ],
+      "note": "Reminds me to ask: remind someone to do something."
+    },
+    {
+      "bank_key": "43|act-root|react",
+      "outcome": "correct",
+      "token_ids": [
+        46
+      ],
+      "note": "Respond to a situation."
+    },
+    {
+      "bank_key": "23|mis|misunderstand",
+      "outcome": "correct",
+      "token_ids": [
+        51
+      ],
+      "note": "Understand incorrectly."
+    }
+  ],
+  "uncertain_keys": [],
+  "errors": []
+}

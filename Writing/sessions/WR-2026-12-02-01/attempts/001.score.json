@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "lesson_id": "WR-2026-12-02-01",
+  "text_sha256": "7066a45b47a5dca1765cbb5051ee53865c743da9ae9b0d3c8514b9c82a85aa58",
+  "pass": false,
+  "gates": {
+    "meaning": true,
+    "vocabulary": false,
+    "clarity": true,
+    "essential": true,
+    "contradictions": true
+  },
+  "meaning": {
+    "earned": 4.5,
+    "total": 5,
+    "fraction": 0.9
+  },
+  "vocabulary": {
+    "credited": 7,
+    "distinct": 29,
+    "fraction": 0.2413793103448276,
+    "units": [
+      {
+        "lemma": "yesterday",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "friend",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "sent",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "message",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "misreaded",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "assume",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "0|general|assume"
+        ]
+      },
+      {
+        "lemma": "forget",
+        "occurrences": 1,
+        "credited": false,
+        "keys": [
+          "1|tactics-u01|forget"
+        ]
+      },
+      {
+        "lemma": "appointment",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "5|tactics-u05|appointment"
+        ]
+      },
+      {
+        "lemma": "felt",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "sad",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "overract",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "infair",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "something",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "actually",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "43|act-root|actually"
+        ]
+      },
+      {
+        "lemma": "arrive",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "5|tactics-u05|arrive"
+        ]
+      },
+      {
+        "lemma": "late",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "subway",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "35|sub|subway"
+        ]
+      },
+      {
+        "lemma": "malfunction",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "51|funct-root|malfunction"
+        ]
+      },
+      {
+        "lemma": "right",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "now",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "remind",
+        "occurrences": 1,
+        "credited": false,
+        "keys": [
+          "33|re|remind"
+        ]
+      },
+      {
+        "lemma": "need",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "ask",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "react",
+        "occurrences": 1,
+        "credited": false,
+        "keys": [
+          "43|act-root|react"
+        ]
+      },
+      {
+        "lemma": "anything",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "order",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "misunderstand",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "23|mis|misunderstand"
+        ]
+      },
+      {
+        "lemma": "next",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "time",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      }
+    ]
+  },
+  "clarity": {
+    "score": 3,
+    "rationale": "Story order is clear on one careful reading: misread message, wrong assumption, overreaction, real cause, reminder. Many grammar errors (verb forms, word order, missing article) and one garbled clause (had infair something with her); only that clause needs guessing."
+  },
+  "missing_essential": [],
+  "word_count": 67,
+  "excluded_function_spelling": [],
+  "teacher_reviewed": true
+}

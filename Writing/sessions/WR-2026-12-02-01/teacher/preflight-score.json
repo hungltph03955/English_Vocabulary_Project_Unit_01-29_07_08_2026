@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "lesson_id": "WR-2026-12-02-01",
+  "text_sha256": "2ac096b14e81bde52ef950fa60e24f38da1b4205129d5bd6c60f6d6688d2688d",
+  "pass": true,
+  "gates": {
+    "meaning": true,
+    "vocabulary": true,
+    "clarity": true,
+    "essential": true,
+    "contradictions": true,
+    "reference_length": true
+  },
+  "meaning": {
+    "earned": 5,
+    "total": 5,
+    "fraction": 1
+  },
+  "vocabulary": {
+    "credited": 15,
+    "distinct": 21,
+    "fraction": 0.7142857142857143,
+    "units": [
+      {
+        "lemma": "yesterday",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "friend",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "text",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "4|tactics-u04|text"
+        ]
+      },
+      {
+        "lemma": "misread",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "23|mis|misread"
+        ]
+      },
+      {
+        "lemma": "assume",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "0|general|assume"
+        ]
+      },
+      {
+        "lemma": "forget",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "1|tactics-u01|forget"
+        ]
+      },
+      {
+        "lemma": "appointment",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "5|tactics-u05|appointment"
+        ]
+      },
+      {
+        "lemma": "upset",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "42|up|upset"
+        ]
+      },
+      {
+        "lemma": "overreact",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "28|over|overreact"
+        ]
+      },
+      {
+        "lemma": "unfair",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "39|un|unfair"
+        ]
+      },
+      {
+        "lemma": "actually",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "43|act-root|actually"
+        ]
+      },
+      {
+        "lemma": "arrive",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "5|tactics-u05|arrive"
+        ]
+      },
+      {
+        "lemma": "late",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "subway",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "35|sub|subway"
+        ]
+      },
+      {
+        "lemma": "malfunction",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "51|funct-root|malfunction"
+        ]
+      },
+      {
+        "lemma": "now",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "remind",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "33|re|remind"
+        ]
+      },
+      {
+        "lemma": "ask",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "react",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "43|act-root|react"
+        ]
+      },
+      {
+        "lemma": "misunderstand",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "23|mis|misunderstand"
+        ]
+      },
+      {
+        "lemma": "again",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      }
+    ]
+  },
+  "clarity": {
+    "score": 4,
+    "rationale": "Four connected sentences; event, reaction, real cause and lesson are in clear order. Reference is one feasibility witness; paraphrases accepted."
+  },
+  "missing_essential": [],
+  "word_count": 54,
+  "excluded_function_spelling": [],
+  "teacher_reviewed": true
+}

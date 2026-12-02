@@ -1,0 +1,506 @@
+{
+  "schema_version": 1,
+  "text_sha256": "7066a45b47a5dca1765cbb5051ee53865c743da9ae9b0d3c8514b9c82a85aa58",
+  "reviewed": true,
+  "meaning": [
+    {
+      "idea_id": "I1",
+      "score": 1,
+      "evidence": "My friend sent to me a message. But I misreaded and  assumed that she have been forgot our appointment.",
+      "note": "Message, misreading and the assumption that she forgot the appointment are recoverable despite verb-form errors."
+    },
+    {
+      "idea_id": "I2",
+      "score": 0.5,
+      "evidence": "I felt so sad and overract",
+      "note": "Sad and overreacting conveyed; the unfair-to-her idea is garbled in had infair something with her."
+    },
+    {
+      "idea_id": "I3",
+      "score": 1,
+      "evidence": "Actually she arrived late because subway had some malfunction.",
+      "note": "Real cause preserved: late because of a subway malfunction."
+    },
+    {
+      "idea_id": "I4",
+      "score": 1,
+      "evidence": "she is reminding that I need to ask before react anything",
+      "note": "Reminder to ask before reacting is understandable; structure wrong."
+    },
+    {
+      "idea_id": "I5",
+      "score": 1,
+      "evidence": "in order that I don't misunderstand her to next time",
+      "note": "Purpose of not misunderstanding her again conveyed (next time is an acceptable paraphrase of nữa)."
+    }
+  ],
+  "clarity": {
+    "score": 3,
+    "rationale": "Story order is clear on one careful reading: misread message, wrong assumption, overreaction, real cause, reminder. Many grammar errors (verb forms, word order, missing article) and one garbled clause (had infair something with her); only that clause needs guessing."
+  },
+  "critical_contradictions": [],
+  "lexical_units": [
+    {
+      "token_ids": [
+        0
+      ],
+      "lemma": "yesterday",
+      "pos": "adverb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word; correct time frame (capital My after it is a punctuation slip)."
+    },
+    {
+      "token_ids": [
+        2
+      ],
+      "lemma": "friend",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word."
+    },
+    {
+      "token_ids": [
+        3
+      ],
+      "lemma": "sent",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": false,
+      "note": "Outside verb in wrong order: sent to me a message -> sent me a message / sent a message to me; texted me is the bank verb."
+    },
+    {
+      "token_ids": [
+        7
+      ],
+      "lemma": "message",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Valid outside noun."
+    },
+    {
+      "token_ids": [
+        10
+      ],
+      "lemma": "misreaded",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": false,
+      "note": "Wrong past form of hinted misread (past is misread); no bank credit; also needs an object (misread it)."
+    },
+    {
+      "token_ids": [
+        12
+      ],
+      "lemma": "assume",
+      "pos": "verb",
+      "formation": "inflection",
+      "correct": true,
+      "bank_key": "0|general|assume",
+      "note": "Hinted verb, correct assumed that."
+    },
+    {
+      "token_ids": [
+        17
+      ],
+      "lemma": "forget",
+      "pos": "verb",
+      "formation": "inflection",
+      "correct": false,
+      "bank_key": "1|tactics-u01|forget",
+      "note": "Unhinted bank verb in a wrong tense chain: she have been forgot -> she had forgotten."
+    },
+    {
+      "token_ids": [
+        19
+      ],
+      "lemma": "appointment",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "5|tactics-u05|appointment",
+      "note": "Hinted noun, correct our appointment."
+    },
+    {
+      "token_ids": [
+        21
+      ],
+      "lemma": "felt",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Valid outside verb (past of feel)."
+    },
+    {
+      "token_ids": [
+        23
+      ],
+      "lemma": "sad",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "note": "Valid outside adjective for buồn; upset is the bank alternative."
+    },
+    {
+      "token_ids": [
+        25
+      ],
+      "lemma": "overract",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": false,
+      "note": "Misspelling of hinted overreact and missing past tense: overreacted."
+    },
+    {
+      "token_ids": [
+        30
+      ],
+      "lemma": "infair",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": false,
+      "note": "Misspelling of hinted unfair inside a broken structure had infair something with her -> was unfair to her."
+    },
+    {
+      "token_ids": [
+        31
+      ],
+      "lemma": "something",
+      "pos": "pronoun",
+      "formation": "identity",
+      "correct": false,
+      "note": "Part of the broken structure had infair something with her."
+    },
+    {
+      "token_ids": [
+        34
+      ],
+      "lemma": "actually",
+      "pos": "adverb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "43|act-root|actually",
+      "note": "Target: correct hinted adverb; comma after Actually is optional."
+    },
+    {
+      "token_ids": [
+        36
+      ],
+      "lemma": "arrive",
+      "pos": "verb",
+      "formation": "inflection",
+      "correct": true,
+      "bank_key": "5|tactics-u05|arrive",
+      "note": "Unhinted bank verb, correct arrived late."
+    },
+    {
+      "token_ids": [
+        37
+      ],
+      "lemma": "late",
+      "pos": "adverb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word."
+    },
+    {
+      "token_ids": [
+        39
+      ],
+      "lemma": "subway",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "35|sub|subway",
+      "note": "Unhinted bank noun; needs the article (the subway), recorded as grammar error."
+    },
+    {
+      "token_ids": [
+        42
+      ],
+      "lemma": "malfunction",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "51|funct-root|malfunction",
+      "note": "Target: correct hinted noun; a malfunction is more natural than some malfunction."
+    },
+    {
+      "token_ids": [
+        44
+      ],
+      "lemma": "right",
+      "pos": "adverb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Right now is a valid outside adverb phrase (bank right is the adjective sense, not activated here); Now alone fits bây giờ better."
+    },
+    {
+      "token_ids": [
+        45
+      ],
+      "lemma": "now",
+      "pos": "adverb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word."
+    },
+    {
+      "token_ids": [
+        48
+      ],
+      "lemma": "remind",
+      "pos": "verb",
+      "formation": "inflection",
+      "correct": false,
+      "bank_key": "33|re|remind",
+      "note": "Target: hinted chunk remind someone to do something not followed again: is reminding that I need -> reminds me to ask."
+    },
+    {
+      "token_ids": [
+        51
+      ],
+      "lemma": "need",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Valid outside verb."
+    },
+    {
+      "token_ids": [
+        53
+      ],
+      "lemma": "ask",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Valid outside verb."
+    },
+    {
+      "token_ids": [
+        55
+      ],
+      "lemma": "react",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": false,
+      "bank_key": "43|act-root|react",
+      "note": "Unhinted bank verb with wrong form and object: before react anything -> before I react / before reacting."
+    },
+    {
+      "token_ids": [
+        56
+      ],
+      "lemma": "anything",
+      "pos": "pronoun",
+      "formation": "identity",
+      "correct": false,
+      "note": "React is intransitive here; react anything is not English."
+    },
+    {
+      "token_ids": [
+        58
+      ],
+      "lemma": "order",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "In order that is a valid formal outside phrase; so that is more natural."
+    },
+    {
+      "token_ids": [
+        62
+      ],
+      "lemma": "misunderstand",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "23|mis|misunderstand",
+      "note": "Unhinted bank verb, correct do not misunderstand her."
+    },
+    {
+      "token_ids": [
+        65
+      ],
+      "lemma": "next",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "note": "Valid outside word; error is the preposition to before next time."
+    },
+    {
+      "token_ids": [
+        66
+      ],
+      "lemma": "time",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Valid outside noun."
+    }
+  ],
+  "observations": [
+    {
+      "bank_key": "0|general|assume",
+      "outcome": "correct",
+      "token_ids": [
+        12
+      ],
+      "note": "Hinted verb used correctly: assumed that she..."
+    },
+    {
+      "bank_key": "1|tactics-u01|forget",
+      "outcome": "wrong",
+      "token_ids": [
+        17
+      ],
+      "note": "Unhinted: have been forgot instead of had forgotten."
+    },
+    {
+      "bank_key": "5|tactics-u05|appointment",
+      "outcome": "correct",
+      "token_ids": [
+        19
+      ],
+      "note": "Hinted noun correct."
+    },
+    {
+      "bank_key": "43|act-root|actually",
+      "outcome": "correct",
+      "token_ids": [
+        34
+      ],
+      "note": "Target hinted adverb correct."
+    },
+    {
+      "bank_key": "5|tactics-u05|arrive",
+      "outcome": "correct",
+      "token_ids": [
+        36
+      ],
+      "note": "Unhinted verb correct, arrived late."
+    },
+    {
+      "bank_key": "35|sub|subway",
+      "outcome": "correct",
+      "token_ids": [
+        39
+      ],
+      "note": "Unhinted noun correct; article missing (grammar)."
+    },
+    {
+      "bank_key": "51|funct-root|malfunction",
+      "outcome": "correct",
+      "token_ids": [
+        42
+      ],
+      "note": "Target hinted noun correct in had (some) malfunction."
+    },
+    {
+      "bank_key": "33|re|remind",
+      "outcome": "wrong",
+      "token_ids": [
+        48
+      ],
+      "note": "Target hinted chunk not followed for the third lesson: no object me and no to + verb."
+    },
+    {
+      "bank_key": "43|act-root|react",
+      "outcome": "wrong",
+      "token_ids": [
+        55
+      ],
+      "note": "Unhinted verb after before without subject or -ing, and with object anything."
+    },
+    {
+      "bank_key": "23|mis|misunderstand",
+      "outcome": "correct",
+      "token_ids": [
+        62
+      ],
+      "note": "Unhinted verb correct."
+    }
+  ],
+  "uncertain_keys": [],
+  "function_corrections": [],
+  "errors": [
+    {
+      "quote": "she is reminding that I need to ask before react anything",
+      "correction": "she reminds me to ask before I react",
+      "explanation_vi": "Cấu trúc remind + người + to + động từ: reminds me to ask. Thiếu tân ngữ me. Thói quen hiện tại dùng reminds, không dùng is reminding. Sau before: I react hoặc reacting; react không có tân ngữ anything.",
+      "bank_keys": [
+        "33|re|remind",
+        "43|act-root|react"
+      ]
+    },
+    {
+      "quote": "she have been forgot our appointment",
+      "correction": "she had forgotten our appointment",
+      "explanation_vi": "She + quá khứ hoàn thành: had + V3 (forgotten). Have been forgot sai cả trợ động từ lẫn dạng động từ.",
+      "bank_keys": [
+        "1|tactics-u01|forget"
+      ]
+    },
+    {
+      "quote": "I had infair something with her",
+      "correction": "I was unfair to her",
+      "explanation_vi": "Unfair là tính từ, đi với be: be unfair to someone (gợi ý đã cho). Chính tả: unfair, không phải infair.",
+      "bank_keys": [
+        "39|un|unfair"
+      ]
+    },
+    {
+      "quote": "misreaded",
+      "correction": "misread it",
+      "explanation_vi": "Misread là động từ bất quy tắc: quá khứ vẫn viết misread. Cần tân ngữ it (tin nhắn).",
+      "bank_keys": [
+        "23|mis|misread"
+      ]
+    },
+    {
+      "quote": "overract",
+      "correction": "overreacted",
+      "explanation_vi": "Chính tả overreact (over + react) và cần thì quá khứ như felt.",
+      "bank_keys": [
+        "28|over|overreact"
+      ]
+    },
+    {
+      "quote": "sent to me a message",
+      "correction": "texted me / sent me a message",
+      "explanation_vi": "Send + người + vật (sent me a message) hoặc send + vật + to + người (sent a message to me). Nhắn tin = text (động từ trong kho).",
+      "bank_keys": [
+        "4|tactics-u04|text"
+      ]
+    },
+    {
+      "quote": "because subway had some malfunction",
+      "correction": "because the subway had a malfunction",
+      "explanation_vi": "Cần mạo từ the trước subway. Malfunction đếm được: a malfunction.",
+      "bank_keys": [
+        "35|sub|subway",
+        "51|funct-root|malfunction"
+      ]
+    },
+    {
+      "quote": "so that I had",
+      "correction": "so I was",
+      "explanation_vi": "So that chỉ mục đích (để mà); nghĩa 'nên' chỉ dùng so.",
+      "bank_keys": []
+    },
+    {
+      "quote": "to next time",
+      "correction": "again / next time",
+      "explanation_vi": "Không dùng to trước next time. Nữa = again.",
+      "bank_keys": []
+    },
+    {
+      "quote": "Yesterday My friend",
+      "correction": "Yesterday, my friend",
+      "explanation_vi": "Không viết hoa my giữa câu; nên có dấu phẩy sau Yesterday.",
+      "bank_keys": []
+    }
+  ]
+}

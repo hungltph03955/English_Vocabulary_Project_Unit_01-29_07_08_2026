@@ -1,7 +1,7 @@
 # Tactics Rotation State
 
 Date initialized: Monday 2026-10-12
-Last updated: Tuesday 2026-12-01 after Daily grading 11/12 and Unit 65 import; next behind/belong
+Last updated: Wednesday 2026-12-02 after Daily grading 11/12; next Weekly December 4
 Source: Tactics Vocabulary Index images, pages 110-112
 Source units: Tactics 01-24
 Detailed mapping: `TACTICS_IMPORT_MAP.csv`
@@ -26,23 +26,30 @@ it and its source text has `ocr_status=verified`.
 ## Current Cursor
 
 - Current pass A; current source unit T09. Next unscheduled cursor
-  TACTICS-U09-008. Current pending Quick: none. DQ-2026-12-01 graded 11/12.
-- Unit 65 press import (2026-12-01, after grading) restores transition with
-  2 Daily Tactics. Next Daily December 2 scheduled IDs: TACTICS-U09-004 behind
-  (at or toward the back of), TACTICS-U09-005 belong (be the property of;
-  belong to). Held for Weekly December 4: TACTICS-U09-006 belt (strip worn
-  around the waist), TACTICS-U09-007 beside (at the side of; next to). All
-  verified Tier A queued/P2, untested. Definitions normalized in bank/map;
-  import dates preserved.
-  Beside contrasts with bedside; do not test both forms in one item unintentionally.
-- Bed U09-002 Q9 D support versus B bed, wrong unmarked -> Recovery P2;
-  selected support (WF64) -> Recovery P2. Bedside U09-003 Q10 A correct
-  unmarked -> new_unit/P2, normal review December 8. Battery U09-001 Q4
-  correct, first correction, stays Recovery P2. Shared T16 bed untested.
-- Bank 1,485 rows, 790 nonqueued/695 queued. Unit 64 initial 12/12; Unit 65
-  current 0/14. Daily 5 Recovery + 3 Unit 65 + 2 Tactics + 1 recent/due +
-  1 cooldown. Friday December 4 Weekly 30 with 6 Tactics: belt, beside plus
-  four verified targets from cursor U09-008. December 25 Monthly 50.
+  TACTICS-U09-008. Current pending Quick: none. DQ-2026-12-02 graded 11/12.
+- Behind U09-004 Q9 and belong U09-005 Q10 correct unmarked, first eligible
+  checks -> new_unit/P2, normal review no earlier than 2026-12-09.
+  Bed U09-002 Q3 correct, first correction, stays Recovery P2. Bedside
+  U09-003 new_unit/P2, review December 8. Battery U09-001 Recovery P2.
+- Friday December 4 Weekly 30, 6 Tactics: held TACTICS-U09-006 belt and
+  TACTICS-U09-007 beside, plus cursor U09-008 between, U09-009 bookcase,
+  U09-010 bookshelf, U09-011 bottom. All Tier A verified queued/P2,
+  untested. Normalize contextual definitions at generation (map rows still
+  say "Tactics noun: ..."). Bookcase/bookshelf are near-synonyms: never in the
+  same item. Beside vs bedside: avoid unintended paired forms. Cursor after
+  that Weekly: U09-012.
+- Bank 1,485 rows, 792 nonqueued/693 queued. Unit 65 current 2/14.
+  December 25 Monthly 50.
+
+## Grading Ledger - Wednesday 2026-12-02
+
+Exact source: QUIZ_2026-12-02_DAILY.md. Overall 11/12 (91.7%).
+
+| Target ID | Lemma | Q | Final / key | Result | Confidence | Error type | Current state | Earliest normal review |
+|---|---|---:|---|---|---|---|---|---|
+| TACTICS-U09-002 | bed | 3 | A / A | correct; first correction | no uncertainty marker | none | recovery/P2 | Recovery due |
+| TACTICS-U09-004 | behind | 9 | D / D | correct; first check | no uncertainty marker | none | new_unit/P2 | 2026-12-09 |
+| TACTICS-U09-005 | belong | 10 | C / C | correct; first check | no uncertainty marker | none | new_unit/P2 | 2026-12-09 |
 
 ## Grading Ledger - Tuesday 2026-12-01
 

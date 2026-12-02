@@ -141,5 +141,13 @@
   "bad": [
     "worse",
     "worst"
+  ],
+  "forget": [
+    "forgot",
+    "forgotten",
+    "forgetting"
+  ],
+  "misunderstand": [
+    "misunderstood"
   ]
 }

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "WR-2026-12-02-01",
+  "local_date": "2026-12-02",
+  "timezone": "Asia/Saigon",
+  "level": 1,
+  "topic_family": "relationships",
+  "subtopic": "Một hiểu lầm nhỏ",
+  "genre": "narrative",
+  "scenario_kind": "hypothetical",
+  "seed": "WR-2026-12-02-01",
+  "vietnamese": "Hôm qua, bạn tôi nhắn tin cho tôi, nhưng tôi đọc nhầm và cho rằng cô ấy đã quên cuộc hẹn của chúng tôi. Tôi buồn và phản ứng thái quá, nên tôi đã không công bằng với cô ấy. Thật ra, cô ấy đến muộn vì tàu điện ngầm bị trục trặc. Bây giờ cô ấy nhắc tôi hỏi trước khi phản ứng, để tôi không hiểu lầm cô ấy nữa.",
+  "bank_snapshot": "state/banks/f4be2d13b0a1c47223f89acb2548d4430fca4e8d4c0d44a598316e269698d91e.json",
+  "bank_sha256": "066189dc30324e3d493fd64d0131ace687eed962447955c62fe1e498b205b56c",
+  "target_keys": ["33|re|remind", "43|act-root|actually", "51|funct-root|malfunction"],
+  "hints": [
+    {"lemma": "remind", "bank_key": "33|re|remind", "pos": "verb", "meaning_vi": "nhắc ai làm gì", "chunk": "remind someone to do something"},
+    {"lemma": "actually", "bank_key": "43|act-root|actually", "pos": "adverb", "meaning_vi": "thật ra, trên thực tế"},
+    {"lemma": "malfunction", "bank_key": "51|funct-root|malfunction", "pos": "noun", "meaning_vi": "sự trục trặc, lỗi hoạt động", "chunk": "have a malfunction"},
+    {"lemma": "misread", "bank_key": "23|mis|misread", "pos": "verb", "meaning_vi": "đọc nhầm"},
+    {"lemma": "assume", "bank_key": "0|general|assume", "pos": "verb", "meaning_vi": "cho rằng, giả định (chưa có đủ bằng chứng)"},
+    {"lemma": "overreact", "bank_key": "28|over|overreact", "pos": "verb", "meaning_vi": "phản ứng thái quá"},
+    {"lemma": "unfair", "bank_key": "39|un|unfair", "pos": "adjective", "meaning_vi": "không công bằng", "chunk": "be unfair to someone"},
+    {"lemma": "appointment", "bank_key": "5|tactics-u05|appointment", "pos": "noun", "meaning_vi": "cuộc hẹn"}
+  ],
+  "ideas": [
+    {"id": "I1", "text_vi": "Hôm qua bạn của người viết nhắn tin; người viết đọc nhầm và cho rằng bạn đã quên cuộc hẹn của họ.", "weight": 1, "essential": true},
+    {"id": "I2", "text_vi": "Người viết buồn, phản ứng thái quá và không công bằng với bạn.", "weight": 1, "essential": false},
+    {"id": "I3", "text_vi": "Thật ra bạn đến muộn vì tàu điện ngầm bị trục trặc.", "weight": 1, "essential": true},
+    {"id": "I4", "text_vi": "Bây giờ bạn nhắc người viết hỏi trước khi phản ứng.", "weight": 1, "essential": false},
+    {"id": "I5", "text_vi": "Mục đích: để người viết không hiểu lầm bạn nữa.", "weight": 1, "essential": false}
+  ],
+  "allowed_entities": [],
+  "sources": []
+}
