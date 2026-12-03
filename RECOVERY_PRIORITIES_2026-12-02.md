@@ -37,11 +37,14 @@ Wrong and uncertain Q8: impression selected for peer pressure.
   satisfied by impressive. Peer pressure/impression now Recovery.
 - Unit 60 fresh coverage 8/9 after apart; department shop-section remains.
 - Unit 59 8/13 and Unit 58 5/11 unfinished coverage retained.
+- Unit 66 spect imported after grading (13 new_unit/P2 rows + expect
+  activated from queued U18); 0/14 tested. Traps: respectable vs respectful,
+  suspect adjective vs suspicious, aspect vs U29 perspective.
 - Next quiz Friday December 4 Weekly 30: 8 Recovery (peer pressure/impression
-  early) + 6 Unit 65 (untested forms: expression, expressive, expressively,
-  expressiveness, impress, impressively, suppress, suppression, pressure,
-  blood pressure) + 6 Tactics + 6 due/recent + 4 tour/family.
-  December 25 Monthly 50.
+  early) + 8 current (4 Unit 66 incl. one family form; 4 untested Unit 65:
+  expression, expressive, expressively, expressiveness, impress, impressively,
+  suppress, suppression, pressure, blood pressure) + 6 Tactics + 4 due/recent
+  + 4 tour/family. December 25 Monthly 50.
 
 ## Tactics
 
@@ -51,7 +54,7 @@ Wrong and uncertain Q8: impression selected for peer pressure.
   U09-008 (between, bookcase, bookshelf, bottom). Bookcase and bookshelf are
   near-synonyms: never place them in the same item. Verify each map row and
   normalize contextual definitions at generation.
-- Bank 1,485 rows, 792 nonqueued/693 queued. No candidate added or promoted.
+- Bank 1,498 rows, 806 nonqueued/692 queued after Unit 66 import. No candidate added or promoted.
 
 ## Writing (separate)
 

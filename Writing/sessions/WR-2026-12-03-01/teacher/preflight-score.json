@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "lesson_id": "WR-2026-12-03-01",
+  "text_sha256": "cb3df2ae87cdecdef70a0f4468efcebe47e3301cf60470b67942f2e6d5b21890",
+  "pass": true,
+  "gates": {
+    "meaning": true,
+    "vocabulary": true,
+    "clarity": true,
+    "essential": true,
+    "contradictions": true,
+    "reference_length": true
+  },
+  "meaning": {
+    "earned": 5,
+    "total": 5,
+    "fraction": 1
+  },
+  "vocabulary": {
+    "credited": 13,
+    "distinct": 17,
+    "fraction": 0.7647058823529411,
+    "units": [
+      {
+        "lemma": "headphones",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "62|phon-root|headphones"
+        ]
+      },
+      {
+        "lemma": "preorder",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "31|pre|preorder"
+        ]
+      },
+      {
+        "lemma": "malfunction",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "51|funct-root|malfunction"
+        ]
+      },
+      {
+        "lemma": "arrive",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "5|tactics-u05|arrive"
+        ]
+      },
+      {
+        "lemma": "unpleasant",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "39|un|unpleasant"
+        ]
+      },
+      {
+        "lemma": "overreact",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "28|over|overreact"
+        ]
+      },
+      {
+        "lemma": "return",
+        "occurrences": 2,
+        "credited": true,
+        "keys": [
+          "33|re|return",
+          "33|re|return"
+        ]
+      },
+      {
+        "lemma": "store",
+        "occurrences": 2,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "box",
+        "occurrences": 2,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "explain",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "problem",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "replace",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "33|re|replace"
+        ]
+      },
+      {
+        "lemma": "product",
+        "occurrences": 2,
+        "credited": true,
+        "keys": [
+          "48|duc-duct-root|product",
+          "48|duc-duct-root|product"
+        ]
+      },
+      {
+        "lemma": "refund",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "33|re|refund"
+        ]
+      },
+      {
+        "lemma": "remind",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "33|re|remind"
+        ]
+      },
+      {
+        "lemma": "boyfriend",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "2|tactics-u02|boyfriend"
+        ]
+      },
+      {
+        "lemma": "keep",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "42|up|keep"
+        ]
+      }
+    ]
+  },
+  "clarity": {
+    "score": 4,
+    "rationale": "Four clear sentences: problem, advice, store options, personal reminder with reason. Reference is one feasibility witness; paraphrases accepted."
+  },
+  "missing_essential": [],
+  "word_count": 56,
+  "excluded_function_spelling": [],
+  "teacher_reviewed": true
+}

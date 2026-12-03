@@ -1,7 +1,7 @@
 # Tactics Rotation State
 
 Date initialized: Monday 2026-10-12
-Last updated: Wednesday 2026-12-02 after Daily grading 11/12; next Weekly December 4
+Last updated: Thursday 2026-12-03 after Daily grading 11/12; next Weekly December 4
 Source: Tactics Vocabulary Index images, pages 110-112
 Source units: Tactics 01-24
 Detailed mapping: `TACTICS_IMPORT_MAP.csv`
@@ -25,6 +25,15 @@ it and its source text has `ocr_status=verified`.
 
 ## Current Cursor
 
+- DQ-2026-12-03 graded 11/12, no Quick pending. Belt U09-006 Q9 and beside
+  U09-007 Q10 correct unmarked, first eligible checks -> new_unit/P2, normal
+  review no earlier than 2026-12-10. Skiing U08-010 Q11 second success ->
+  cooldown/P3. Weekly December 4 Tactics six become
+  U09-008 between, U09-009 bookcase, U09-010 bookshelf, U09-011 bottom,
+  U09-012 case (normalize "Tactics noun: case" at generation) and U09-013
+  computer (cross_reference; verify the existing bank row). Cursor after
+  that Weekly: U09-014. Skiing U08-010 Q11 is a due review, not a cursor
+  target. The bullets below describe the state before December 3.
 - Current pass A; current source unit T09. Next unscheduled cursor
   TACTICS-U09-008. Current pending Quick: none. DQ-2026-12-02 graded 11/12.
 - Behind U09-004 Q9 and belong U09-005 Q10 correct unmarked, first eligible
@@ -38,8 +47,21 @@ it and its source text has `ocr_status=verified`.
   say "Tactics noun: ..."). Bookcase/bookshelf are near-synonyms: never in the
   same item. Beside vs bedside: avoid unintended paired forms. Cursor after
   that Weekly: U09-012.
-- Bank 1,485 rows, 792 nonqueued/693 queued. Unit 65 current 2/14.
+- Unit 66 spect import (2026-12-02) activated canonical expect for WF66 only;
+  TACTICS-U18-006 (printed expecting) remains unscheduled and untested and is
+  not a Tactics target until the cursor reaches T18.
+- Bank 1,498 rows, 806 nonqueued/692 queued. Unit 65 current 2/14; Unit 66 0/14.
   December 25 Monthly 50.
+
+## Grading Ledger - Thursday 2026-12-03
+
+Exact source: QUIZ_2026-12-03_DAILY.md. Overall 11/12 (91.7%).
+
+| Target ID | Lemma | Q | Final / key | Result | Confidence | Error type | Current state | Earliest normal review |
+|---|---|---:|---|---|---|---|---|---|
+| TACTICS-U09-006 | belt | 9 | A / A | correct; first check | no uncertainty marker | none | new_unit/P2 | 2026-12-10 |
+| TACTICS-U09-007 | beside | 10 | C / C | correct; first check | no uncertainty marker | none | new_unit/P2 | 2026-12-10 |
+| TACTICS-U08-010 | skiing | 11 | B / B | correct; second success | no uncertainty marker | none | cooldown/P3 | cooldown |
 
 ## Grading Ledger - Wednesday 2026-12-02
 

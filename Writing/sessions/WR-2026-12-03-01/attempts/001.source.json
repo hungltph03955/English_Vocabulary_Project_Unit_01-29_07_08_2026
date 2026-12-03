@@ -1,0 +1,8 @@
+{
+  "source_file": "Writing/implement/Writing WR-2026-12-26-03.md",
+  "section": "implemented (line 54, under the WR-2026-12-03-01 prompt; learner referred to it as line 53, the blank line before it)",
+  "source_sha256": "13005dbb5f67e02a69924790eb053e75e67f194c054c148329a552da1ea7e154",
+  "text_sha256": "6c6faff90c996aeed01f0b9fdbad5a61b88db8e0d11d3030193dfd55fc1cf764",
+  "extraction": "Took line 54 only; removed trailing whitespace; preserved spelling, punctuation, the space before a comma and the internal double space. File name says 12-26 but content is the WR-2026-12-03-01 prompt.",
+  "graded_on": "2026-12-03"
+}

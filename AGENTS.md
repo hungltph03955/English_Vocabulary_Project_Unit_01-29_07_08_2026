@@ -1,7 +1,7 @@
 # English Vocabulary Project - Agent Operating Manual
 
 Date created: 2026-08-07
-Current scope: Unit 01-65 plus Tactics Units 01-24
+Current scope: Unit 01-66 plus Tactics Units 01-24
 
 This file is the mandatory entry point for every Claude Code session in this
 project. `CLAUDE.md` imports it, so it is always in context.

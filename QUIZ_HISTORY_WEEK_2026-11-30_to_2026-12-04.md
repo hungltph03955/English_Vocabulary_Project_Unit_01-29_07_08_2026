@@ -238,3 +238,29 @@ Corrected example: `He started smoking because of peer pressure from his classma
   (department shop-section remains).
 - Misspell Q12 cooldown check correct; stays cooldown/P3.
 - Bank 1,485 rows: 792 nonqueued, 693 queued; 132 Recovery, 164 cooldown.
+
+## Wednesday 2026-12-02 - Unit 66 spect imported (after grading)
+
+- Learner added Unit 66 `spect` to WORD_FORMATION_ADDENDUM_Units_22-34.md.
+  13 rows appended new_unit/P2, untested: aspect, expectant, expectancy,
+  life expectancy, inspect, inspection, inspector, respect, respectable,
+  respectful, suspect, suspicion, suspicious. Existing queued expect (U18,
+  TACTICS-U18-006) activated new_unit/P2 for WF66; Tactics source untested.
+- Bank 1,498 rows, 806 nonqueued/692 queued. No score, Recovery or Cooldown change.
+
+## Thursday 2026-12-03 - DQ-2026-12-03 issued
+
+- Source: QUIZ_2026-12-03_DAILY.md. Daily 12, awaiting answers.
+- Key A=3, B=3, C=3, D=3. Targets: peer pressure, impression, management,
+  conductor, permanent (Recovery); respectful, inspection, aspect (Unit 66);
+  belt U09-006, beside U09-007 (Tactics); skiing (due); midweek (cooldown).
+- No bank, Recovery, Cooldown or cursor change from issuance.
+
+## Thursday 2026-12-03 - DQ-2026-12-03 graded
+
+- Score 11/12 (91.7%). Answers 1B 2D 3A 4A 5B 6C 7D 8A 9A 10C 11B 12D;
+  key 3C. Q3 wrong: manager for management (under new management).
+- Manager/management -> Recovery P1. Peer pressure, impression, conductor,
+  permanent stay P2. Respectful, inspection, aspect pass (Unit 66 3/14).
+- Belt/beside -> new_unit/P2 (review Dec 10). Skiing -> cooldown/P3.
+- Bank 1,498 rows: 808 nonqueued, 690 queued. No candidate.

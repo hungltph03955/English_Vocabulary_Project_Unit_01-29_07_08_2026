@@ -7,9 +7,9 @@ quiz` and add the dated entry directly below `## History (newest first)`. Keep
 the other subsections; change them only when their facts change. Startup reads
 stop at History.
 
-Date: Wednesday 2026-12-02
+Date: Thursday 2026-12-03
 Package: `English_Vocabulary_Project_Unit_01-29_07_08_2026.zip`
-Current scope: Unit 01-65 plus Tactics Units 01-24
+Current scope: Unit 01-66 plus Tactics Units 01-24
 Agent: Claude Code (migrated from Codex 2026-11-30; Codex baseline commit d77f54b)
 
 This handoff supersedes the 2026-07-31 package while preserving it under
@@ -25,7 +25,7 @@ including the large-file reading rules. Read in this order:
 3. `HANDOFF.md`: this `## Current state` section only
 4. `ROTATION_STATE.md`: its `## Current state` section only
 5. `TACTICS_ROTATION_STATE.md`
-6. latest `RECOVERY_PRIORITIES_*.md` (`RECOVERY_PRIORITIES_2026-12-02.md`)
+6. latest `RECOVERY_PRIORITIES_*.md` (`RECOVERY_PRIORITIES_2026-12-03.md`)
 7. `WORD_FORMATION_ADDENDUM_Units_22-34.md`: sections of the units in use
 8. `VOCABULARY_STATE.csv`: Grep queries only, never the whole file
 9. latest `QUIZ_HISTORY_*.md` (`QUIZ_HISTORY_WEEK_2026-11-30_to_2026-12-04.md`)
@@ -57,27 +57,24 @@ Root bank/Quick/Tactics records and their current states below are preserved.
 
 ### Latest result and next quiz
 
-DQ-2026-12-02 completed 11/12 (91.7%); Q8 wrong and uncertain: C impression
-for peer pressure (learner read pressure as adult stress). Exact source/history
-saved; latest Recovery `RECOVERY_PRIORITIES_2026-12-02.md`. Supporter/supportive
-second consecutive correct pair, P1 -> P2 (no root P1 remains). Bed, outskirts,
-permission correct, stay P2. Peer pressure and wrongly selected impression ->
-Recovery P2. Impressive/express first targets pass: Unit 65 coverage 2/14,
-family-form rule satisfied. Behind U09-004/belong U09-005 -> new_unit/P2,
-review December 9. Apart first target: Unit 60 8/9. Misspell cooldown passes.
-Bank 1,485 rows, 792 nonqueued/693 queued. No Quick pending. Next quiz Friday
-December 4 Weekly 30: 8 Recovery + 6 Unit 65 + 6 Tactics (belt U09-006, beside
-U09-007, then between/bookcase/bookshelf/bottom from cursor U09-008; keep
-bookcase and bookshelf out of the same item) + 6 due/recent + 4 tour/family.
-December 25 Monthly 50. Learner answers came from
-`Writing/implement/Writing WR-2026-12-26-02.md` (file name date is not the lesson date).
+DQ-2026-12-03 completed 11/12 (91.7%); Q3 wrong: A manager for C management
+(under new management). Manager/management Recovery P2 -> P1 (repeated pair
+confusion). Peer pressure, impression, conductor, permanent correct; stay
+Recovery P2. Unit 66 respectful/inspection/aspect pass (3/14; family rule met).
+Belt U09-006/beside U09-007 -> new_unit/P2, review December 10. Skiing ->
+cooldown/P3. Bank 1,498 rows, 808 nonqueued/690 queued. Details in
+`RECOVERY_PRIORITIES_2026-12-03.md`.
 
-Writing WR-2026-12-02-01 graded 2026-12-02: CHƯA ĐẠT, finished. Meaning
-4.5/5 (90%), bank 7/29 (24.1%), clarity 3/4; essentials kept. Remind wrong for
-the third lesson (Writing Recovery P1); react and forget enter Writing Recovery
-P2. Progress: level 1, 8 hints (level max). No Writing pending; next Writing
-2026-12-03. Root unchanged by Writing. Source line 56 of
-`Writing/implement/Writing WR-2026-12-26-02.md`.
+No Quick pending. Next quiz Friday December 4 Weekly 30: 8 Recovery
+(manager/management P1 early) + 4 Unit 66 + 4 Unit 65 + 6 Tactics (U09-008
+to U09-013: between, bookcase, bookshelf, bottom, case, computer; keep
+bookcase and bookshelf apart) + 4 due/recent + 4 tour/family. December 25
+Monthly 50.
+
+Writing WR-2026-12-03-01 (shopping) graded 2026-12-03: CHƯA ĐẠT, finished. Meaning
+5/5, bank 8/20 (40%), clarity 3/4. Remind pattern correct for the first time;
+preorder enters Writing Recovery P2. Next Writing 2026-12-04.
+Root unchanged by Writing.
 
 Per-unit coverage: the latest `RECOVERY_PRIORITIES_*.md` "Coverage and next
 allocation" section is current. Older per-unit notes (Units 50-62) are in
@@ -136,6 +133,7 @@ the latest Recovery file overrides them.
 - Unit 63: root `photo` (photograph shared with canonical Unit 55)
 - Unit 64: root `port`
 - Unit 65: root `press`
+- Unit 66: root `spect`
 
 ### Source limitation note
 
@@ -147,6 +145,21 @@ namespace.
 
 <!-- Startup reading stops here. Below is history: Grep it, do not read it whole. -->
 ## History (newest first)
+
+### 2026-12-03 - DQ-2026-12-03 graded 11/12
+
+Q3 manager for management wrong; manager/management P2 -> P1. Belt/beside
+new_unit/P2; skiing cooldown/P3. Unit 66 3/14. Next Weekly December 4.
+
+### 2026-12-03 - DQ-2026-12-03 issued
+
+Thursday Daily 12, awaiting answers; source QUIZ_2026-12-03_DAILY.md. Tactics
+belt/beside scheduled; cursor U09-008 unchanged. No state change from issuance.
+
+### 2026-12-02 - Unit 66 spect imported
+
+13 new rows + expect (U18) activated new_unit/P2; bank 1,498: 806 nonqueued/692
+queued. Weekly December 4: 8 Recovery + 4 Unit 66 + 4 Unit 65 + 6 Tactics + 8 other.
 
 ### 2026-12-02 - DQ-2026-12-02 graded 11/12
 

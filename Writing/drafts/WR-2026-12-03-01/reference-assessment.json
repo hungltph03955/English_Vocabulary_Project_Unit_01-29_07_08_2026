@@ -1,0 +1,377 @@
+{
+  "schema_version": 1,
+  "text_sha256": "cb3df2ae87cdecdef70a0f4468efcebe47e3301cf60470b67942f2e6d5b21890",
+  "reviewed": true,
+  "meaning": [
+    {
+      "idea_id": "I1",
+      "score": 1,
+      "evidence": "If the headphones that you preordered have a malfunction when they arrive",
+      "note": "Preordered headphones malfunction on delivery."
+    },
+    {
+      "idea_id": "I2",
+      "score": 1,
+      "evidence": "it is unpleasant, but do not overreact.",
+      "note": "Unpleasant but do not overreact."
+    },
+    {
+      "idea_id": "I3",
+      "score": 1,
+      "evidence": "Return them to the store with the box and explain the problem.",
+      "note": "Return with box and explain."
+    },
+    {
+      "idea_id": "I4",
+      "score": 1,
+      "evidence": "Most stores will replace the product or refund you.",
+      "note": "Most stores replace or refund."
+    },
+    {
+      "idea_id": "I5",
+      "score": 1,
+      "evidence": "I remind my boyfriend to keep the box, because without it, you cannot return the product.",
+      "note": "Reminder to keep box; reason preserved."
+    }
+  ],
+  "clarity": {
+    "score": 4,
+    "rationale": "Four clear sentences: problem, advice, store options, personal reminder with reason. Reference is one feasibility witness; paraphrases accepted."
+  },
+  "critical_contradictions": [],
+  "lexical_units": [
+    {
+      "token_ids": [
+        2
+      ],
+      "lemma": "headphones",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "62|phon-root|headphones",
+      "note": "Plural noun: audio equipment worn on the ears."
+    },
+    {
+      "token_ids": [
+        5
+      ],
+      "lemma": "preorder",
+      "pos": "verb",
+      "formation": "inflection",
+      "correct": true,
+      "bank_key": "31|pre|preorder",
+      "note": "Past preordered: ordered before release."
+    },
+    {
+      "token_ids": [
+        8
+      ],
+      "lemma": "malfunction",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "51|funct-root|malfunction",
+      "note": "Have a malfunction: fail to work properly."
+    },
+    {
+      "token_ids": [
+        11
+      ],
+      "lemma": "arrive",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "5|tactics-u05|arrive",
+      "note": "When they arrive: delivered/reach the buyer."
+    },
+    {
+      "token_ids": [
+        14
+      ],
+      "lemma": "unpleasant",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "39|un|unpleasant",
+      "note": "It is unpleasant: causing discomfort."
+    },
+    {
+      "token_ids": [
+        18
+      ],
+      "lemma": "overreact",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "28|over|overreact",
+      "note": "Do not overreact."
+    },
+    {
+      "token_ids": [
+        19
+      ],
+      "lemma": "return",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "33|re|return",
+      "note": "Return them: give back to the store."
+    },
+    {
+      "token_ids": [
+        23
+      ],
+      "lemma": "store",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word; shop."
+    },
+    {
+      "token_ids": [
+        26
+      ],
+      "lemma": "box",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word."
+    },
+    {
+      "token_ids": [
+        28
+      ],
+      "lemma": "explain",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word."
+    },
+    {
+      "token_ids": [
+        30
+      ],
+      "lemma": "problem",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word."
+    },
+    {
+      "token_ids": [
+        32
+      ],
+      "lemma": "store",
+      "pos": "noun",
+      "formation": "inflection",
+      "correct": true,
+      "note": "Outside word; plural stores."
+    },
+    {
+      "token_ids": [
+        34
+      ],
+      "lemma": "replace",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "33|re|replace",
+      "note": "Replace the product: give a new one instead."
+    },
+    {
+      "token_ids": [
+        36
+      ],
+      "lemma": "product",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "48|duc-duct-root|product",
+      "note": "Thing offered for sale."
+    },
+    {
+      "token_ids": [
+        38
+      ],
+      "lemma": "refund",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "33|re|refund",
+      "note": "Refund you: give money back."
+    },
+    {
+      "token_ids": [
+        41
+      ],
+      "lemma": "remind",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "33|re|remind",
+      "note": "Remind my boyfriend to keep: remind someone to do something."
+    },
+    {
+      "token_ids": [
+        43
+      ],
+      "lemma": "boyfriend",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "2|tactics-u02|boyfriend",
+      "note": "Male romantic partner."
+    },
+    {
+      "token_ids": [
+        45
+      ],
+      "lemma": "keep",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "42|up|keep",
+      "note": "Keep the box: retain."
+    },
+    {
+      "token_ids": [
+        47
+      ],
+      "lemma": "box",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word; repeated."
+    },
+    {
+      "token_ids": [
+        53
+      ],
+      "lemma": "return",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "33|re|return",
+      "note": "Cannot return the product; repeated."
+    },
+    {
+      "token_ids": [
+        55
+      ],
+      "lemma": "product",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "48|duc-duct-root|product",
+      "note": "Repeated."
+    }
+  ],
+  "observations": [
+    {
+      "bank_key": "62|phon-root|headphones",
+      "outcome": "correct",
+      "token_ids": [
+        2
+      ],
+      "note": "Plural noun: audio equipment worn on the ears."
+    },
+    {
+      "bank_key": "31|pre|preorder",
+      "outcome": "correct",
+      "token_ids": [
+        5
+      ],
+      "note": "Past preordered: ordered before release."
+    },
+    {
+      "bank_key": "51|funct-root|malfunction",
+      "outcome": "correct",
+      "token_ids": [
+        8
+      ],
+      "note": "Have a malfunction: fail to work properly."
+    },
+    {
+      "bank_key": "5|tactics-u05|arrive",
+      "outcome": "correct",
+      "token_ids": [
+        11
+      ],
+      "note": "When they arrive: delivered/reach the buyer."
+    },
+    {
+      "bank_key": "39|un|unpleasant",
+      "outcome": "correct",
+      "token_ids": [
+        14
+      ],
+      "note": "It is unpleasant: causing discomfort."
+    },
+    {
+      "bank_key": "28|over|overreact",
+      "outcome": "correct",
+      "token_ids": [
+        18
+      ],
+      "note": "Do not overreact."
+    },
+    {
+      "bank_key": "33|re|return",
+      "outcome": "correct",
+      "token_ids": [
+        19
+      ],
+      "note": "Return them: give back to the store."
+    },
+    {
+      "bank_key": "33|re|replace",
+      "outcome": "correct",
+      "token_ids": [
+        34
+      ],
+      "note": "Replace the product: give a new one instead."
+    },
+    {
+      "bank_key": "48|duc-duct-root|product",
+      "outcome": "correct",
+      "token_ids": [
+        36
+      ],
+      "note": "Thing offered for sale."
+    },
+    {
+      "bank_key": "33|re|refund",
+      "outcome": "correct",
+      "token_ids": [
+        38
+      ],
+      "note": "Refund you: give money back."
+    },
+    {
+      "bank_key": "33|re|remind",
+      "outcome": "correct",
+      "token_ids": [
+        41
+      ],
+      "note": "Remind my boyfriend to keep: remind someone to do something."
+    },
+    {
+      "bank_key": "2|tactics-u02|boyfriend",
+      "outcome": "correct",
+      "token_ids": [
+        43
+      ],
+      "note": "Male romantic partner."
+    },
+    {
+      "bank_key": "42|up|keep",
+      "outcome": "correct",
+      "token_ids": [
+        45
+      ],
+      "note": "Keep the box: retain."
+    }
+  ],
+  "uncertain_keys": [],
+  "errors": []
+}

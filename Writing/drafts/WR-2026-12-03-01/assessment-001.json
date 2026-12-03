@@ -1,0 +1,438 @@
+{
+  "schema_version": 1,
+  "text_sha256": "6c6faff90c996aeed01f0b9fdbad5a61b88db8e0d11d3030193dfd55fc1cf764",
+  "reviewed": true,
+  "meaning": [
+    {
+      "idea_id": "I1",
+      "score": 1,
+      "evidence": "If the headphone that preorder has had malfunction when it has been delivered",
+      "note": "Preordered headphones malfunction on delivery: recoverable despite that preorder."
+    },
+    {
+      "idea_id": "I2",
+      "score": 1,
+      "evidence": "so unpleasant, but you don't need to overract",
+      "note": "Unpleasant but no need to overreact; misspelling does not block meaning."
+    },
+    {
+      "idea_id": "I3",
+      "score": 1,
+      "evidence": "Please return it to store with box and explaintation problem",
+      "note": "Return with the box and explain the problem; explaintation recoverable."
+    },
+    {
+      "idea_id": "I4",
+      "score": 1,
+      "evidence": "The most store will replace the product or refund",
+      "note": "Most stores replace or refund."
+    },
+    {
+      "idea_id": "I5",
+      "score": 1,
+      "evidence": "I remind my boy friend to must keep the box,  you can not return the product without the box",
+      "note": "Reminder and reason (cannot return without box) both present; because link implied by comma."
+    }
+  ],
+  "clarity": {
+    "score": 3,
+    "rationale": "All five ideas understandable in order, but many grammar slips (that preorder, so unpleasant fragment, to must, The most store, comma splice) slow the reader."
+  },
+  "critical_contradictions": [],
+  "lexical_units": [
+    {
+      "token_ids": [
+        2
+      ],
+      "lemma": "headphone",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": false,
+      "note": "Hinted headphones is always plural: the headphones that you preordered; singular headphone earns no bank credit."
+    },
+    {
+      "token_ids": [
+        4
+      ],
+      "lemma": "preorder",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": false,
+      "bank_key": "31|pre|preorder",
+      "note": "Hinted verb with wrong subject/tense: the headphone that preorder -> the headphones that you preordered (you did the ordering, past)."
+    },
+    {
+      "token_ids": [
+        7
+      ],
+      "lemma": "malfunction",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "51|funct-root|malfunction",
+      "note": "Noun after have keeps meaning; article missing (have a malfunction)."
+    },
+    {
+      "token_ids": [
+        12
+      ],
+      "lemma": "deliver",
+      "pos": "verb",
+      "formation": "inflection",
+      "correct": true,
+      "note": "Outside word; has been delivered recoverable (simpler: when they arrive)."
+    },
+    {
+      "token_ids": [
+        14
+      ],
+      "lemma": "unpleasant",
+      "pos": "adjective",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "39|un|unpleasant",
+      "note": "Meaning right; clause lacks subject/verb: it is unpleasant."
+    },
+    {
+      "token_ids": [
+        18
+      ],
+      "lemma": "need",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word; you don't need to overreact is acceptable advice."
+    },
+    {
+      "token_ids": [
+        20
+      ],
+      "lemma": "overract",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": false,
+      "note": "Misspelling of hinted overreact (second lesson in a row); no bank credit."
+    },
+    {
+      "token_ids": [
+        21
+      ],
+      "lemma": "please",
+      "pos": "adverb",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word; polite imperative."
+    },
+    {
+      "token_ids": [
+        22
+      ],
+      "lemma": "return",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "33|re|return",
+      "note": "Return it: give back; article missing in to store."
+    },
+    {
+      "token_ids": [
+        25
+      ],
+      "lemma": "store",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word; needs the: to the store."
+    },
+    {
+      "token_ids": [
+        27
+      ],
+      "lemma": "box",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word; needs the: with the box."
+    },
+    {
+      "token_ids": [
+        29
+      ],
+      "lemma": "explaintation",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": false,
+      "note": "Misspelling and wrong POS: explaintation problem -> explain the problem (verb)."
+    },
+    {
+      "token_ids": [
+        30
+      ],
+      "lemma": "problem",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word."
+    },
+    {
+      "token_ids": [
+        33
+      ],
+      "lemma": "store",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word; The most store -> Most stores (plural, no the)."
+    },
+    {
+      "token_ids": [
+        35
+      ],
+      "lemma": "replace",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "33|re|replace",
+      "note": "Replace the product."
+    },
+    {
+      "token_ids": [
+        37
+      ],
+      "lemma": "product",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "48|duc-duct-root|product",
+      "note": "Thing for sale."
+    },
+    {
+      "token_ids": [
+        39
+      ],
+      "lemma": "refund",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "33|re|refund",
+      "note": "Verb sense right; better with object: refund you."
+    },
+    {
+      "token_ids": [
+        41
+      ],
+      "lemma": "remind",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "33|re|remind",
+      "note": "Target: remind my boyfriend to ... pattern now correct (person + to); only the modal must after to is wrong."
+    },
+    {
+      "token_ids": [
+        43
+      ],
+      "lemma": "boy",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": false,
+      "note": "Split spelling of bank boyfriend (one word); no bank credit."
+    },
+    {
+      "token_ids": [
+        44
+      ],
+      "lemma": "friend",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": false,
+      "note": "Second half of split boy friend; write boyfriend."
+    },
+    {
+      "token_ids": [
+        47
+      ],
+      "lemma": "keep",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "42|up|keep",
+      "note": "Keep the box."
+    },
+    {
+      "token_ids": [
+        49
+      ],
+      "lemma": "box",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word; repeated."
+    },
+    {
+      "token_ids": [
+        53
+      ],
+      "lemma": "return",
+      "pos": "verb",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "33|re|return",
+      "note": "Cannot return the product; repeated."
+    },
+    {
+      "token_ids": [
+        55
+      ],
+      "lemma": "product",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "bank_key": "48|duc-duct-root|product",
+      "note": "Repeated."
+    },
+    {
+      "token_ids": [
+        58
+      ],
+      "lemma": "box",
+      "pos": "noun",
+      "formation": "identity",
+      "correct": true,
+      "note": "Outside word; repeated."
+    }
+  ],
+  "observations": [
+    {
+      "bank_key": "31|pre|preorder",
+      "outcome": "wrong",
+      "token_ids": [
+        4
+      ],
+      "note": "Hinted verb with wrong subject/tense: the headphone that preorder -> the headphones that you preordered (you did the ordering, past)."
+    },
+    {
+      "bank_key": "51|funct-root|malfunction",
+      "outcome": "correct",
+      "token_ids": [
+        7
+      ],
+      "note": "Noun after have keeps meaning; article missing (have a malfunction)."
+    },
+    {
+      "bank_key": "39|un|unpleasant",
+      "outcome": "correct",
+      "token_ids": [
+        14
+      ],
+      "note": "Meaning right; clause lacks subject/verb: it is unpleasant."
+    },
+    {
+      "bank_key": "33|re|return",
+      "outcome": "correct",
+      "token_ids": [
+        22
+      ],
+      "note": "Return it: give back; article missing in to store."
+    },
+    {
+      "bank_key": "33|re|replace",
+      "outcome": "correct",
+      "token_ids": [
+        35
+      ],
+      "note": "Replace the product."
+    },
+    {
+      "bank_key": "48|duc-duct-root|product",
+      "outcome": "correct",
+      "token_ids": [
+        37
+      ],
+      "note": "Thing for sale."
+    },
+    {
+      "bank_key": "33|re|refund",
+      "outcome": "correct",
+      "token_ids": [
+        39
+      ],
+      "note": "Verb sense right; better with object: refund you."
+    },
+    {
+      "bank_key": "33|re|remind",
+      "outcome": "correct",
+      "token_ids": [
+        41
+      ],
+      "note": "Target: remind my boyfriend to ... pattern now correct (person + to); only the modal must after to is wrong."
+    },
+    {
+      "bank_key": "42|up|keep",
+      "outcome": "correct",
+      "token_ids": [
+        47
+      ],
+      "note": "Keep the box."
+    }
+  ],
+  "uncertain_keys": [],
+  "errors": [
+    {
+      "quote": "If the headphone that preorder has had malfunction when it has been delivered",
+      "correction": "If the headphones that you preordered have a malfunction when they arrive",
+      "explanation_vi": "Headphones luôn số nhiều. Người đặt trước là bạn: that you preordered (quá khứ). Have a malfunction cần mạo từ a. Câu điều kiện thực dùng hiện tại đơn: have, arrive.",
+      "bank_keys": [
+        "31|pre|preorder"
+      ]
+    },
+    {
+      "quote": "overract",
+      "correction": "overreact",
+      "explanation_vi": "Chính tả: over + react. Lỗi này lặp lại lần thứ hai.",
+      "bank_keys": []
+    },
+    {
+      "quote": "to must keep",
+      "correction": "to keep",
+      "explanation_vi": "Sau to dùng động từ nguyên mẫu, không thêm must. Cấu trúc remind my boyfriend to keep đã đúng.",
+      "bank_keys": []
+    },
+    {
+      "quote": "so unpleasant",
+      "correction": "it is unpleasant",
+      "explanation_vi": "Mệnh đề thiếu chủ ngữ và động từ; so ở đây sai nghĩa.",
+      "bank_keys": []
+    },
+    {
+      "quote": "return it to store with box and explaintation problem",
+      "correction": "return them to the store with the box and explain the problem",
+      "explanation_vi": "Cần the trước store và box. Explain là động từ; explaintation sai chính tả (explanation) và sai từ loại.",
+      "bank_keys": []
+    },
+    {
+      "quote": "The most store",
+      "correction": "Most stores",
+      "explanation_vi": "Most + danh từ số nhiều, không có the.",
+      "bank_keys": []
+    },
+    {
+      "quote": "or refund.",
+      "correction": "or refund you.",
+      "explanation_vi": "Refund cần tân ngữ: refund you / refund your money.",
+      "bank_keys": []
+    },
+    {
+      "quote": "boy friend",
+      "correction": "boyfriend",
+      "explanation_vi": "Viết liền một từ.",
+      "bank_keys": []
+    },
+    {
+      "quote": "the box,  you can not return",
+      "correction": "the box, because you cannot return",
+      "explanation_vi": "Hai mệnh đề cần liên từ because; cannot viết liền.",
+      "bank_keys": []
+    }
+  ]
+}

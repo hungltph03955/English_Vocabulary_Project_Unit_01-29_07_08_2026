@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "lesson_id": "WR-2026-12-03-01",
+  "text_sha256": "6c6faff90c996aeed01f0b9fdbad5a61b88db8e0d11d3030193dfd55fc1cf764",
+  "pass": false,
+  "gates": {
+    "meaning": true,
+    "vocabulary": false,
+    "clarity": true,
+    "essential": true,
+    "contradictions": true
+  },
+  "meaning": {
+    "earned": 5,
+    "total": 5,
+    "fraction": 1
+  },
+  "vocabulary": {
+    "credited": 8,
+    "distinct": 20,
+    "fraction": 0.4,
+    "units": [
+      {
+        "lemma": "headphone",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "preorder",
+        "occurrences": 1,
+        "credited": false,
+        "keys": [
+          "31|pre|preorder"
+        ]
+      },
+      {
+        "lemma": "malfunction",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "51|funct-root|malfunction"
+        ]
+      },
+      {
+        "lemma": "deliver",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "unpleasant",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "39|un|unpleasant"
+        ]
+      },
+      {
+        "lemma": "need",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "overract",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "please",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "return",
+        "occurrences": 2,
+        "credited": true,
+        "keys": [
+          "33|re|return",
+          "33|re|return"
+        ]
+      },
+      {
+        "lemma": "store",
+        "occurrences": 2,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "box",
+        "occurrences": 3,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "explaintation",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "problem",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "replace",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "33|re|replace"
+        ]
+      },
+      {
+        "lemma": "product",
+        "occurrences": 2,
+        "credited": true,
+        "keys": [
+          "48|duc-duct-root|product",
+          "48|duc-duct-root|product"
+        ]
+      },
+      {
+        "lemma": "refund",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "33|re|refund"
+        ]
+      },
+      {
+        "lemma": "remind",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "33|re|remind"
+        ]
+      },
+      {
+        "lemma": "boy",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "friend",
+        "occurrences": 1,
+        "credited": false,
+        "keys": []
+      },
+      {
+        "lemma": "keep",
+        "occurrences": 1,
+        "credited": true,
+        "keys": [
+          "42|up|keep"
+        ]
+      }
+    ]
+  },
+  "clarity": {
+    "score": 3,
+    "rationale": "All five ideas understandable in order, but many grammar slips (that preorder, so unpleasant fragment, to must, The most store, comma splice) slow the reader."
+  },
+  "missing_essential": [],
+  "word_count": 59,
+  "excluded_function_spelling": [],
+  "teacher_reviewed": true
+}

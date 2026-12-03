@@ -4049,6 +4049,11 @@ Unit 65 becomes current; transition allocation returns. Daily: 5 Recovery +
 Tactics December 2 Daily: behind U09-004, belong U09-005; belt U09-006 and
 beside U09-007 held for Weekly December 4. Cursor U09-008.
 
+## Unit 66 - spect (imported 2026-12-02)
+
+### Original learner notes
+
+```text
 Spect 
 
 aspect : n : góc nhìn , khía cạnh 
@@ -4070,3 +4075,80 @@ respectful : adj : đầy kính trọng , lễ phép
 suspect : v , n , adj : nghi ngờ , kẻ tình nghi , đáng ngờ 
 suspicion : n : sự nghi ngờ 
 suspicious : adj : đáng ngờ , hoài nghi 
+```
+
+### Normalized source words
+
+14 supplied terms (13 words, 1 fixed phrase). Spect is a root label only; no
+standalone spect row is activated. Printed `inspecttor` is normalized to
+`inspector` (spelling only).
+
+| Word | Part of speech | Meaning (English) | Nghĩa dùng trong Quick |
+| --- | --- | --- | --- |
+| aspect | noun | one part or feature of a situation, problem or subject | khía cạnh; mặt (của một vấn đề) |
+| expect | verb | think that something will happen; wait for or hope for something | kỳ vọng; mong chờ; cho rằng (sẽ xảy ra) |
+| expectant | adjective | hopefully waiting for something; (expectant mother) expecting a baby | đầy mong đợi; (expectant mother) thai phụ |
+| expectancy | noun | feeling or state of expecting something | sự mong chờ |
+| life expectancy | noun phrase | average number of years a person is expected to live | tuổi thọ trung bình |
+| inspect | verb | look at something closely to check its condition or quality | kiểm tra; xem xét kỹ lưỡng |
+| inspection | noun | act of checking something closely | sự kiểm tra |
+| inspector | noun | person whose job is to inspect places, work or things | người kiểm tra; thanh tra |
+| respect | verb | admire someone; treat someone or their rights with consideration | tôn trọng; kính trọng |
+| respectable | adjective | considered socially acceptable, honest or proper | đáng kính; đứng đắn |
+| respectful | adjective | showing respect to someone | đầy kính trọng; lễ phép |
+| suspect | verb / noun / adjective | think something is true or someone is guilty; person thought to be guilty; possibly false or dangerous | nghi ngờ; kẻ tình nghi; đáng ngờ |
+| suspicion | noun | feeling that something is wrong or that someone is guilty | sự nghi ngờ |
+| suspicious | adjective | making people think something is wrong; not trusting someone | đáng ngờ; hoài nghi |
+
+Sense limits:
+
+- Aspect is a part or feature of a matter (`every aspect of the plan`). The
+  learner's gloss góc nhìn overlaps Unit 29 perspective (a person's point of
+  view); use perspective for whose view, aspect for which part.
+- Expectant: adjective only. The noun gloss thai phụ is taught through the
+  phrase `an expectant mother`; a standalone noun expectant is not activated.
+- Suspect adjective vs suspicious: both glossed đáng ngờ. Suspicious is the
+  everyday adjective (`suspicious behaviour`, `be suspicious of someone`);
+  adjective suspect is narrower (`a suspect package`). Test suspicious for
+  everyday contexts.
+- Respect: verb sense only (`respect your parents`); the noun (`show respect`)
+  is not activated.
+
+### Supplied word families and support-word practice
+
+Include at least one supplied family form as a correct answer in this cycle:
+expectant, expectancy, inspection, inspector, respectable, respectful,
+suspicion or suspicious. Distractor exposure does not count as retrieval.
+
+- Expect (verb) / expectant (adjective) / expectancy (noun) / life expectancy.
+  Memory: `I expect the parcel tomorrow.` / `an expectant crowd` /
+  `an expectant mother` / `life expectancy in Japan`.
+- Inspect (verb) / inspection (act noun) / inspector (person noun).
+  Memory: `inspect the kitchen` / `a safety inspection` / `a health inspector`.
+- Respect (verb) / respectable (deserves respect, socially proper) /
+  respectful (shows respect). Trap like supporter/supportive:
+  `a respectable job` (the job is proper) / `respectful students` (they show respect).
+- Suspect (verb/noun/adjective) / suspicion (noun) / suspicious (adjective).
+  Memory: `I suspect he lied.` / `The police arrested a suspect.` /
+  `a suspect package` / `under suspicion` / `a suspicious email`.
+
+### Merge and rotation note - 2026-12-02
+
+Thirteen lemmas/phrases are absent from the bank and the Tactics canonical map:
+append 13 new_unit/P2 rows, all untested. Expect already exists as canonical
+Unit 18 / Tactics T18 (TACTICS-U18-006, printed expecting, verified Tier A,
+queued/P2). Following the WF52/WF54/WF60 shared-row policy (apartment), activate
+that row as new_unit/P2 for this explicit Word Formation source, keep its
+original backlog date, normalize the verb meaning and add both source
+references. TACTICS-U18-006 itself remains unscheduled and untested; WF66
+practice does not earn a Tactics source result. No duplicate expect row.
+Related existing rows cross-referenced only: perspective (U29), prospect (U32).
+
+Bank after merge: 1,498 rows, 806 nonqueued, 692 queued. Import dates are
+bookkeeping, not retrieval results. Unit 66 coverage 0/14.
+
+Unit 66 becomes current alongside unfinished Unit 65 (2/14). Weekly Friday
+2026-12-04: 8 Recovery + 8 current (4 Unit 66, 4 Unit 65) + 6 Tactics
+(belt, beside, between, bookcase, bookshelf, bottom) + 4 due/recent +
+4 tour/family. Daily from Monday 2026-12-07: 5 Recovery + 3 current
+(Unit 66 first, then Unit 65) + 2 Tactics + 1 recent/due + 1 cooldown.

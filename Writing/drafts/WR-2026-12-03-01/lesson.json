@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "WR-2026-12-03-01",
+  "local_date": "2026-12-03",
+  "timezone": "Asia/Saigon",
+  "level": 1,
+  "topic_family": "shopping",
+  "subtopic": "Đổi một món đồ",
+  "genre": "practical-suggestion",
+  "scenario_kind": "hypothetical",
+  "seed": "WR-2026-12-03-01",
+  "vietnamese": "Nếu tai nghe mà bạn đặt trước bị trục trặc khi được giao đến, điều đó thật khó chịu, nhưng đừng phản ứng thái quá. Hãy trả nó lại cho cửa hàng cùng với cái hộp và giải thích vấn đề. Hầu hết các cửa hàng sẽ đổi sản phẩm cho bạn hoặc hoàn tiền cho bạn. Tôi nhắc bạn trai tôi phải giữ lại hộp, vì không có hộp thì bạn không thể trả lại sản phẩm.",
+  "bank_snapshot": "state/banks/7ec2aa90bbd1a454f316a79b8d747b7b2630d838864aa1ea4df4913a9083b6c5.json",
+  "bank_sha256": "a7894ee56653a710f87fd5ebf870e0b6fb3a135e93c483ec19da0c9bdda3dc7b",
+  "target_keys": ["33|re|remind", "33|re|refund", "31|pre|preorder"],
+  "hints": [
+    {"lemma": "remind", "bank_key": "33|re|remind", "pos": "verb", "meaning_vi": "nhắc ai làm gì", "chunk": "remind someone to do something"},
+    {"lemma": "refund", "bank_key": "33|re|refund", "pos": "verb", "meaning_vi": "hoàn tiền (cho ai)", "chunk": "refund someone"},
+    {"lemma": "preorder", "bank_key": "31|pre|preorder", "pos": "verb", "meaning_vi": "đặt trước (hàng chưa phát hành)"},
+    {"lemma": "malfunction", "bank_key": "51|funct-root|malfunction", "pos": "noun", "meaning_vi": "sự trục trặc", "chunk": "have a malfunction"},
+    {"lemma": "overreact", "bank_key": "28|over|overreact", "pos": "verb", "meaning_vi": "phản ứng thái quá"},
+    {"lemma": "unpleasant", "bank_key": "39|un|unpleasant", "pos": "adjective", "meaning_vi": "khó chịu, không dễ chịu"},
+    {"lemma": "replace", "bank_key": "33|re|replace", "pos": "verb", "meaning_vi": "thay, đổi (bằng cái mới)"},
+    {"lemma": "headphones", "bank_key": "62|phon-root|headphones", "pos": "noun", "meaning_vi": "tai nghe (luôn ở số nhiều)"}
+  ],
+  "ideas": [
+    {"id": "I1", "text_vi": "Tai nghe mà người đọc đặt trước bị trục trặc khi được giao đến.", "weight": 1, "essential": true},
+    {"id": "I2", "text_vi": "Điều đó khó chịu, nhưng đừng phản ứng thái quá.", "weight": 1, "essential": false},
+    {"id": "I3", "text_vi": "Trả lại cho cửa hàng cùng với hộp và giải thích vấn đề.", "weight": 1, "essential": true},
+    {"id": "I4", "text_vi": "Hầu hết cửa hàng sẽ đổi sản phẩm hoặc hoàn tiền.", "weight": 1, "essential": false},
+    {"id": "I5", "text_vi": "Người viết nhắc bạn trai giữ hộp, vì không có hộp thì không trả lại được sản phẩm.", "weight": 1, "essential": false}
+  ],
+  "allowed_entities": [],
+  "sources": []
+}

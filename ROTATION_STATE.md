@@ -5,29 +5,42 @@
 Overwrite this section after every issuance, grading or update. Add the dated
 entry directly below `## History (newest first)`. Startup reads stop at History.
 
-Date: Wednesday 2026-12-02
-Scope: Unit 01-65 plus Tactics Units 01-24
-Last valid quiz: DQ-2026-12-02, Wednesday Daily Quick, 11/12 (91.7%); Q8 wrong/uncertain
+Date: Thursday 2026-12-03
+Scope: Unit 01-66 plus Tactics Units 01-24
+Last valid quiz: DQ-2026-12-03, Thursday Daily Quick, 11/12 (91.7%); Q3 wrong
 Current pending quiz: none
 Next expected quiz: Friday 2026-12-04 Weekly 30 (not the last Friday)
-Latest Recovery file: RECOVERY_PRIORITIES_2026-12-02.md
+Latest Recovery file: RECOVERY_PRIORITIES_2026-12-03.md
 
-- Completed 11/12 (91.7%); Q8 C? impression instead of D peer pressure.
-  Review saved in QUIZ_2026-12-02_DAILY.md.
-- Supporter/supportive second consecutive correct pair: P1 -> P2. No root P1.
-- Bed, outskirts (light watch), permission correct; stay Recovery P2.
-- Peer pressure first check wrong -> Recovery P2; impression wrongly selected
-  -> Recovery P2. Impressive/express pass: Unit 65 2/14, family rule satisfied.
-- Behind U09-004/belong U09-005 first checks correct -> new_unit/P2, review
-  no earlier than December 9. Apart passes: Unit 60 8/9. Misspell stays P3.
-- Weekly December 4: 8 Recovery (peer pressure/impression early) + 6 Unit 65
-  untested forms + 6 Tactics (belt, beside, between, bookcase, bookshelf,
-  bottom; cursor U09-008) + 6 due/recent + 4 tour/family.
-- Bank 1,485 rows, 792 nonqueued/693 queued. December 25 Monthly 50.
-- Writing WR-2026-12-02-01 graded CHƯA ĐẠT (90%, 7/29, 3/4), finished. Root unchanged.
+- Completed 11/12 (91.7%); Q3 A manager instead of C management. Review
+  saved in QUIZ_2026-12-03_DAILY.md.
+- Manager/management repeated pair confusion -> both Recovery P1.
+- Peer pressure, impression (first corrections), conductor, permanent
+  correct; stay Recovery P2.
+- Unit 66 respectful, inspection, aspect pass: 3/14, family rule met.
+- Belt U09-006/beside U09-007 first checks correct -> new_unit/P2, review no
+  earlier than December 10. Skiing second success -> cooldown/P3. Midweek P3.
+- Weekly December 4: 8 Recovery (manager/management early) + 8 current (4
+  Unit 66, 4 untested Unit 65) + 6 Tactics (U09-008 to U09-013; cursor
+  U09-008, then U09-014) + 4 due/recent + 4 tour/family. Daily from
+  December 7: 5 Recovery + 3 current + 2 Tactics + 1 recent/due + 1 cooldown.
+- Bank 1,498 rows, 808 nonqueued/690 queued. December 25 Monthly 50.
+- Writing WR-2026-12-03-01 graded CHƯA ĐẠT (100%, 8/20, 3/4), finished. Root unchanged.
 
 <!-- Startup reading stops here. Below is history: Grep it, do not read it whole. -->
 ## History (newest first)
+
+### 2026-12-03 - DQ-2026-12-03 graded 11/12
+
+Q3 manager/management wrong -> both P1; belt/beside new_unit; skiing P3.
+
+### 2026-12-03 - DQ-2026-12-03 issued
+
+Thursday Daily 12, awaiting answers; belt/beside scheduled; cursor U09-008.
+
+### 2026-12-02 - Unit 66 spect imported
+
+13 new rows + expect activated; Weekly December 4 adds 4 Unit 66 targets.
 
 ### 2026-12-02 - DQ-2026-12-02 graded 11/12
 

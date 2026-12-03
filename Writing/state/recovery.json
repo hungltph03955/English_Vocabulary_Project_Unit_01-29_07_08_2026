@@ -345,6 +345,14 @@
           "outcome": "wrong",
           "assisted": true,
           "uncertain": false
+        },
+        {
+          "lesson_id": "WR-2026-12-03-01",
+          "date": "2026-12-03",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": true,
+          "uncertain": false
         }
       ]
     },
@@ -805,6 +813,14 @@
           "outcome": "correct",
           "assisted": true,
           "uncertain": false
+        },
+        {
+          "lesson_id": "WR-2026-12-03-01",
+          "date": "2026-12-03",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": true,
+          "uncertain": false
         }
       ]
     },
@@ -842,6 +858,142 @@
         {
           "lesson_id": "WR-2026-12-02-01",
           "date": "2026-12-02",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": false,
+          "uncertain": false
+        }
+      ]
+    },
+    "31|pre|preorder": {
+      "bank_key": "31|pre|preorder",
+      "status": "recovery",
+      "priority": "P2",
+      "wrong_lessons": [
+        "WR-2026-12-03-01"
+      ],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-12-03-01",
+          "date": "2026-12-03",
+          "attempt": 1,
+          "outcome": "wrong",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "39|un|unpleasant": {
+      "bank_key": "39|un|unpleasant",
+      "status": "observed",
+      "priority": null,
+      "wrong_lessons": [],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-12-03-01",
+          "date": "2026-12-03",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "33|re|return": {
+      "bank_key": "33|re|return",
+      "status": "observed",
+      "priority": null,
+      "wrong_lessons": [],
+      "independent_successes": [
+        {
+          "lesson_id": "WR-2026-12-03-01",
+          "date": "2026-12-03"
+        }
+      ],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-12-03-01",
+          "date": "2026-12-03",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": false,
+          "uncertain": false
+        }
+      ]
+    },
+    "33|re|replace": {
+      "bank_key": "33|re|replace",
+      "status": "observed",
+      "priority": null,
+      "wrong_lessons": [],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-12-03-01",
+          "date": "2026-12-03",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "48|duc-duct-root|product": {
+      "bank_key": "48|duc-duct-root|product",
+      "status": "recovery",
+      "priority": "P2",
+      "wrong_lessons": [],
+      "independent_successes": [
+        {
+          "lesson_id": "WR-2026-12-03-01",
+          "date": "2026-12-03"
+        }
+      ],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-12-03-01",
+          "date": "2026-12-03",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": false,
+          "uncertain": false
+        }
+      ]
+    },
+    "33|re|refund": {
+      "bank_key": "33|re|refund",
+      "status": "observed",
+      "priority": null,
+      "wrong_lessons": [],
+      "independent_successes": [],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-12-03-01",
+          "date": "2026-12-03",
+          "attempt": 1,
+          "outcome": "correct",
+          "assisted": true,
+          "uncertain": false
+        }
+      ]
+    },
+    "42|up|keep": {
+      "bank_key": "42|up|keep",
+      "status": "observed",
+      "priority": null,
+      "wrong_lessons": [],
+      "independent_successes": [
+        {
+          "lesson_id": "WR-2026-12-03-01",
+          "date": "2026-12-03"
+        }
+      ],
+      "uses": [
+        {
+          "lesson_id": "WR-2026-12-03-01",
+          "date": "2026-12-03",
           "attempt": 1,
           "outcome": "correct",
           "assisted": false,
